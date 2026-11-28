@@ -1,6 +1,22 @@
 {
   "reports": [
     {
+      "runId": "run_android_1795881523330",
+      "startTime": "2026-11-28T15:58:43.330Z",
+      "endTime": "2026-11-28T16:29:20.071Z",
+      "durationMs": 1836741,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795881523330/report.json",
+      "platform": "android"
+    },
+    {
       "runId": "run_android_1795799667733",
       "startTime": "2026-11-27T17:14:27.733Z",
       "endTime": "2026-11-27T17:42:01.475Z",
