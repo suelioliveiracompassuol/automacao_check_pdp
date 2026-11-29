@@ -1,8 +1,8 @@
 {
-  "runId": "run_1795873702898",
-  "startTime": "2026-11-28T13:48:22.898Z",
-  "endTime": "2026-11-28T13:57:09.603Z",
-  "durationMs": 526705,
+  "runId": "run_1795960574505",
+  "startTime": "2026-11-29T13:56:14.505Z",
+  "endTime": "2026-11-29T14:04:48.504Z",
+  "durationMs": 513999,
   "skuSource": "firestore",
   "summary": {
     "total": 28,
@@ -18,9 +18,9 @@
       "url": "https://www.avon.com.ar/p/eau-de-toilette-musk-instinct-masculino-75-ml/AVNARG-135885",
       "vendor": "avon",
       "country": "AR",
-      "timestamp": "2026-11-28T13:48:25.703Z",
+      "timestamp": "2026-11-29T13:56:19.337Z",
       "success": true,
-      "loadTime": 1305,
+      "loadTime": 873,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -89,7 +89,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:48:25.801Z",
+        "capturedAt": "2026-11-29T13:56:19.399Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": false,
@@ -348,7 +348,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:48:32.819Z",
+        "capturedAt": "2026-11-29T13:56:25.610Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -559,9 +559,9 @@
       "url": "https://www.avon.com.ar/p/perfume-de-mujer-lov-u/AVNARG-207446",
       "vendor": "avon",
       "country": "AR",
-      "timestamp": "2026-11-28T13:49:05.903Z",
+      "timestamp": "2026-11-29T13:56:57.141Z",
       "success": true,
-      "loadTime": 771,
+      "loadTime": 815,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -630,7 +630,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:49:05.940Z",
+        "capturedAt": "2026-11-29T13:56:57.168Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": false,
@@ -889,7 +889,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:49:12.062Z",
+        "capturedAt": "2026-11-29T13:57:03.151Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -1100,9 +1100,9 @@
       "url": "https://www.avon.com.br/p/avon-supershock-volume-max-mascara-para-cilios-10-ml/AVNBRA-222050",
       "vendor": "avon",
       "country": "BR",
-      "timestamp": "2026-11-28T13:48:25.703Z",
+      "timestamp": "2026-11-29T13:56:19.337Z",
       "success": true,
-      "loadTime": 1182,
+      "loadTime": 1142,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -1318,7 +1318,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:48:25.786Z",
+        "capturedAt": "2026-11-29T13:56:19.415Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -1382,7 +1382,7 @@
           "enable_consultant_portrait": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":false,\"es-AR\":false,\"pt-BR\":true}",
-          "enable_crmbonus_cashback": "{   \"pt-BR\": true,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_gift_pdp_new_experience": "{   \"es-AR\": false,   \"es-MX\": false,   \"pt-BR\": false }",
@@ -1577,7 +1577,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:48:33.571Z",
+        "capturedAt": "2026-11-29T13:56:27.378Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -1790,9 +1790,9 @@
       "url": "https://www.avon.com.br/p/avon-iconic-batom-labial-24-g/AVNBRA-251533",
       "vendor": "avon",
       "country": "BR",
-      "timestamp": "2026-11-28T13:48:39.521Z",
+      "timestamp": "2026-11-29T13:56:30.977Z",
       "success": true,
-      "loadTime": 2683,
+      "loadTime": 851,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -2017,7 +2017,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:48:39.566Z",
+        "capturedAt": "2026-11-29T13:56:31.008Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -2276,7 +2276,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:48:48.753Z",
+        "capturedAt": "2026-11-29T13:56:37.946Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -2490,9 +2490,9 @@
       "vendor": "avon",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-11-28T13:48:25.703Z",
+      "timestamp": "2026-11-29T13:56:19.337Z",
       "success": true,
-      "loadTime": 2350,
+      "loadTime": 2759,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -2575,7 +2575,7 @@
             "productCount": 51,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 8
           }
         },
         {
@@ -2583,12 +2583,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 39 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
+          "message": "Vitrine de recomendações presente com 27 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
           "details": {
-            "productCount": 39,
+            "productCount": 27,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 8
           }
         },
         {
@@ -2740,7 +2740,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:48:25.813Z",
+        "capturedAt": "2026-11-29T13:56:19.411Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -3124,7 +3124,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:48:34.719Z",
+        "capturedAt": "2026-11-29T13:56:28.059Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -3341,9 +3341,9 @@
       "vendor": "avon",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-11-28T13:49:16.636Z",
+      "timestamp": "2026-11-29T13:57:09.387Z",
       "success": true,
-      "loadTime": 1671,
+      "loadTime": 2053,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -3600,7 +3600,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:49:16.670Z",
+        "capturedAt": "2026-11-29T13:57:09.412Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -3984,7 +3984,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:49:24.711Z",
+        "capturedAt": "2026-11-29T13:57:17.530Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -4200,9 +4200,9 @@
       "url": "https://www.avon.mx/p/anew-serum-fac-power-renovador-30ml/AVNMEX-201619",
       "vendor": "avon",
       "country": "MX",
-      "timestamp": "2026-11-28T13:48:50.802Z",
+      "timestamp": "2026-11-29T13:56:39.568Z",
       "success": true,
-      "loadTime": 989,
+      "loadTime": 2027,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -4271,7 +4271,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:48:50.855Z",
+        "capturedAt": "2026-11-29T13:56:39.606Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": false,
@@ -4530,7 +4530,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:48:56.986Z",
+        "capturedAt": "2026-11-29T13:56:46.958Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -4736,9 +4736,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me/NATARG-00068",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-11-28T13:49:27.035Z",
+      "timestamp": "2026-11-29T13:57:16.993Z",
       "success": true,
-      "loadTime": 1580,
+      "loadTime": 2455,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -4824,12 +4824,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 61 produto(s) [contentZone: CZ_AR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 61 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
             "productCount": 61,
             "title": "",
-            "einsteinContentZone": "CZ_AR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -4837,12 +4837,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 45 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 45,
+            "productCount": 36,
             "title": "",
             "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -5008,7 +5008,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:49:27.551Z",
+        "capturedAt": "2026-11-29T13:57:17.420Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -5442,7 +5442,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:49:34.995Z",
+        "capturedAt": "2026-11-29T13:57:27.901Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -5655,9 +5655,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/homem-potence-edp-100-ml/NATARG-81950",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-11-28T13:50:16.348Z",
+      "timestamp": "2026-11-29T13:58:09.115Z",
       "success": true,
-      "loadTime": 1639,
+      "loadTime": 1399,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -5742,12 +5742,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_AR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
             "productCount": 60,
             "title": "",
-            "einsteinContentZone": "CZ_AR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -5755,9 +5755,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 35 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 35,
+            "productCount": 36,
             "title": "",
             "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -5913,7 +5913,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:50:16.529Z",
+        "capturedAt": "2026-11-29T13:58:09.249Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -6347,7 +6347,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:50:24.336Z",
+        "capturedAt": "2026-11-29T13:58:16.773Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -6560,9 +6560,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/kriska-shock-eau-de-toilette-femenino-100ml/NATARG-83323",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-11-28T13:51:05.616Z",
+      "timestamp": "2026-11-29T13:58:56.935Z",
       "success": true,
-      "loadTime": 1189,
+      "loadTime": 1230,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -6649,12 +6649,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 39 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 39 produto(s) [contentZone: CZ_AR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
           "details": {
             "productCount": 39,
             "title": "",
-            "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinContentZone": "CZ_AR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
+            "einsteinCampaignCount": 0
           }
         },
         {
@@ -6662,12 +6662,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 12 produto(s) (\"armá tu kit con los favoritos del momento\") [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 36,
-            "title": "",
+            "productCount": 12,
+            "title": "armá tu kit con los favoritos del momento",
             "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 0
           }
         },
         {
@@ -6826,7 +6826,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:51:05.821Z",
+        "capturedAt": "2026-11-29T13:58:57.073Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -7260,7 +7260,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:51:13.046Z",
+        "capturedAt": "2026-11-29T13:59:04.023Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -7474,19 +7474,19 @@
       "vendor": "natura",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-11-28T13:49:42.115Z",
+      "timestamp": "2026-11-29T13:57:33.184Z",
       "success": true,
-      "loadTime": 1844,
+      "loadTime": 565,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1054 reviews",
+          "message": "Seção de avaliações presente com 1056 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1054,
+            "reviewCount": 1056,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -7605,7 +7605,7 @@
           "details": {
             "ratingValue": 4.8,
             "starCount": 0,
-            "ratingText": "4.8(1054) avaliações",
+            "ratingText": "4.8(1056) avaliações",
             "source": "dom",
             "productRating": 4.8
           }
@@ -7724,15 +7724,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-108404&sortField=created&sortOrder=desc&page=1&pageSize=1054&filterMedia=pictures"
+                "url": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-108404&sortField=created&sortOrder=desc&page=1&pageSize=1056&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-108404\",\"aggregatedRating\":4.8,\"reviewsCount\":1054,\"recommendedPercentage\":97.6280834914611,\"reviews\":[{\"id\":\"6abd234798f71c19d8631963\",\"createdAt\":\"2026-09-30T14:57:11.419Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATBRA-108404\",\"aggregatedRating\":4.8,\"reviewsCount\":1056,\"recommendedPercentage\":97.63257575757575,\"reviews\":[{\"id\":\"6abd234798f71c19d8631963\",\"createdAt\":\"2026-09-30T14:57:11.419Z\",\"ra"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:49:42.161Z",
+        "capturedAt": "2026-11-29T13:57:33.221Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -8116,7 +8116,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:49:50.290Z",
+        "capturedAt": "2026-11-29T13:57:39.852Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -8333,9 +8333,9 @@
       "vendor": "natura",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-11-28T13:50:31.973Z",
+      "timestamp": "2026-11-29T13:58:21.384Z",
       "success": true,
-      "loadTime": 1843,
+      "loadTime": 1669,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -8421,9 +8421,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 44 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_NATBRA]",
+          "message": "Vitrine presente com 45 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_NATBRA]",
           "details": {
-            "productCount": 44,
+            "productCount": 45,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_NATBRA",
             "einsteinCampaignCount": 12
@@ -8591,7 +8591,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:50:32.016Z",
+        "capturedAt": "2026-11-29T13:58:21.418Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -8975,7 +8975,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:50:39.638Z",
+        "capturedAt": "2026-11-29T13:58:28.954Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -9191,9 +9191,9 @@
       "url": "https://www.natura.com.br/p/base-serum-nude-me-una-30-ml/NATBRA-110181",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:50:14.180Z",
+      "timestamp": "2026-11-29T13:58:06.899Z",
       "success": true,
-      "loadTime": 4018,
+      "loadTime": 3207,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -9279,12 +9279,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
           "details": {
             "productCount": 59,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
+            "einsteinCampaignCount": 0
           }
         },
         {
@@ -9292,9 +9292,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 40 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 41 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 40,
+            "productCount": 41,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -9456,7 +9456,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:50:14.234Z",
+        "capturedAt": "2026-11-29T13:58:06.931Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -9890,7 +9890,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:50:24.633Z",
+        "capturedAt": "2026-11-29T13:58:16.012Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -10115,9 +10115,9 @@
       "url": "https://www.natura.com.br/p/corretivo-cobertura-extrema-24h-una-8-ml/NATBRA-122112",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:51:07.673Z",
+      "timestamp": "2026-11-29T13:58:58.465Z",
       "success": true,
-      "loadTime": 2879,
+      "loadTime": 3048,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -10379,7 +10379,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:51:07.728Z",
+        "capturedAt": "2026-11-29T13:58:58.511Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -10813,7 +10813,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:51:16.825Z",
+        "capturedAt": "2026-11-29T13:59:07.191Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -11038,19 +11038,19 @@
       "url": "https://www.natura.com.br/p/deo-colonia-kaiak-ultra-masculino-100ml/NATBRA-169786",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:51:59.788Z",
+      "timestamp": "2026-11-29T13:59:50.278Z",
       "success": true,
-      "loadTime": 2488,
+      "loadTime": 2179,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 683 reviews",
+          "message": "Seção de avaliações presente com 684 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 683,
+            "reviewCount": 684,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -11125,12 +11125,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 59,
+            "productCount": 60,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -11138,12 +11138,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 33 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 36,
+            "productCount": 33,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -11168,7 +11168,7 @@
           "details": {
             "ratingValue": 4.7,
             "starCount": 0,
-            "ratingText": "4.7(683) avaliações",
+            "ratingText": "4.7(684) avaliações",
             "source": "dom",
             "productRating": 4.7
           }
@@ -11294,15 +11294,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-169786&sortField=created&sortOrder=desc&page=1&pageSize=683&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-169786&sortField=created&sortOrder=desc&page=1&pageSize=684&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-169786\",\"aggregatedRating\":4.7,\"reviewsCount\":683,\"recommendedPercentage\":98.38945827232797,\"reviews\":[{\"id\":\"6b0591abff96904a6a8dd135\",\"createdAt\":\"2026-11-24T13:31:23.932Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATBRA-169786\",\"aggregatedRating\":4.7,\"reviewsCount\":684,\"recommendedPercentage\":98.39181286549707,\"reviews\":[{\"id\":\"6b0591abff96904a6a8dd135\",\"createdAt\":\"2026-11-24T13:31:23.932Z\",\"rat"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:51:59.844Z",
+        "capturedAt": "2026-11-29T13:59:50.301Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -11736,7 +11736,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:52:08.440Z",
+        "capturedAt": "2026-11-29T13:59:58.137Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -11961,9 +11961,9 @@
       "url": "https://www.natura.com.br/p/oleo-em-creme-ultranutritivo-restaurador-tododia-jambo-rosa-e-flor-de-caju-200-ml/NATBRA-172407",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:52:52.834Z",
+      "timestamp": "2026-11-29T14:00:41.578Z",
       "success": true,
-      "loadTime": 2474,
+      "loadTime": 1122,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -12049,12 +12049,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 57 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 58 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 57,
+            "productCount": 58,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -12062,12 +12062,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 33 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 33,
+            "productCount": 36,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -12232,7 +12232,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:52:52.881Z",
+        "capturedAt": "2026-11-29T14:00:41.610Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -12666,7 +12666,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:53:01.141Z",
+        "capturedAt": "2026-11-29T14:00:48.054Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -12891,19 +12891,19 @@
       "url": "https://www.natura.com.br/p/sabonete-em-barra-puro-vegetal-tododia-algodao-5-un-de-90-g-cada/NATBRA-2830",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:53:44.253Z",
+      "timestamp": "2026-11-29T14:01:31.333Z",
       "success": true,
-      "loadTime": 1259,
+      "loadTime": 520,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1315 reviews",
+          "message": "Seção de avaliações presente com 1317 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1315,
+            "reviewCount": 1317,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -12979,12 +12979,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 56 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 57 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 56,
+            "productCount": 57,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -12992,12 +12992,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 33 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 36,
+            "productCount": 33,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -13022,7 +13022,7 @@
           "details": {
             "ratingValue": 4.9,
             "starCount": 0,
-            "ratingText": "4.9(1315) avaliações",
+            "ratingText": "4.9(1317) avaliações",
             "source": "dom",
             "productRating": 4.9
           }
@@ -13148,15 +13148,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-2830&sortField=created&sortOrder=desc&page=1&pageSize=1315&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-2830&sortField=created&sortOrder=desc&page=1&pageSize=1317&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-2830\",\"aggregatedRating\":4.9,\"reviewsCount\":1315,\"recommendedPercentage\":99.54372623574145,\"reviews\":[{\"id\":\"6aa862ef6d6d4c7330851ca5\",\"createdAt\":\"2026-09-14T21:11:11.491Z\",\"rati"
+            "bodyPreview": "{\"productId\":\"NATBRA-2830\",\"aggregatedRating\":4.9,\"reviewsCount\":1317,\"recommendedPercentage\":99.54441913439635,\"reviews\":[{\"id\":\"6aa862ef6d6d4c7330851ca5\",\"createdAt\":\"2026-09-14T21:11:11.491Z\",\"rati"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:53:44.308Z",
+        "capturedAt": "2026-11-29T14:01:31.357Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -13590,7 +13590,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:53:52.259Z",
+        "capturedAt": "2026-11-29T14:01:39.604Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -13815,19 +13815,19 @@
       "url": "https://www.natura.com.br/p/creme-hidratante-para-as-maos-ekos-castanha-75-g/NATBRA-70983",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:54:37.571Z",
+      "timestamp": "2026-11-29T14:02:22.644Z",
       "success": true,
-      "loadTime": 2100,
+      "loadTime": 1217,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 475 reviews",
+          "message": "Seção de avaliações presente com 476 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 475,
+            "reviewCount": 476,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -13903,12 +13903,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
             "productCount": 60,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -13946,7 +13946,7 @@
           "details": {
             "ratingValue": 5,
             "starCount": 0,
-            "ratingText": "5.0(475) avaliações",
+            "ratingText": "5.0(476) avaliações",
             "source": "dom",
             "productRating": 5
           }
@@ -14079,15 +14079,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-70983&sortField=created&sortOrder=desc&page=1&pageSize=475&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-70983&sortField=created&sortOrder=desc&page=1&pageSize=476&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-70983\",\"aggregatedRating\":5,\"reviewsCount\":475,\"recommendedPercentage\":99.1578947368421,\"reviews\":[{\"id\":\"6aebc675f9e97453def0a020\",\"createdAt\":\"2026-11-04T23:57:41.763Z\",\"rating\""
+            "bodyPreview": "{\"productId\":\"NATBRA-70983\",\"aggregatedRating\":5,\"reviewsCount\":476,\"recommendedPercentage\":99.15966386554622,\"reviews\":[{\"id\":\"6aebc675f9e97453def0a020\",\"createdAt\":\"2026-11-04T23:57:41.763Z\",\"rating"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:54:37.623Z",
+        "capturedAt": "2026-11-29T14:02:22.668Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -14521,7 +14521,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:54:45.791Z",
+        "capturedAt": "2026-11-29T14:02:29.653Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -14746,9 +14746,9 @@
       "url": "https://www.natura.com.br/p/desodorante-perfume-essencial-masculino-100-ml/NATBRA-76420",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:55:29.721Z",
+      "timestamp": "2026-11-29T14:03:11.952Z",
       "success": true,
-      "loadTime": 4030,
+      "loadTime": 509,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -15011,7 +15011,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:55:29.759Z",
+        "capturedAt": "2026-11-29T14:03:11.981Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -15445,7 +15445,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:55:39.978Z",
+        "capturedAt": "2026-11-29T14:03:18.582Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -15670,19 +15670,19 @@
       "url": "https://www.natura.com.br/p/mamae-e-bebe-agua-de-colonia-100-ml/NATBRA-92786",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-11-28T13:56:23.415Z",
+      "timestamp": "2026-11-29T14:04:02.216Z",
       "success": true,
-      "loadTime": 644,
+      "loadTime": 1082,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1121 reviews",
+          "message": "Seção de avaliações presente com 1125 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1121,
+            "reviewCount": 1125,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -15801,7 +15801,7 @@
           "details": {
             "ratingValue": 4,
             "starCount": 0,
-            "ratingText": "4.0(1121) avaliações",
+            "ratingText": "4.0(1125) avaliações",
             "source": "dom",
             "productRating": 4
           }
@@ -15921,15 +15921,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-92786&sortField=created&sortOrder=desc&page=1&pageSize=1121&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-92786&sortField=created&sortOrder=desc&page=1&pageSize=1125&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-92786\",\"aggregatedRating\":4,\"reviewsCount\":1121,\"recommendedPercentage\":75.55753791257806,\"reviews\":[{\"id\":\"6af8fff61909647d7c524aab\",\"createdAt\":\"2026-11-15T00:42:30.485Z\",\"ratin"
+            "bodyPreview": "{\"productId\":\"NATBRA-92786\",\"aggregatedRating\":4,\"reviewsCount\":1125,\"recommendedPercentage\":75.64444444444445,\"reviews\":[{\"id\":\"6af8fff61909647d7c524aab\",\"createdAt\":\"2026-11-15T00:42:30.485Z\",\"ratin"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:56:23.450Z",
+        "capturedAt": "2026-11-29T14:04:02.239Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -16363,7 +16363,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:56:29.785Z",
+        "capturedAt": "2026-11-29T14:04:09.104Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -16588,9 +16588,9 @@
       "url": "https://www.natura.cl/p/kaiak-urbe-eau-de-toilette-masculino-100-ml/NATCHL-111172",
       "vendor": "natura",
       "country": "CL",
-      "timestamp": "2026-11-28T13:51:19.808Z",
+      "timestamp": "2026-11-29T13:59:08.814Z",
       "success": true,
-      "loadTime": 1768,
+      "loadTime": 2186,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -16853,7 +16853,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:51:20.226Z",
+        "capturedAt": "2026-11-29T13:59:09.053Z",
         "locale": "es-CL",
         "product_reviews": {
           "enabled": true,
@@ -17287,7 +17287,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:51:28.041Z",
+        "capturedAt": "2026-11-29T13:59:17.152Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -17501,9 +17501,9 @@
       "url": "https://www.natura.cl/p/homem-potence-edp-masculino-homem-100ml/NATCHL-81950",
       "vendor": "natura",
       "country": "CL",
-      "timestamp": "2026-11-28T13:52:13.292Z",
+      "timestamp": "2026-11-29T14:00:00.537Z",
       "success": true,
-      "loadTime": 1770,
+      "loadTime": 1780,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -17759,7 +17759,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:52:13.498Z",
+        "capturedAt": "2026-11-29T14:00:00.764Z",
         "locale": "es-CL",
         "product_reviews": {
           "enabled": true,
@@ -18193,7 +18193,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:52:21.426Z",
+        "capturedAt": "2026-11-29T14:00:08.271Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -18407,9 +18407,9 @@
       "url": "https://www.natura.com.co/p/eau-de-toilette-kaiak-aero-masculino-100-ml/NATCOL-111174",
       "vendor": "natura",
       "country": "CO",
-      "timestamp": "2026-11-28T13:51:54.703Z",
+      "timestamp": "2026-11-29T13:59:34.741Z",
       "success": true,
-      "loadTime": 1706,
+      "loadTime": 1762,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -18673,7 +18673,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:51:54.933Z",
+        "capturedAt": "2026-11-29T13:59:34.913Z",
         "locale": "es-CO",
         "product_reviews": {
           "enabled": true,
@@ -19107,7 +19107,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:52:03.169Z",
+        "capturedAt": "2026-11-29T13:59:43.082Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -19320,19 +19320,19 @@
       "url": "https://www.natura.com.co/p/eau-de-toilette-ekos-pitanga-femenino-150ml/NATCOL-73573",
       "vendor": "natura",
       "country": "CO",
-      "timestamp": "2026-11-28T13:52:44.753Z",
+      "timestamp": "2026-11-29T14:00:23.821Z",
       "success": true,
-      "loadTime": 2641,
+      "loadTime": 1092,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 39 reviews",
+          "message": "Seção de avaliações presente com 40 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 39,
+            "reviewCount": 40,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -19408,12 +19408,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 55 produto(s) [contentZone: CZ_CO_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 55 produto(s) [contentZone: CZ_CO_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
           "details": {
             "productCount": 55,
             "title": "",
-            "einsteinContentZone": "CZ_CO_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinContentZone": "CZ_CO_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
+            "einsteinCampaignCount": 0
           }
         },
         {
@@ -19451,7 +19451,7 @@
           "details": {
             "ratingValue": 4.8,
             "starCount": 0,
-            "ratingText": "4.8(39) evaluaciones",
+            "ratingText": "4.8(40) evaluaciones",
             "source": "dom",
             "productRating": 4.8
           }
@@ -19460,14 +19460,17 @@
           "feature": "Consistência da Nota (Rating)",
           "featureKey": "ratingConsistency",
           "passed": true,
-          "status": "pass",
-          "message": "Notas consistentes: produto=4.8 (API do produto (SSR)) | reviews=4.8.",
+          "status": "warning",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergência vista pela 1ª vez: aguardando o SFCC atualizar com a nota da Konfidency (até 1 dia).",
           "details": {
             "productRating": 4.8,
             "productRatingSource": "ssr",
-            "aggregatedRating": 4.8,
-            "roundedAggregatedRating": 4.8,
-            "reviewsApiUrl": "https://www.natura.com.co/bff-app-natura-colombia/reviews/v2/details?productId=NATCOL-73573"
+            "aggregatedRating": 4.9,
+            "roundedAggregatedRating": 4.9,
+            "reviewsApiUrl": "https://www.natura.com.co/bff-app-natura-colombia/reviews/v2/details?productId=NATCOL-73573",
+            "divergent": true,
+            "divergentSince": "2026-11-29T14:01:11.821Z",
+            "divergentForMs": 0
           }
         },
         {
@@ -19584,15 +19587,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.co/bff-app-natura-colombia/reviews/v2/details?productId=NATCOL-73573&sortField=created&sortOrder=desc&page=1&pageSize=39&filterMedia=pictures"
+                "url": "https://www.natura.com.co/bff-app-natura-colombia/reviews/v2/details?productId=NATCOL-73573&sortField=created&sortOrder=desc&page=1&pageSize=40&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATCOL-73573\",\"aggregatedRating\":4.8,\"reviewsCount\":39,\"recommendedPercentage\":100,\"reviews\":[{\"id\":\"6aea0065fa28e84f697e4660\",\"createdAt\":\"2026-11-02T14:05:51.900Z\",\"rating\":5,\"helpfulC"
+            "bodyPreview": "{\"productId\":\"NATCOL-73573\",\"aggregatedRating\":4.9,\"reviewsCount\":40,\"recommendedPercentage\":100,\"reviews\":[{\"id\":\"6b0b2e2ce588334e0fab0bb8\",\"createdAt\":\"2026-11-27T16:55:24.347Z\",\"rating\":5,\"helpfulC"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:52:44.954Z",
+        "capturedAt": "2026-11-29T14:00:23.960Z",
         "locale": "es-CO",
         "product_reviews": {
           "enabled": true,
@@ -20026,7 +20029,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:52:55.800Z",
+        "capturedAt": "2026-11-29T14:00:31.533Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -20141,7 +20144,7 @@
           "internalShippingCalculation": true,
           "konfidencyProductReviewLink": true,
           "latLong": false,
-          "liveShopping": false,
+          "liveShopping": true,
           "location": false,
           "maxAllowedCoupons": 1,
           "messageLateDeliveryOrder": false,
@@ -20239,9 +20242,9 @@
       "url": "https://www.natura.com.mx/p/kaiak-urbe-eau-de-toilette-masculino/NATMEX-111172",
       "vendor": "natura",
       "country": "MX",
-      "timestamp": "2026-11-28T13:53:02.975Z",
+      "timestamp": "2026-11-29T14:00:47.438Z",
       "success": false,
-      "loadTime": 1319,
+      "loadTime": 1481,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -20327,9 +20330,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 50 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 49 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 50,
+            "productCount": 49,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -20340,9 +20343,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 35 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 36,
+            "productCount": 35,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -20380,7 +20383,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.8. Divergente desde 14/11, 08:59 (14 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.8. Divergente desde 14/11, 08:59 (15 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 5,
             "productRatingSource": "ssr",
@@ -20389,7 +20392,7 @@
             "reviewsApiUrl": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-111172",
             "divergent": true,
             "divergentSince": "2026-11-14T11:59:31.882Z",
-            "divergentForMs": 1216462166
+            "divergentForMs": 1303322947
           },
           "newFailure": false,
           "failingSince": "2026-11-15T12:30:00.261Z"
@@ -20453,11 +20456,11 @@
           "featureKey": "contentBanners",
           "passed": true,
           "status": "pass",
-          "message": "4 banner(s) de conteúdo carregado(s) corretamente (4 seção/seções)",
+          "message": "3 banner(s) de conteúdo carregado(s) corretamente (3 seção/seções)",
           "details": {
-            "sectionCount": 4,
-            "totalBanners": 4,
-            "loadedCount": 4,
+            "sectionCount": 3,
+            "totalBanners": 3,
+            "loadedCount": 3,
             "brokenCount": 0
           }
         },
@@ -20515,9 +20518,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATMEX-111172_fullpage_1795874034049.png",
+      "pageScreenshot": "screenshots/NATMEX-111172_fullpage_1795960894830.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:53:03.430Z",
+        "capturedAt": "2026-11-29T14:00:47.669Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": true,
@@ -20951,7 +20954,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:53:12.415Z",
+        "capturedAt": "2026-11-29T14:00:54.768Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -21165,9 +21168,9 @@
       "url": "https://www.natura.com.mx/p/natura-homem-eau-de-parfum-masculino-potence/NATMEX-81950",
       "vendor": "natura",
       "country": "MX",
-      "timestamp": "2026-11-28T13:53:57.931Z",
+      "timestamp": "2026-11-29T14:01:37.236Z",
       "success": false,
-      "loadTime": 1061,
+      "loadTime": 1164,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -21267,9 +21270,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 35 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 35,
+            "productCount": 36,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -21307,7 +21310,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.9. Divergente desde 05/11, 09:59 (23 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.9. Divergente desde 05/11, 09:59 (24 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 5,
             "productRatingSource": "ssr",
@@ -21316,10 +21319,10 @@
             "reviewsApiUrl": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-81950",
             "divergent": true,
             "divergentSince": "2026-11-05T12:59:06.052Z",
-            "divergentForMs": 1990538505
+            "divergentForMs": 2077397315
           },
           "newFailure": false,
-          "failingSince": "2026-11-13T12:51:42.623Z"
+          "failingSince": "2026-11-14T11:59:32.933Z"
         },
         {
           "feature": "Selo \"Melhor avaliado\"",
@@ -21436,9 +21439,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATMEX-81950_fullpage_1795874084558.png",
+      "pageScreenshot": "screenshots/NATMEX-81950_fullpage_1795960943368.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:53:58.202Z",
+        "capturedAt": "2026-11-29T14:01:37.393Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": true,
@@ -21558,7 +21561,7 @@
           "enable_conversational_search_app": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":true,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":true,\"pt-BR-ML\":true}",
-          "enable_crmbonus_cashback": "{\"pt-BR\":true,\"es-AR\":false,\"es-CO\":false,\"es-CL\":false,\"es-PE\":false,\"es-MX\":false}",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_descount_amount_tag_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false,\"pt-BR-ML\":false}",
@@ -21872,7 +21875,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:54:05.345Z",
+        "capturedAt": "2026-11-29T14:01:45.134Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -22086,9 +22089,9 @@
       "url": "https://www.natura.com.pe/p/kaiak-eau-de-toilette-masculino-urbe-100-ml/NATPER-111172",
       "vendor": "natura",
       "country": "PE",
-      "timestamp": "2026-11-28T13:53:44.727Z",
+      "timestamp": "2026-11-29T14:01:11.841Z",
       "success": true,
-      "loadTime": 2169,
+      "loadTime": 1057,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -22109,18 +22112,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 22/11/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su fragancia agradable, fresca y masculina, y la recomiendan para el uso diario y como regalo. Algunos valoran que perdura en la piel.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 28/11/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma agradable, fresco y masculino, ideal para el uso diario y el verano; varios lo consideran una buena opción para regalar.\"",
           "details": {
             "apiUrl": "https://www.natura.com.pe/bff-app-natura-peru/reviews/v2/details?productId=NATPER-111172",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-11-22T21:13:30.444Z",
-              "text": "Los clientes destacan su fragancia agradable, fresca y masculina, y la recomiendan para el uso diario y como regalo. Algunos valoran que perdura en la piel.",
+              "processedDate": "2026-11-28T02:28:29.827Z",
+              "text": "Los clientes destacan su aroma agradable, fresco y masculino, ideal para el uso diario y el verano; varios lo consideran una buena opción para regalar.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "Los clientes destacan su fragancia agradable, fresca y masculina, y la recomiendan para el uso diario y como regalo. Algunos valoran que perdura en la piel."
+            "pageText": "Los clientes destacan su aroma agradable, fresco y masculino, ideal para el uso diario y el verano; varios lo consideran una buena opción para regalar."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -22288,11 +22291,11 @@
           "featureKey": "contentBanners",
           "passed": true,
           "status": "pass",
-          "message": "3 banner(s) de conteúdo carregado(s) corretamente (3 seção/seções)",
+          "message": "4 banner(s) de conteúdo carregado(s) corretamente (4 seção/seções)",
           "details": {
-            "sectionCount": 3,
-            "totalBanners": 3,
-            "loadedCount": 3,
+            "sectionCount": 4,
+            "totalBanners": 4,
+            "loadedCount": 4,
             "brokenCount": 0
           }
         },
@@ -22351,7 +22354,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:53:45.004Z",
+        "capturedAt": "2026-11-29T14:01:12.038Z",
         "locale": "es-PE",
         "product_reviews": {
           "enabled": true,
@@ -22785,7 +22788,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:53:53.327Z",
+        "capturedAt": "2026-11-29T14:01:18.871Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -22997,9 +23000,9 @@
       "url": "https://www.natura.com.pe/p/humor-eau-de-toilette-femenina-meu-primeiro-humor-75-ml/NATPER-64746",
       "vendor": "natura",
       "country": "PE",
-      "timestamp": "2026-11-28T13:54:37.456Z",
+      "timestamp": "2026-11-29T14:02:02.238Z",
       "success": true,
-      "loadTime": 1008,
+      "loadTime": 992,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -23269,7 +23272,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-11-28T13:54:37.634Z",
+        "capturedAt": "2026-11-29T14:02:02.367Z",
         "locale": "es-PE",
         "product_reviews": {
           "enabled": true,
@@ -23703,7 +23706,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-11-28T13:54:46.372Z",
+        "capturedAt": "2026-11-29T14:02:10.126Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
