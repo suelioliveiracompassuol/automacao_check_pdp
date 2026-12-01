@@ -21,6 +21,7 @@ import {
   checkReviewPhotos,
   checkReviewRecommendation,
   checkReviewSort,
+  setupReviewPhotosCapture,
 } from "../checks/reviewFeatures.js";
 
 const ORIGIN = "https://pdp.test";
@@ -226,7 +227,21 @@ test.describe("Avaliações: produto sem avaliações e ramos de falha", () => {
     }
   });
 
-  test("fotos: filtro de mídia sem fotos na primeira página é warning", async ({ page }) => {
+  test("fotos: tela sem foto mas API da 1ª página com foto é falha", async ({ page }) => {
+    setupReviewPhotosCapture(page, "NATBRA-1");
+    await servePage(page, reviewsPage({ count: 12, inner: FILTER }), {
+      "/reviews/v2/details": { body: JSON.stringify({ reviews: [{ pictures: [{}, {}] }, { pictures: [] }] }) },
+    });
+    // Another product's call doesn't count
+    await call(page, `${ORIGIN}/reviews/v2/details?productId=NATBRA-2&page=1&pageSize=4`);
+    expect((await checkReviewPhotos(page)).status).toBe("warning");
+    await call(page, `${ORIGIN}/reviews/v2/details?productId=NATBRA-1&sortField=helpfulScore&page=1&pageSize=4`);
+    const r = await checkReviewPhotos(page);
+    expect(r.status).toBe("fail");
+    expect(r.message).toContain("API retorna 2 foto(s)");
+  });
+
+  test("fotos: filtro de mídia sem fotos na primeira página é warning (sem API para comparar)", async ({ page }) => {
     await servePage(page, reviewsPage({ count: 12, inner: FILTER }));
     const r = await checkReviewPhotos(page);
     expect(r.status).toBe("warning");

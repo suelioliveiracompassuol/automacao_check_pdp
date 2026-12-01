@@ -10,6 +10,7 @@ export {
   checkReviewSort,
   checkReviewPhotos,
   checkReviewRecommendation,
+  setupReviewPhotosCapture,
 } from "./reviewFeatures.js";
 export {
   checkBrandShowcase,

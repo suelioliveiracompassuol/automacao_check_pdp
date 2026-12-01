@@ -6,12 +6,12 @@
     "channel": "ecommerce",
     "url": "https://www.natura.com.co/p/eau-de-toilette-ekos-pitanga-femenino-150ml/NATCOL-73573",
     "browser": "firefox",
-    "capturedAt": "2026-11-10T13:39:55.670Z"
+    "capturedAt": "2026-11-30T17:42:04.285Z"
   },
   "live": {
     "productVariations": {
       "status": "na",
-      "message": "Produto sem múltiplas variações (0 variação detectada via dom) — seletor de variações não se aplica."
+      "message": "Produto sem múltiplas variações (1 variação detectada via ssr) — seletor de variações não se aplica."
     },
     "reviewFilter": {
       "status": "pass",
@@ -22,8 +22,8 @@
       "message": "Dropdown de ordenação de avaliações presente"
     },
     "reviewPhotos": {
-      "status": "warning",
-      "message": "Feature de fotos habilitada (filtro de mídia presente), mas nenhuma avaliação com foto na página atual"
+      "status": "pass",
+      "message": "Filtro de mídia presente; produto sem avaliações com foto (API)"
     },
     "reviewRecommendation": {
       "status": "pass",
@@ -43,7 +43,7 @@
     },
     "minStockBadge": {
       "status": "pass",
-      "message": "API do produto não retorna minStockBadge do tipo minStockAlert para NATCOL-73573 e o selo \"últimas unidades\" corretamente não é exibido (via ssr)."
+      "message": "API do produto retorna minStockBadge do tipo minStockAlert para NATCOL-73573 e o selo \"últimas unidades\" está visível (via ssr)."
     },
     "i18nKeys": {
       "status": "pass",

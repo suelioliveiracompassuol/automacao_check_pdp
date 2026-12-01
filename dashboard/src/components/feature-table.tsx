@@ -56,9 +56,9 @@ export function FailureAge({ feature }: { feature: CheckResult }) {
       return (
         <span
           className="mt-1 block whitespace-nowrap text-[10px] text-low-emphasis"
-          title="Falhando desde"
+          title="Primeira execução em que este check falhou para este SKU. Pode ser posterior à data citada na mensagem (ex.: início da divergência de nota, que só vira falha depois da carência)."
         >
-          desde{' '}
+          falhando desde{' '}
           {since.toLocaleDateString('pt-BR', {
             day: '2-digit',
             month: '2-digit',

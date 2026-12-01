@@ -22,8 +22,8 @@
       "message": "Dropdown de ordenação de avaliações presente"
     },
     "reviewPhotos": {
-      "status": "warning",
-      "message": "Feature de fotos habilitada (filtro de mídia presente), mas nenhuma avaliação com foto na página atual"
+      "status": "pass",
+      "message": "Filtro de mídia presente; produto sem avaliações com foto (API)"
     },
     "reviewRecommendation": {
       "status": "pass",

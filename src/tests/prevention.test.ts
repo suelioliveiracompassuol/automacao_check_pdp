@@ -122,6 +122,20 @@ test.describe("Falha nova × falha que persiste", () => {
     expect(count).toBe(2);
   });
 
+  test("desde quando passa de run em run, além da janela de execuções lidas", () => {
+    // Only the newest run is in the window, but it already recorded a streak from 05/11
+    const window: PreviousRun[] = [
+      {
+        runId: "r20",
+        startTime: "2026-11-20",
+        results: [result("A", [{ ...check("rating", "fail"), newFailure: false, failingSince: "2026-11-05T08:00:00Z" }], "2026-11-20T08:00:00Z")],
+      },
+    ];
+    const current = [result("A", [check("rating", "fail")], "2026-11-21T08:00:00Z")];
+    markNewFailures(current, buildFeatureHistory(window));
+    expect(current[0].features[0]).toMatchObject({ newFailure: false, failingSince: "2026-11-05T08:00:00Z" });
+  });
+
   test("readPreviousRuns lê o índice do mais novo para o mais antigo e pula runs sem report", () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "hist-"));
     fs.writeFileSync(

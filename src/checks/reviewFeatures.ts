@@ -215,12 +215,71 @@ export async function checkReviewSort(page: Page): Promise<CheckResult> {
 }
 
 /**
+ * What the reviews API (/reviews/v2/details) said about photos, read before the checker runs.
+ * The PDP makes two calls (seen in every Web capture in src/tests/fixtures/web): the first page of
+ * the default list (pageSize=4, `pictures` per review) and, for the media filter, one with
+ * `filterMedia=pictures` that lists every review with photos of the product.
+ */
+export interface CapturedReviewPhotos {
+  /** Photos in the first page of the default list (what the screen shows first). */
+  firstPagePictures?: number;
+  /** Reviews with photos in the whole product (filterMedia=pictures call). */
+  photoReviews?: number;
+}
+
+export const reviewPhotosCache = new WeakMap<Page, CapturedReviewPhotos>();
+
+type ReviewsBody = { reviews?: { pictures?: unknown[] }[] };
+
+const picturesIn = (reviews: ReviewsBody["reviews"]) =>
+  (reviews ?? []).reduce((n, r) => n + (Array.isArray(r.pictures) ? r.pictures.length : 0), 0);
+
+/** Must be called before page.goto. Only the SKU's own calls count (other products' are ignored). */
+export function setupReviewPhotosCapture(page: Page, expectedProductId: string): void {
+  page.on("response", async (response) => {
+    const url = response.url();
+    if (!url.includes("/reviews/v2/details") || response.status() !== 200) {
+      return;
+    }
+    let params: URLSearchParams;
+    try {
+      params = new URL(url).searchParams;
+    } catch {
+      return;
+    }
+    if (params.get("productId") !== expectedProductId || (params.get("page") ?? "1") !== "1") {
+      return;
+    }
+    const isMediaCall = params.get("filterMedia") === "pictures";
+    const current = reviewPhotosCache.get(page) ?? {};
+    // The first call of each kind is the one the page renders first
+    if (isMediaCall ? current.photoReviews !== undefined : current.firstPagePictures !== undefined) {
+      return;
+    }
+    try {
+      const body = (await response.json()) as ReviewsBody;
+      const latest = reviewPhotosCache.get(page) ?? {};
+      reviewPhotosCache.set(
+        page,
+        isMediaCall
+          ? { ...latest, photoReviews: (body.reviews ?? []).filter((r) => picturesIn([r]) > 0).length }
+          : { ...latest, firstPagePictures: picturesIn(body.reviews) },
+      );
+    } catch {
+      // non-JSON / aborted response
+    }
+  });
+}
+
+/**
  * Check if review photos feature is active.
  *
  * Structural detection:
  * - Checks for review card images (img with h-32 w-32 classes) inside #reviews
- * - If no review photos exist in current reviews, reports as warning (feature may be enabled but no photos uploaded)
  * - The filter icon presence confirms the photos/media feature is enabled
+ * - No photo on screen is judged against the reviews API (setupReviewPhotosCapture): fail when the
+ *   API's first page has photos, pass when it has none and the filter is there; warning only when
+ *   the API wasn't captured
  */
 export async function checkReviewPhotos(page: Page): Promise<CheckResult> {
   const featureKey = "reviewPhotos";
@@ -279,7 +338,35 @@ export async function checkReviewPhotos(page: Page): Promise<CheckResult> {
       };
     }
 
-    // No photos in current reviews, but check if feature is enabled via filter
+    // No photo on screen: the reviews API tells "none to show" from "not shown"
+    const api = reviewPhotosCache.get(page);
+    if (api?.firstPagePictures !== undefined && api.firstPagePictures > 0) {
+      return {
+        feature,
+        featureKey,
+        passed: false,
+        status: "fail",
+        message: `API retorna ${api.firstPagePictures} foto(s) na 1ª página de avaliações, mas nenhuma aparece na tela`,
+        details: { photoCount: 0, filterPresent: reviewPhotos.hasFilter, apiFirstPagePictures: api.firstPagePictures, apiPhotoReviews: api.photoReviews },
+      };
+    }
+    if (reviewPhotos.hasFilter && api?.firstPagePictures === 0) {
+      return {
+        feature,
+        featureKey,
+        passed: true,
+        status: "pass",
+        message:
+          api.photoReviews === undefined
+            ? "Filtro de mídia presente; nenhuma foto na 1ª página de avaliações (API)"
+            : api.photoReviews === 0
+              ? "Filtro de mídia presente; produto sem avaliações com foto (API)"
+              : `Filtro de mídia presente; ${api.photoReviews} avaliação(ões) com foto no produto, nenhuma na 1ª página (API)`,
+        details: { photoCount: 0, filterPresent: true, apiFirstPagePictures: 0, apiPhotoReviews: api.photoReviews },
+      };
+    }
+
+    // API not captured: the filter says the feature is on, but nothing to compare with
     if (reviewPhotos.hasFilter) {
       return {
         feature,
@@ -287,7 +374,7 @@ export async function checkReviewPhotos(page: Page): Promise<CheckResult> {
         passed: true,
         status: "warning",
         message:
-          "Feature de fotos habilitada (filtro de mídia presente), mas nenhuma avaliação com foto na página atual",
+          "Feature de fotos habilitada (filtro de mídia presente), mas nenhuma avaliação com foto na página atual (API de avaliações não capturada para comparar)",
         details: { photoCount: 0, filterPresent: true },
       };
     }

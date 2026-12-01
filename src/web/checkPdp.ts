@@ -19,6 +19,7 @@ import {
 import { checkI18nKeys } from "../checks/i18n.js";
 import { setupProductBadgesCapture } from "../checks/productBadges.js";
 import { setupProductVariationsCapture } from "../checks/productVariations.js";
+import { setupReviewPhotosCapture } from "../checks/reviewFeatures.js";
 import { captureRatingFromDOM, setupRatingConsistencyCapture } from "../checks/ratingConsistency.js";
 import {
   COUNTRY_TO_LOCALE,
@@ -100,6 +101,8 @@ function registerPreNavigationCaptures(page: Page, params: CheckPdpParams): PreN
   setupProductBadgesCapture(page, sku.sku);
   // aiSummary from /reviews/v2/details
   setupAiReviewSummaryCapture(page, sku.sku);
+  // reviewPhotos: photos in the reviews API, to judge a screen without photos
+  setupReviewPhotosCapture(page, sku.sku);
 
   return captures;
 }

@@ -23,6 +23,7 @@ import { PDP_ENDPOINT_RULES } from "../checks/configs/endpoints-rules.js";
 import { setupEndpointMonitor } from "../checks/endpointResponse.js";
 import { checkProductVariations, setupProductVariationsCapture } from "../checks/productVariations.js";
 import { setupProductBadgesCapture } from "../checks/productBadges.js";
+import { setupReviewPhotosCapture } from "../checks/reviewFeatures.js";
 import { setupRemoteConfigCapture, COUNTRY_TO_LOCALE, type RemoteConfigFlags } from "../checks/remoteConfig.js";
 import { extractRscPayload, findSsrProduct, parseRscRows } from "../checks/ssrProduct.js";
 import { PERSONAL_REVIEW_FIELDS, REDACTED } from "../fixtureRedaction.js";
@@ -75,6 +76,7 @@ async function openFixture(
   const collectRemoteConfig = setupRemoteConfigCapture(page, COUNTRY_TO_LOCALE[fx.meta.source.country] ?? "pt-BR");
   setupProductVariationsCapture(page, fx.meta.source.sku);
   setupProductBadgesCapture(page, fx.meta.source.sku);
+  setupReviewPhotosCapture(page, fx.meta.source.sku);
 
   const pageUrl = normalizeUrl(fx.meta.source.url);
   const byUrl = new Map<string, WebFixtureEntry[]>();
@@ -145,6 +147,14 @@ function defaultReviewsCall(fx: WebFixture): ReviewsApiBody | undefined {
   return e ? (JSON.parse(e.body!) as ReviewsApiBody) : undefined;
 }
 
+/** Reviews with photos in the whole product: the media filter's call (filterMedia=pictures). */
+function reviewsWithPhotos(fx: WebFixture): number | undefined {
+  const e = fx.entries.find(
+    (x) => x.url.includes("/reviews/v2/details") && x.url.includes("filterMedia=pictures") && x.status === 200 && x.body,
+  );
+  return e ? ((JSON.parse(e.body!) as ReviewsApiBody).reviews ?? []).filter((r) => (r.pictures ?? []).length > 0).length : undefined;
+}
+
 function picturesOnFirstPage(body: ReviewsApiBody): number {
   return (body.reviews ?? []).reduce((n, r) => n + (Array.isArray(r.pictures) ? r.pictures.length : 0), 0);
 }
@@ -205,9 +215,13 @@ function expectedFromNetwork(
     expected.reviewSort = { status: "pass" };
   }
 
-  // Photos: thumbnails on screen = pictures of the first page of reviews
+  // Photos: thumbnails on screen = pictures of the first page of reviews; with none there, a pass
+  // that reports how many reviews with photos the product has (the filter is on in every capture)
   const pictures = picturesOnFirstPage(reviews);
-  expected.reviewPhotos = pictures > 0 ? { status: "pass", photoCount: pictures } : { passes: false };
+  expected.reviewPhotos =
+    pictures > 0
+      ? { status: "pass", photoCount: pictures }
+      : { status: "pass", photoCount: 0, apiPhotoReviews: reviewsWithPhotos(fx) };
 
   // Recommendation: the percentage on screen is the API's, rounded
   const pct = reviews.recommendedPercentage ?? 0;

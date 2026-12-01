@@ -6,12 +6,12 @@
     "channel": "ecommerce",
     "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me/NATARG-00068",
     "browser": "firefox",
-    "capturedAt": "2026-11-10T13:39:24.129Z"
+    "capturedAt": "2026-11-30T17:41:16.476Z"
   },
   "live": {
     "productVariations": {
       "status": "pass",
-      "message": "Seletor de variações visível na página (18 variações detectadas via dom)."
+      "message": "Seletor de variações visível na página (18 variações detectadas via ssr)."
     },
     "reviewFilter": {
       "status": "pass",
@@ -22,8 +22,8 @@
       "message": "Dropdown de ordenação de avaliações presente"
     },
     "reviewPhotos": {
-      "status": "warning",
-      "message": "Feature de fotos habilitada (filtro de mídia presente), mas nenhuma avaliação com foto na página atual"
+      "status": "pass",
+      "message": "Filtro de mídia presente; produto sem avaliações com foto (API)"
     },
     "reviewRecommendation": {
       "status": "pass",

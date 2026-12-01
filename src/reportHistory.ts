@@ -76,6 +76,14 @@ export interface FeatureHistory {
   failingSince?: string;
 }
 
+/**
+ * When a failing result's streak started: the `failingSince` its own run recorded (which carries
+ * the streak beyond the lookback window), else the run's own time.
+ */
+function streakStartOf(f: CheckResult, when: string): string {
+  return f.failingSince && f.failingSince < when ? f.failingSince : when;
+}
+
 /** Per `resultKey|featureKey`, the feature's history over the previous runs (newest first). */
 export function buildFeatureHistory(runs: PreviousRun[]): Map<string, FeatureHistory> {
   const history = new Map<string, FeatureHistory>();
@@ -88,7 +96,10 @@ export function buildFeatureHistory(runs: PreviousRun[]): Map<string, FeatureHis
         const key = `${resultKey(result)}|${f.featureKey}`;
         const known = history.get(key);
         if (!known) {
-          history.set(key, { lastStatus: f.status, ...(isFailing(f.status) ? { failingSince: when } : {}) });
+          history.set(key, {
+            lastStatus: f.status,
+            ...(isFailing(f.status) ? { failingSince: streakStartOf(f, when) } : {}),
+          });
           if (!isFailing(f.status)) {
             streakClosed.add(key);
           }
@@ -98,7 +109,10 @@ export function buildFeatureHistory(runs: PreviousRun[]): Map<string, FeatureHis
           continue;
         }
         if (isFailing(f.status)) {
-          known.failingSince = when;
+          const start = streakStartOf(f, when);
+          if (!known.failingSince || start < known.failingSince) {
+            known.failingSince = start;
+          }
         } else {
           streakClosed.add(key);
         }
@@ -111,7 +125,7 @@ export function buildFeatureHistory(runs: PreviousRun[]): Map<string, FeatureHis
 /**
  * Marks this run's failing checks: `newFailure` when the newest previous run that checked the
  * SKU + feature didn't fail it (or none checked it), else `failingSince` with when the failing
- * streak started (as far back as the lookback goes). Returns how many failures are new.
+ * streak started (carried from run to run, so it isn't capped by the lookback). Returns how many failures are new.
  */
 export function markNewFailures(
   results: PdpCheckResult[],

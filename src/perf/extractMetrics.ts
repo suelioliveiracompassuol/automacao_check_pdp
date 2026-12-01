@@ -17,6 +17,7 @@ export type Lhr = {
       numericValue?: number;
       details?: Record<string, unknown> | null;
       title?: string;
+      score?: number | null;
     }
   >;
 };
@@ -103,6 +104,9 @@ export function extractLcpElement(lhr: Lhr): PerfLcpElement | null {
   };
 }
 
+/** Lighthouse shows an audit as passed from this score on (green), even with savings left. */
+const PASSED_AUDIT_SCORE = 0.9;
+
 export function extractOpportunities(
   lhr: Lhr,
   limit = 5,
@@ -115,7 +119,10 @@ export function extractOpportunities(
       | { type?: string; overallSavingsMs?: number }
       | undefined;
 
+    // A passed audit (e.g. a fast server response) still reports a few ms of savings: not an opportunity
+    const passed = typeof audit?.score === "number" && audit.score >= PASSED_AUDIT_SCORE;
     if (
+      !passed &&
       details?.type === "opportunity" &&
       typeof details?.overallSavingsMs === "number" &&
       details.overallSavingsMs > 0

@@ -112,7 +112,7 @@ export function applyRatingDivergenceGrace(
       ...feature,
       passed: false,
       status: "fail",
-      message: `${feature.message} Divergente desde ${sinceLabel} (${formatAge(age)}): a nota da Konfidency não chegou ao SFCC em 1 dia.`,
+      message: `${feature.message} Divergente desde ${sinceLabel} (${formatAge(age)}): estourou o prazo de 1 dia para o SFCC sincronizar a nota da Konfidency.`,
       details,
     };
   }

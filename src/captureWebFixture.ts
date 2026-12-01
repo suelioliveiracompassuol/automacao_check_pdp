@@ -32,7 +32,7 @@ import { loadSkusWithSource } from "./checks/configs/skus/skus.js";
 import { PDP_ENDPOINT_RULES } from "./checks/configs/endpoints-rules.js";
 import { setupEndpointMonitor } from "./checks/endpointResponse.js";
 import { dismissCookieBanner, scrollAndLoadContent } from "./checks/featureRunner.js";
-import { setupProductBadgesCapture, setupProductVariationsCapture } from "./checks/index.js";
+import { setupProductBadgesCapture, setupProductVariationsCapture, setupReviewPhotosCapture } from "./checks/index.js";
 import {
   REDACTED,
   redactPersonalFieldsInText,
@@ -212,6 +212,7 @@ async function main(): Promise<void> {
     const collectEndpoints = setupEndpointMonitor(page, PDP_ENDPOINT_RULES);
     setupProductVariationsCapture(page, sku.sku);
     setupProductBadgesCapture(page, sku.sku);
+    setupReviewPhotosCapture(page, sku.sku);
 
     console.log(`🌐 Abrindo ${url} (${useFirefox ? "firefox" : "chromium"})...`);
     const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });

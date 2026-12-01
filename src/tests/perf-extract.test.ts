@@ -82,6 +82,17 @@ test.describe("Métricas de Performance - extractOpportunities", () => {
       savingsMs: 450,
     });
   });
+
+  test("ignora auditoria aprovada que ainda reporta economia (ex.: resposta rápida do servidor)", () => {
+    // As in a real LHR: server-response-time with score 1 and 43 ms of "savings"
+    const lhr: Lhr = {
+      audits: {
+        "server-response-time": { title: "Server responded quickly", score: 1, details: { type: "opportunity", overallSavingsMs: 43 } },
+        "uses-responsive-images": { title: "Properly size images", score: 0.5, details: { type: "opportunity", overallSavingsMs: 10 } },
+      },
+    } as Lhr;
+    expect(extractOpportunities(lhr).map((o) => o.id)).toEqual(["uses-responsive-images"]);
+  });
 });
 
 test.describe("Métricas de Performance - isValidRun", () => {
