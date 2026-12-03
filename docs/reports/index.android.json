@@ -1,6 +1,374 @@
 {
   "reports": [
     {
+      "runId": "run_android_1795968060401",
+      "startTime": "2026-11-29T16:01:00.401Z",
+      "endTime": "2026-11-29T16:23:30.325Z",
+      "durationMs": 1349924,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795968060401/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795881523330",
+      "startTime": "2026-11-28T15:58:43.330Z",
+      "endTime": "2026-11-28T16:29:20.071Z",
+      "durationMs": 1836741,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795881523330/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795799667733",
+      "startTime": "2026-11-27T17:14:27.733Z",
+      "endTime": "2026-11-27T17:42:01.475Z",
+      "durationMs": 1653742,
+      "summary": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 1
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795799667733/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795714370104",
+      "startTime": "2026-11-26T17:32:50.104Z",
+      "endTime": "2026-11-26T18:08:06.794Z",
+      "durationMs": 2116690,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795714370104/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795628928036",
+      "startTime": "2026-11-25T17:48:48.036Z",
+      "endTime": "2026-11-25T18:12:56.491Z",
+      "durationMs": 1448455,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795628928036/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795545577696",
+      "startTime": "2026-11-24T18:39:37.696Z",
+      "endTime": "2026-11-24T19:16:21.959Z",
+      "durationMs": 2204263,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795545577696/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795460360364",
+      "startTime": "2026-11-23T18:59:20.364Z",
+      "endTime": "2026-11-23T19:31:16.737Z",
+      "durationMs": 1916373,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795460360364/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795359849380",
+      "startTime": "2026-11-22T15:04:09.380Z",
+      "endTime": "2026-11-22T15:34:05.954Z",
+      "durationMs": 1796574,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795359849380/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795273594200",
+      "startTime": "2026-11-21T15:06:34.200Z",
+      "endTime": "2026-11-21T15:36:27.284Z",
+      "durationMs": 1793084,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795273594200/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795105150388",
+      "startTime": "2026-11-19T16:19:10.388Z",
+      "endTime": "2026-11-19T16:40:13.706Z",
+      "durationMs": 1263318,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 1
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795105150388/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1795018303377",
+      "startTime": "2026-11-18T16:11:43.377Z",
+      "endTime": "2026-11-18T16:39:00.461Z",
+      "durationMs": 1637084,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1795018303377/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794933693982",
+      "startTime": "2026-11-17T16:41:33.982Z",
+      "endTime": "2026-11-17T17:12:29.041Z",
+      "durationMs": 1855059,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794933693982/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794847585810",
+      "startTime": "2026-11-16T16:46:25.810Z",
+      "endTime": "2026-11-16T17:17:21.296Z",
+      "durationMs": 1855486,
+      "summary": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 9
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794847585810/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794753113692",
+      "startTime": "2026-11-15T14:31:53.692Z",
+      "endTime": "2026-11-15T15:01:42.954Z",
+      "durationMs": 1789262,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794753113692/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794664666891",
+      "startTime": "2026-11-14T13:57:46.891Z",
+      "endTime": "2026-11-14T14:30:51.160Z",
+      "durationMs": 1984269,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794664666891/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794582435975",
+      "startTime": "2026-11-13T15:07:15.975Z",
+      "endTime": "2026-11-13T15:51:00.633Z",
+      "durationMs": 2624658,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794582435975/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794498405996",
+      "startTime": "2026-11-12T15:46:45.996Z",
+      "endTime": "2026-11-12T16:30:06.587Z",
+      "durationMs": 2600591,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794498405996/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794408962857",
+      "startTime": "2026-11-11T14:56:02.857Z",
+      "endTime": "2026-11-11T15:19:59.065Z",
+      "durationMs": 1436208,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794408962857/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794324343374",
+      "startTime": "2026-11-10T15:25:43.374Z",
+      "endTime": "2026-11-10T15:48:44.058Z",
+      "durationMs": 1380684,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794324343374/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794244224006",
+      "startTime": "2026-11-09T17:10:24.006Z",
+      "endTime": "2026-11-09T17:40:22.696Z",
+      "durationMs": 1798691,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794244224006/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794146688927",
+      "startTime": "2026-11-08T14:04:48.927Z",
+      "endTime": "2026-11-08T14:28:01.400Z",
+      "durationMs": 1392473,
+      "summary": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794146688927/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1794059113580",
+      "startTime": "2026-11-07T13:45:13.580Z",
+      "endTime": "2026-11-07T14:16:21.967Z",
+      "durationMs": 1868387,
+      "summary": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 1
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1794059113580/report.json",
+      "platform": "android"
+    },
+    {
+      "runId": "run_android_1793976441369",
+      "startTime": "2026-11-06T14:47:21.369Z",
+      "endTime": "2026-11-06T15:10:12.363Z",
+      "durationMs": 1370994,
+      "summary": {
+        "total": 11,
+        "passed": 10,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_android_1793976441369/report.json",
+      "platform": "android"
+    },
+    {
       "runId": "run_android_1793891487130",
       "startTime": "2026-11-05T15:11:27.130Z",
       "endTime": "2026-11-05T15:57:55.850Z",

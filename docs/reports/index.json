@@ -2,6 +2,381 @@
   "generatedAt": "2026-05-21T12:25:05Z",
   "reports": [
     {
+      "runId": "run_1796056086852",
+      "startTime": "2026-11-30T16:28:06.852Z",
+      "endTime": "2026-11-30T16:36:47.725Z",
+      "durationMs": 520873,
+      "summary": {
+        "total": 28,
+        "passed": 25,
+        "failed": 3,
+        "errors": 0,
+        "newFailures": 1
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1796056086852/report.json"
+    },
+    {
+      "runId": "run_1795960574505",
+      "startTime": "2026-11-29T13:56:14.505Z",
+      "endTime": "2026-11-29T14:04:48.504Z",
+      "durationMs": 513999,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795960574505/report.json"
+    },
+    {
+      "runId": "run_1795873702898",
+      "startTime": "2026-11-28T13:48:22.898Z",
+      "endTime": "2026-11-28T13:57:09.603Z",
+      "durationMs": 526705,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795873702898/report.json"
+    },
+    {
+      "runId": "run_1795790025487",
+      "startTime": "2026-11-27T14:33:45.487Z",
+      "endTime": "2026-11-27T14:42:35.557Z",
+      "durationMs": 530070,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795790025487/report.json"
+    },
+    {
+      "runId": "run_1795703948554",
+      "startTime": "2026-11-26T14:39:08.554Z",
+      "endTime": "2026-11-26T14:48:12.168Z",
+      "durationMs": 543614,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795703948554/report.json"
+    },
+    {
+      "runId": "run_1795619663122",
+      "startTime": "2026-11-25T15:14:23.122Z",
+      "endTime": "2026-11-25T15:22:56.440Z",
+      "durationMs": 513318,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795619663122/report.json"
+    },
+    {
+      "runId": "run_1795534120800",
+      "startTime": "2026-11-24T15:28:40.800Z",
+      "endTime": "2026-11-24T15:37:11.578Z",
+      "durationMs": 510778,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795534120800/report.json"
+    },
+    {
+      "runId": "run_1795448157699",
+      "startTime": "2026-11-23T15:35:57.699Z",
+      "endTime": "2026-11-23T15:44:45.143Z",
+      "durationMs": 527444,
+      "summary": {
+        "total": 28,
+        "passed": 25,
+        "failed": 3,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795448157699/report.json"
+    },
+    {
+      "runId": "run_1795352329352",
+      "startTime": "2026-11-22T12:58:49.352Z",
+      "endTime": "2026-11-22T13:07:16.889Z",
+      "durationMs": 507537,
+      "summary": {
+        "total": 28,
+        "passed": 24,
+        "failed": 4,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795352329352/report.json"
+    },
+    {
+      "runId": "run_1795266693253",
+      "startTime": "2026-11-21T13:11:33.253Z",
+      "endTime": "2026-11-21T13:20:30.870Z",
+      "durationMs": 537617,
+      "summary": {
+        "total": 28,
+        "passed": 24,
+        "failed": 4,
+        "errors": 0,
+        "newFailures": 2
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795266693253/report.json"
+    },
+    {
+      "runId": "run_1795182426620",
+      "startTime": "2026-11-20T13:47:06.620Z",
+      "endTime": "2026-11-20T13:55:52.144Z",
+      "durationMs": 525524,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795182426620/report.json"
+    },
+    {
+      "runId": "run_1795097363633",
+      "startTime": "2026-11-19T14:09:23.633Z",
+      "endTime": "2026-11-19T14:17:57.482Z",
+      "durationMs": 513849,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795097363633/report.json"
+    },
+    {
+      "runId": "run_1795009062380",
+      "startTime": "2026-11-18T13:37:42.380Z",
+      "endTime": "2026-11-18T13:46:33.097Z",
+      "durationMs": 530717,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1795009062380/report.json"
+    },
+    {
+      "runId": "run_1794924199082",
+      "startTime": "2026-11-17T14:03:19.082Z",
+      "endTime": "2026-11-17T14:11:44.299Z",
+      "durationMs": 505217,
+      "summary": {
+        "total": 28,
+        "passed": 25,
+        "failed": 3,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794924199082/report.json"
+    },
+    {
+      "runId": "run_1794835078689",
+      "startTime": "2026-11-16T13:17:58.689Z",
+      "endTime": "2026-11-16T13:26:44.841Z",
+      "durationMs": 526152,
+      "summary": {
+        "total": 28,
+        "passed": 23,
+        "failed": 3,
+        "errors": 2,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794835078689/report.json"
+    },
+    {
+      "runId": "run_1794745525339",
+      "startTime": "2026-11-15T12:25:25.339Z",
+      "endTime": "2026-11-15T12:34:12.625Z",
+      "durationMs": 527286,
+      "summary": {
+        "total": 28,
+        "passed": 25,
+        "failed": 3,
+        "errors": 0,
+        "newFailures": 2
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794745525339/report.json"
+    },
+    {
+      "runId": "run_1794657248890",
+      "startTime": "2026-11-14T11:54:08.890Z",
+      "endTime": "2026-11-14T12:02:54.276Z",
+      "durationMs": 525386,
+      "summary": {
+        "total": 28,
+        "passed": 27,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794657248890/report.json"
+    },
+    {
+      "runId": "run_1794573969792",
+      "startTime": "2026-11-13T12:46:09.792Z",
+      "endTime": "2026-11-13T12:54:40.645Z",
+      "durationMs": 510853,
+      "summary": {
+        "total": 28,
+        "passed": 27,
+        "failed": 1,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794573969792/report.json"
+    },
+    {
+      "runId": "run_1794490170875",
+      "startTime": "2026-11-12T13:29:30.875Z",
+      "endTime": "2026-11-12T13:38:08.975Z",
+      "durationMs": 518100,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794490170875/report.json"
+    },
+    {
+      "runId": "run_1794399649612",
+      "startTime": "2026-11-11T12:20:49.612Z",
+      "endTime": "2026-11-11T12:29:17.133Z",
+      "durationMs": 507521,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794399649612/report.json"
+    },
+    {
+      "runId": "run_1794316254588",
+      "startTime": "2026-11-10T13:10:54.588Z",
+      "endTime": "2026-11-10T13:19:39.523Z",
+      "durationMs": 524935,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794316254588/report.json"
+    },
+    {
+      "runId": "run_1794231072759",
+      "startTime": "2026-11-09T13:31:12.759Z",
+      "endTime": "2026-11-09T13:39:56.894Z",
+      "durationMs": 524135,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794231072759/report.json"
+    },
+    {
+      "runId": "run_1794137918344",
+      "startTime": "2026-11-08T11:38:38.344Z",
+      "endTime": "2026-11-08T11:47:24.722Z",
+      "durationMs": 526378,
+      "summary": {
+        "total": 28,
+        "passed": 25,
+        "failed": 3,
+        "errors": 0,
+        "newFailures": 1
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794137918344/report.json"
+    },
+    {
+      "runId": "run_1794050819510",
+      "startTime": "2026-11-07T11:26:59.510Z",
+      "endTime": "2026-11-07T11:36:00.352Z",
+      "durationMs": 540842,
+      "summary": {
+        "total": 28,
+        "passed": 26,
+        "failed": 2,
+        "errors": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1794050819510/report.json"
+    },
+    {
+      "runId": "run_1793982805989",
+      "startTime": "2026-11-06T16:33:25.989Z",
+      "endTime": "2026-11-06T16:42:08.851Z",
+      "durationMs": 522862,
+      "summary": {
+        "total": 28,
+        "passed": 25,
+        "failed": 3,
+        "errors": 0,
+        "newFailures": 3
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1793982805989/report.json"
+    },
+    {
       "runId": "run_1793883174809",
       "startTime": "2026-11-05T12:52:54.809Z",
       "endTime": "2026-11-05T13:01:26.742Z",
@@ -1045,356 +1420,6 @@
       },
       "htmlPath": "reports/run_1787561175311/report.html",
       "jsonPath": "reports/run_1787561175311/report.json"
-    },
-    {
-      "runId": "run_1787473662860",
-      "startTime": "2026-08-23T08:27:42.860Z",
-      "endTime": "2026-08-23T08:31:54.057Z",
-      "durationMs": 251197,
-      "summary": {
-        "total": 27,
-        "passed": 22,
-        "failed": 5,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1787473662860/report.html",
-      "jsonPath": "reports/run_1787473662860/report.json"
-    },
-    {
-      "runId": "run_1787387249881",
-      "startTime": "2026-08-22T08:27:29.881Z",
-      "endTime": "2026-08-22T08:37:39.577Z",
-      "durationMs": 609696,
-      "summary": {
-        "total": 27,
-        "passed": 18,
-        "failed": 6,
-        "errors": 3
-      },
-      "htmlPath": "reports/run_1787387249881/report.html",
-      "jsonPath": "reports/run_1787387249881/report.json"
-    },
-    {
-      "runId": "run_1787301482820",
-      "startTime": "2026-08-21T08:38:02.820Z",
-      "endTime": "2026-08-21T08:42:38.079Z",
-      "durationMs": 275259,
-      "summary": {
-        "total": 27,
-        "passed": 20,
-        "failed": 7,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1787301482820/report.html",
-      "jsonPath": "reports/run_1787301482820/report.json"
-    },
-    {
-      "runId": "run_1787214968106",
-      "startTime": "2026-08-20T08:36:08.106Z",
-      "endTime": "2026-08-20T08:41:24.122Z",
-      "durationMs": 316016,
-      "summary": {
-        "total": 27,
-        "passed": 21,
-        "failed": 5,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1787214968106/report.html",
-      "jsonPath": "reports/run_1787214968106/report.json"
-    },
-    {
-      "runId": "run_1787042142200",
-      "startTime": "2026-08-18T08:35:42.200Z",
-      "endTime": "2026-08-18T08:40:50.760Z",
-      "durationMs": 308560,
-      "summary": {
-        "total": 27,
-        "passed": 21,
-        "failed": 5,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1787042142200/report.html",
-      "jsonPath": "reports/run_1787042142200/report.json"
-    },
-    {
-      "runId": "run_1786956093916",
-      "startTime": "2026-08-17T08:41:33.916Z",
-      "endTime": "2026-08-17T08:46:56.265Z",
-      "durationMs": 322349,
-      "summary": {
-        "total": 27,
-        "passed": 22,
-        "failed": 4,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1786956093916/report.html",
-      "jsonPath": "reports/run_1786956093916/report.json"
-    },
-    {
-      "runId": "run_1786868828049",
-      "startTime": "2026-08-16T08:27:08.049Z",
-      "endTime": "2026-08-16T08:33:35.824Z",
-      "durationMs": 387775,
-      "summary": {
-        "total": 27,
-        "passed": 20,
-        "failed": 6,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1786868828049/report.html",
-      "jsonPath": "reports/run_1786868828049/report.json"
-    },
-    {
-      "runId": "run_1786782375943",
-      "startTime": "2026-08-15T08:26:15.943Z",
-      "endTime": "2026-08-15T08:30:29.044Z",
-      "durationMs": 253101,
-      "summary": {
-        "total": 27,
-        "passed": 19,
-        "failed": 7,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1786782375943/report.html",
-      "jsonPath": "reports/run_1786782375943/report.json"
-    },
-    {
-      "runId": "run_1786698363703",
-      "startTime": "2026-08-14T09:06:03.703Z",
-      "endTime": "2026-08-14T09:11:37.386Z",
-      "durationMs": 333683,
-      "summary": {
-        "total": 27,
-        "passed": 16,
-        "failed": 10,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1786698363703/report.html",
-      "jsonPath": "reports/run_1786698363703/report.json"
-    },
-    {
-      "runId": "run_1786612251344",
-      "startTime": "2026-08-13T09:10:51.344Z",
-      "endTime": "2026-08-13T09:15:00.935Z",
-      "durationMs": 249591,
-      "summary": {
-        "total": 27,
-        "passed": 21,
-        "failed": 6,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1786612251344/report.html",
-      "jsonPath": "reports/run_1786612251344/report.json"
-    },
-    {
-      "runId": "run_1786525799980",
-      "startTime": "2026-08-12T09:09:59.980Z",
-      "endTime": "2026-08-12T09:14:10.739Z",
-      "durationMs": 250759,
-      "summary": {
-        "total": 27,
-        "passed": 17,
-        "failed": 10,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1786525799980/report.html",
-      "jsonPath": "reports/run_1786525799980/report.json"
-    },
-    {
-      "runId": "run_1786438393551",
-      "startTime": "2026-08-11T08:53:13.551Z",
-      "endTime": "2026-08-11T08:57:04.161Z",
-      "durationMs": 230610,
-      "summary": {
-        "total": 27,
-        "passed": 19,
-        "failed": 7,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1786438393551/report.html",
-      "jsonPath": "reports/run_1786438393551/report.json"
-    },
-    {
-      "runId": "run_1786353515551",
-      "startTime": "2026-08-10T09:18:35.551Z",
-      "endTime": "2026-08-10T09:21:56.957Z",
-      "durationMs": 201406,
-      "summary": {
-        "total": 27,
-        "passed": 13,
-        "failed": 6,
-        "errors": 8
-      },
-      "htmlPath": "reports/run_1786353515551/report.html",
-      "jsonPath": "reports/run_1786353515551/report.json"
-    },
-    {
-      "runId": "run_1786264815861",
-      "startTime": "2026-08-09T08:40:15.861Z",
-      "endTime": "2026-08-09T08:44:03.424Z",
-      "durationMs": 227563,
-      "summary": {
-        "total": 27,
-        "passed": 15,
-        "failed": 8,
-        "errors": 4
-      },
-      "htmlPath": "reports/run_1786264815861/report.html",
-      "jsonPath": "reports/run_1786264815861/report.json"
-    },
-    {
-      "runId": "run_1786178343380",
-      "startTime": "2026-08-08T08:39:03.380Z",
-      "endTime": "2026-08-08T08:43:04.668Z",
-      "durationMs": 241288,
-      "summary": {
-        "total": 27,
-        "passed": 21,
-        "failed": 6,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1786178343380/report.html",
-      "jsonPath": "reports/run_1786178343380/report.json"
-    },
-    {
-      "runId": "run_1786093109965",
-      "startTime": "2026-08-07T08:58:29.965Z",
-      "endTime": "2026-08-07T09:02:48.534Z",
-      "durationMs": 258569,
-      "summary": {
-        "total": 27,
-        "passed": 21,
-        "failed": 6,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1786093109965/report.html",
-      "jsonPath": "reports/run_1786093109965/report.json"
-    },
-    {
-      "runId": "run_1786012647321",
-      "startTime": "2026-08-06T10:37:27.321Z",
-      "endTime": "2026-08-06T10:41:28.418Z",
-      "durationMs": 241097,
-      "summary": {
-        "total": 27,
-        "passed": 20,
-        "failed": 7,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1786012647321/report.html",
-      "jsonPath": "reports/run_1786012647321/report.json"
-    },
-    {
-      "runId": "run_1785926157812",
-      "startTime": "2026-08-05T10:35:57.812Z",
-      "endTime": "2026-08-05T10:39:51.010Z",
-      "durationMs": 233198,
-      "summary": {
-        "total": 27,
-        "passed": 19,
-        "failed": 7,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1785926157812/report.html",
-      "jsonPath": "reports/run_1785926157812/report.json"
-    },
-    {
-      "runId": "run_1785839842311",
-      "startTime": "2026-08-04T10:37:22.311Z",
-      "endTime": "2026-08-04T10:41:23.905Z",
-      "durationMs": 241594,
-      "summary": {
-        "total": 27,
-        "passed": 16,
-        "failed": 10,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1785839842311/report.html",
-      "jsonPath": "reports/run_1785839842311/report.json"
-    },
-    {
-      "runId": "run_1785756049153",
-      "startTime": "2026-08-03T11:20:49.153Z",
-      "endTime": "2026-08-03T11:24:45.614Z",
-      "durationMs": 236461,
-      "summary": {
-        "total": 27,
-        "passed": 19,
-        "failed": 7,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1785756049153/report.html",
-      "jsonPath": "reports/run_1785756049153/report.json"
-    },
-    {
-      "runId": "run_1785664534480",
-      "startTime": "2026-08-02T09:55:34.480Z",
-      "endTime": "2026-08-02T09:59:30.260Z",
-      "durationMs": 235780,
-      "summary": {
-        "total": 27,
-        "passed": 19,
-        "failed": 7,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1785664534480/report.html",
-      "jsonPath": "reports/run_1785664534480/report.json"
-    },
-    {
-      "runId": "run_1785578269036",
-      "startTime": "2026-08-01T09:57:49.036Z",
-      "endTime": "2026-08-01T10:01:45.095Z",
-      "durationMs": 236059,
-      "summary": {
-        "total": 27,
-        "passed": 18,
-        "failed": 8,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1785578269036/report.html",
-      "jsonPath": "reports/run_1785578269036/report.json"
-    },
-    {
-      "runId": "run_1785494275737",
-      "startTime": "2026-07-31T10:37:55.737Z",
-      "endTime": "2026-07-31T10:41:57.835Z",
-      "durationMs": 242098,
-      "summary": {
-        "total": 27,
-        "passed": 17,
-        "failed": 10,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1785494275737/report.html",
-      "jsonPath": "reports/run_1785494275737/report.json"
-    },
-    {
-      "runId": "run_1785407023308",
-      "startTime": "2026-07-30T10:23:43.308Z",
-      "endTime": "2026-07-30T10:27:47.201Z",
-      "durationMs": 243893,
-      "summary": {
-        "total": 27,
-        "passed": 17,
-        "failed": 9,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1785407023308/report.html",
-      "jsonPath": "reports/run_1785407023308/report.json"
-    },
-    {
-      "runId": "run_1785321438940",
-      "startTime": "2026-07-29T10:37:18.940Z",
-      "endTime": "2026-07-29T10:47:01.894Z",
-      "durationMs": 582954,
-      "summary": {
-        "total": 27,
-        "passed": 21,
-        "failed": 5,
-        "errors": 1
-      },
-      "htmlPath": "reports/run_1785321438940/report.html",
-      "jsonPath": "reports/run_1785321438940/report.json"
     }
   ]
 }
