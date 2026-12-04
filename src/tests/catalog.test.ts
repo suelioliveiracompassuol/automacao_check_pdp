@@ -4,10 +4,10 @@
 
 import { test, expect } from "@playwright/test";
 import { parseCatalogPsv, skuNumber, slugFromPdpUrl } from "../catalog/parseCatalog.js";
-import { buildSnapshot, newProducts } from "../catalog/snapshot.js";
+import { buildSnapshot, newProducts, withoutStock } from "../catalog/snapshot.js";
 
 const HEADER =
-  "SiteID|SkuID|ProductID|ProductCode|IsMaster|IsVariant|ProductName|ProductType|ProductLink|ImageLink|StockLevel|OnlineAvailability|CategoryName|RegularPrice|SalePrice|Brand|AverageRating|IsBundle";
+  "SiteID|SkuID|ProductID|ProductCode|IsMaster|IsVariant|ProductName|ProductType|ProductLink|ImageLink|StockLevel|OnlineAvailability|PrimaryCategory|CategoryID|CategoryName|RegularPrice|SalePrice|Brand|AverageRating|IsBundle";
 const row = (cells: Record<string, string>) =>
   HEADER.split("|")
     .map((column) => cells[column] ?? "")
@@ -28,6 +28,9 @@ const PSV = [
     RegularPrice: "185.9",
     SalePrice: "92.95",
     Brand: "Luna",
+    PrimaryCategory: "para quem",
+    CategoryID: "perfumaria",
+    CategoryName: "perfumaria",
     AverageRating: "4.7",
     IsBundle: "false",
   }),
@@ -63,6 +66,9 @@ test.describe("Catálogo SFCC: parse", () => {
       name: "Desodorante Colônia Luna 75 ml",
       slug: "desodorante-colonia-luna-75-ml",
       brand: "Luna",
+      primaryCategory: "para quem",
+      categoryId: "perfumaria",
+      category: "perfumaria",
       available: true,
       stock: 27239,
       regularPrice: 185.9,
@@ -76,6 +82,8 @@ test.describe("Catálogo SFCC: parse", () => {
       isVariant: true,
       available: false,
       stock: null,
+      primaryCategory: undefined,
+      categoryId: undefined,
     });
   });
 
@@ -133,5 +141,24 @@ test.describe("Catálogo SFCC: snapshot", () => {
       ["NATBRA-122120", "2026-10-31T10:00:00.000Z"],
     ]);
     expect(later.baselineAt).toBe("2026-10-30T10:00:00.000Z");
+  });
+});
+
+test.describe("Catálogo SFCC: snapshot publicado", () => {
+  test("sai sem estoque e mantém o resto, sem alterar o snapshot local", () => {
+    const local = buildSnapshot({
+      operation: "natura-BR",
+      fetchedAt: "2026-10-30T10:00:00.000Z",
+      products: parseCatalogPsv(PSV),
+      source: { file: "catalog.psv", rows: 3 },
+      previous: null,
+    });
+    const published = withoutStock(local);
+    expect(published.products).toHaveLength(local.products.length);
+    expect(published.products.every((p) => !("stock" in p))).toBe(true);
+    expect(JSON.stringify(published)).not.toContain('"stock"');
+    const luna = published.products.find((p) => p.sku === "NATBRA-44452");
+    expect(luna).toMatchObject({ salePrice: 92.95, rating: 4.7, firstSeenAt: local.fetchedAt });
+    expect(local.products.find((p) => p.sku === "NATBRA-44452")?.stock).toBe(27239);
   });
 });

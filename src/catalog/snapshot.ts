@@ -27,6 +27,21 @@ export function buildSnapshot(opts: {
   };
 }
 
+/**
+ * Copy of the snapshot without stock levels, for the published folder (committed and baked
+ * into the public dashboard): prices and ratings are on the site anyway, stock is not.
+ */
+export function withoutStock(snapshot: CatalogSnapshot): CatalogSnapshot {
+  return {
+    ...snapshot,
+    products: snapshot.products.map((product) => {
+      const copy = { ...product };
+      delete copy.stock;
+      return copy;
+    }),
+  };
+}
+
 /** Products that showed up after the first download, newest first. */
 export function newProducts(snapshot: CatalogSnapshot): CatalogProduct[] {
   return snapshot.products

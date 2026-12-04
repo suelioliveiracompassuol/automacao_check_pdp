@@ -70,9 +70,8 @@ export function CatalogQualityClient({ operation }: { operation: string }) {
   if (!report) {
     return (
       <p className="rounded-lg border border-dashed border-neutral-75 p-6 text-center text-sm text-medium-emphasis">
-        Ainda não há validação do catálogo publicada. Rode <code>npm run catalog</code> na raiz do
-        monitor com as credenciais do Firebase (<code>FIREBASE_PROJECT_ID</code>,{' '}
-        <code>FIREBASE_CLIENT_EMAIL</code>, <code>FIREBASE_PRIVATE_KEY</code>).
+        Ainda não há validação do catálogo publicada. Ela é publicada pelo workflow{' '}
+        <strong>PDP Catalog</strong> (<code>npm run catalog:ci</code>).
       </p>
     );
   }

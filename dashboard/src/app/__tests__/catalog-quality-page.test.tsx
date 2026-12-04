@@ -61,7 +61,7 @@ describe('CatalogQualityPage', () => {
     auth.user = { uid: 'u1', email: 'a@b.com' };
     api.readCatalogQuality.mockResolvedValue(null);
     render(<CatalogQualityPage />);
-    expect(await screen.findByText('npm run catalog')).toBeInTheDocument();
+    expect(await screen.findByText('npm run catalog:ci')).toBeInTheDocument();
   });
 
   it('mostra erro quando a leitura falha', async () => {

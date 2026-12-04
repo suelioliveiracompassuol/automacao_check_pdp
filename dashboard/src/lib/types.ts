@@ -232,12 +232,18 @@ export interface CatalogProduct {
   url: string;
   image?: string;
   brand?: string;
+  /** CategoryName (ex.: "corpo e banho"). */
   category?: string;
+  /** PrimaryCategory: subcategoria (ex.: "hidratante"). Ausente em snapshots antigos. */
+  primaryCategory?: string;
+  /** CategoryID: id da categoria no SFCC (ex.: "corpo-e-banho"). Ausente em snapshots antigos. */
+  categoryId?: string;
   productType?: string;
   isVariant: boolean;
   isBundle: boolean;
   available: boolean;
-  stock: number | null;
+  /** StockLevel. Só no snapshot local (reports/catalog): o publicado no Firestore sai sem estoque. */
+  stock?: number | null;
   regularPrice: number | null;
   salePrice: number | null;
   rating: number | null;

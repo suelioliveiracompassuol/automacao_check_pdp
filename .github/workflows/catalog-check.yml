@@ -1,0 +1,57 @@
+name: PDP Catalog
+
+on:
+  # Diário às 8:00 UTC (5:00 BRT), depois dos outros monitores (Web 5:00, performance 6:00,
+  # Android 7:00).
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+# Só leitura: nada do catálogo é commitado (o repositório é público); tudo vai para o Firestore.
+permissions:
+  contents: read
+
+# Uma rodada por vez: o snapshot de cada rodada parte do anterior (firstSeenAt/baselineAt).
+concurrency:
+  group: pdp-catalog-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+    steps:
+      - name: 📥 Checkout repository
+        uses: actions/checkout@v4
+        with:
+          # Raso: o histórico completo (reports commitados) é lento e aqui não há push
+          fetch-depth: 1
+          ref: ${{ github.ref_name }}
+
+      - name: 🟢 Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      # Só fetch para o SFCC e o Firestore: não precisa de navegador do Playwright.
+      - name: 📦 Install dependencies
+        run: npm ci
+
+      - name: 📦 Download and publish catalog
+        # catalog:ci (CATALOG_PUBLISH=true) lê o snapshot anterior do Firestore, compara (é ele que
+        # guarda a data em que cada SKU apareceu) e publica o novo em catalogSnapshots/natura-BR,
+        # dividido em partes, sem estoque e sem o caminho interno do arquivo, mais a validação em
+        # catalogQuality/natura-BR. As regras do Firestore só deixam usuários logados lerem.
+        # Sem snapshot anterior, esta rodada vira a base: nenhum produto conta como novo.
+        # O .xlsx do feed completo e as cópias locais ficam no runner e somem com ele.
+        run: npm run catalog:ci
+        env:
+          SFCC_CLIENT_ID: ${{ secrets.SFCC_CLIENT_ID }}
+          SFCC_CLIENT_SECRET: ${{ secrets.SFCC_CLIENT_SECRET }}
+          FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+          FIREBASE_CLIENT_EMAIL: ${{ secrets.FIREBASE_CLIENT_EMAIL }}
+          FIREBASE_PRIVATE_KEY: ${{ secrets.FIREBASE_PRIVATE_KEY }}

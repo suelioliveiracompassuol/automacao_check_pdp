@@ -6,6 +6,7 @@ on:
 
   # Republica depois de cada monitoramento: features Web (PDP Feature Monitor), app Android
   # (PDP Android Monitor (beta)) e Web Vitals (PDP Performance), que rodam em workflows separados.
+  # O catálogo (PDP Catalog) não entra: o dashboard o lê do Firestore no navegador, após o login.
   workflow_run:
     workflows: ["PDP Feature Monitor", "PDP Android Monitor (beta)", "PDP Performance"]
     types: [completed]

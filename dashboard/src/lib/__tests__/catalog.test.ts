@@ -1,10 +1,14 @@
 import { describe, it, expect } from 'vitest';
 import {
+  catalogFacet,
   DEFAULT_CATALOG_FILTERS,
   filterCatalog,
   formatPrice,
+  formatRating,
   isNewProduct,
+  nextSort,
   skuNumber,
+  sortCatalog,
   summarizeCatalog,
 } from '../catalog';
 import { makeCatalogProduct } from '@/test/fixtures';
@@ -84,5 +88,96 @@ describe('catálogo', () => {
     expect(skuNumber('sem-numero-x')).toBe(0);
     expect(formatPrice(null)).toBe('—');
     expect(formatPrice(92.95).replace(/\s/g, ' ')).toBe('R$ 92,95');
+  });
+});
+
+describe('filtros por categoria, marca e nota', () => {
+  const products = [
+    makeCatalogProduct({
+      sku: 'NATBRA-1',
+      category: 'perfumaria',
+      primaryCategory: 'para quem',
+      brand: 'Luna',
+      rating: 4.8,
+    }),
+    makeCatalogProduct({
+      sku: 'NATBRA-2',
+      category: 'presentes',
+      primaryCategory: 'para quem',
+      brand: 'Ekos',
+      rating: 3.2,
+    }),
+    makeCatalogProduct({
+      sku: 'NATBRA-3',
+      category: 'perfumaria',
+      primaryCategory: 'feminino',
+      brand: 'Ekos',
+      rating: null,
+    }),
+  ];
+  const snap: CatalogSnapshot = { ...snapshot, products };
+  const skus = (patch: Partial<typeof DEFAULT_CATALOG_FILTERS>) =>
+    filterCatalog(snap, { ...DEFAULT_CATALOG_FILTERS, ...patch })
+      .map((p) => p.sku)
+      .sort();
+
+  it('categoria, categoria primária e marca filtram pelo valor exato e se combinam', () => {
+    expect(skus({ category: 'perfumaria' })).toEqual(['NATBRA-1', 'NATBRA-3']);
+    expect(skus({ primaryCategory: 'para quem' })).toEqual(['NATBRA-1', 'NATBRA-2']);
+    expect(skus({ category: 'perfumaria', brand: 'Ekos' })).toEqual(['NATBRA-3']);
+  });
+
+  it('nota: com, sem e abaixo de 4', () => {
+    expect(skus({ rating: 'rated' })).toEqual(['NATBRA-1', 'NATBRA-2']);
+    expect(skus({ rating: 'unrated' })).toEqual(['NATBRA-3']);
+    expect(skus({ rating: 'below4' })).toEqual(['NATBRA-2']);
+  });
+
+  it('opções do filtro: valores distintos em ordem alfabética com a contagem', () => {
+    expect(catalogFacet(products, 'brand')).toEqual([
+      { value: 'Ekos', count: 2 },
+      { value: 'Luna', count: 1 },
+    ]);
+    expect(catalogFacet([makeCatalogProduct()], 'category')).toEqual([]);
+  });
+});
+
+describe('ordenação por coluna', () => {
+  const products = [
+    makeCatalogProduct({ sku: 'NATBRA-1', name: 'Óleo', rating: 4.2, salePrice: 50 }),
+    makeCatalogProduct({ sku: 'NATBRA-2', name: 'batom', rating: null, salePrice: 10 }),
+    makeCatalogProduct({ sku: 'NATBRA-3', name: 'Creme', rating: 4.9, salePrice: null }),
+    makeCatalogProduct({ sku: 'NATBRA-4', name: 'Água', rating: 3.1, salePrice: 30 }),
+  ];
+  const order = (key: Parameters<typeof nextSort>[1], direction: 'asc' | 'desc') =>
+    sortCatalog(products, { key, direction }).map((p) => p.sku);
+
+  it('sem ordenação escolhida mantém a ordem recebida', () => {
+    expect(sortCatalog(products, null)).toBe(products);
+  });
+
+  it('texto em ordem alfabética do português, sem diferenciar acento e maiúscula', () => {
+    expect(order('name', 'asc')).toEqual(['NATBRA-4', 'NATBRA-2', 'NATBRA-3', 'NATBRA-1']);
+  });
+
+  it('números nas duas direções, com os vazios sempre no fim', () => {
+    expect(order('rating', 'asc')).toEqual(['NATBRA-4', 'NATBRA-1', 'NATBRA-3', 'NATBRA-2']);
+    expect(order('rating', 'desc')).toEqual(['NATBRA-3', 'NATBRA-1', 'NATBRA-4', 'NATBRA-2']);
+    expect(order('price', 'desc')).toEqual(['NATBRA-1', 'NATBRA-4', 'NATBRA-2', 'NATBRA-3']);
+  });
+
+  it('clicar no cabeçalho alterna crescente → decrescente → padrão', () => {
+    const asc = nextSort(null, 'rating');
+    expect(asc).toEqual({ key: 'rating', direction: 'asc' });
+    const desc = nextSort(asc, 'rating');
+    expect(desc).toEqual({ key: 'rating', direction: 'desc' });
+    expect(nextSort(desc, 'rating')).toBeNull();
+    expect(nextSort(desc, 'brand')).toEqual({ key: 'brand', direction: 'asc' });
+  });
+
+  it('formata a nota com uma casa decimal', () => {
+    expect(formatRating(4.5)).toBe('4,5');
+    expect(formatRating(5)).toBe('5,0');
+    expect(formatRating(null)).toBe('—');
   });
 });

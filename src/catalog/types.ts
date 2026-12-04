@@ -9,13 +9,22 @@ export interface CatalogProduct {
   url: string;
   image?: string;
   brand?: string;
+  /** CategoryName (e.g. "corpo e banho"). */
   category?: string;
+  /** PrimaryCategory: subcategory inside the category (e.g. "hidratante"). */
+  primaryCategory?: string;
+  /** CategoryID: SFCC id of the category (e.g. "corpo-e-banho"). */
+  categoryId?: string;
   productType?: string;
   isVariant: boolean;
   isBundle: boolean;
   /** OnlineAvailability: the PDP can be bought. */
   available: boolean;
-  stock: number | null;
+  /**
+   * StockLevel. Only in the local snapshot (reports/catalog): `withoutStock` drops it from the
+   * published one (docs/catalog goes to the repo and to the public dashboard).
+   */
+  stock?: number | null;
   regularPrice: number | null;
   salePrice: number | null;
   rating: number | null;
