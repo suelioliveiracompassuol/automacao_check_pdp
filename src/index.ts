@@ -145,9 +145,10 @@ async function main() {
     skuSource,
     summary: {
       total: results.length,
-      passed: results.filter((r) => r.success).length,
+      passed: results.filter((r) => r.success && !r.unavailable).length,
       failed: results.filter((r) => !r.success && !r.error).length,
       errors: results.filter((r) => r.error).length,
+      unavailable: results.filter((r) => r.unavailable).length,
       newFailures,
     },
     results,
@@ -190,6 +191,9 @@ async function main() {
   console.log(`✅ Passou: ${report.summary.passed}/${report.summary.total}`);
   console.log(`❌ Falhou: ${report.summary.failed}/${report.summary.total}`);
   console.log(`⚠️  Erros: ${report.summary.errors}/${report.summary.total}`);
+  if (report.summary.unavailable) {
+    console.log(`🚫 Produto indisponível (404): ${report.summary.unavailable}/${report.summary.total}`);
+  }
   console.log(`⏱️  Duração: ${(durationMs / 1000).toFixed(1)}s`);
   console.log(`📄 Relatório: ${jsonPath}`);
   console.log("=".repeat(60));

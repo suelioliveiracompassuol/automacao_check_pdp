@@ -57,6 +57,25 @@ const failedResult: PdpCheckResult = {
 };
 
 describe('PdpCard', () => {
+  it('shows a 404 PDP as product unavailable (warning), not as an error', () => {
+    render(
+      <PdpCard
+        result={{
+          ...mockResult,
+          features: [],
+          unavailable: 'Produto indisponível: a PDP respondeu HTTP 404 (página não encontrada).',
+        }}
+        runId="run-1"
+        screenshots={[]}
+      />,
+    );
+    expect(screen.getByRole('img', { name: 'Produto indisponível' })).toBeInTheDocument();
+    expect(screen.queryByRole('img', { name: 'Reprovado' })).not.toBeInTheDocument();
+    expect(screen.queryByText(/features ok/)).not.toBeInTheDocument();
+    // aberto por padrão, com o aviso visível
+    expect(screen.getByRole('status')).toHaveTextContent('HTTP 404');
+  });
+
   it('renders product name', () => {
     render(<PdpCard result={mockResult} runId="run_123" screenshots={[]} />);
     expect(screen.getByText('Test Product')).toBeInTheDocument();

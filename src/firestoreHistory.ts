@@ -54,6 +54,7 @@ export interface RunSummaryResult {
   success: boolean;
   loadTime?: number;
   error?: string;
+  unavailable?: string;
   features: RunSummaryFeature[];
 }
 
@@ -114,6 +115,7 @@ export function buildRunSummary(
           success: r.success,
           loadTime: r.loadTime,
           error: trim(r.error),
+          unavailable: trim(r.unavailable),
           features: r.features.map((f) =>
             compact({
               featureKey: f.featureKey,

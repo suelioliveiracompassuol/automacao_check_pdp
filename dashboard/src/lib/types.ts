@@ -37,6 +37,8 @@ export interface PdpCheckResult {
   loadTime?: number;
   features: CheckResult[];
   error?: string;
+  /** A PDP respondeu 404/410: produto fora do catálogo. Aviso, não falha (success fica true). */
+  unavailable?: string;
   pageScreenshot?: string;
   /** Android: one screenshot per step of the check, in order */
   stepScreenshots?: StepScreenshot[];
@@ -65,6 +67,8 @@ export interface MonitoringReport {
     passed: number;
     failed: number;
     errors: number;
+    /** PDPs que responderam 404/410 (produto indisponível). */
+    unavailable?: number;
     /** Checks com falha que não falhavam no run anterior do SKU. */
     newFailures?: number;
   };
@@ -82,6 +86,8 @@ export interface ReportIndexEntry {
     passed: number;
     failed: number;
     errors: number;
+    /** PDPs que responderam 404/410 (produto indisponível). */
+    unavailable?: number;
     /** Checks com falha que não falhavam no run anterior do SKU. */
     newFailures?: number;
   };
