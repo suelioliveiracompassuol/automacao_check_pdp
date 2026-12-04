@@ -66,6 +66,11 @@ export interface PdpCheckResult {
   features: CheckResult[];
   /** Error if page failed to load */
   error?: string;
+  /**
+   * The PDP answered HTTP 404/410: the product is no longer on the site (out of the catalog).
+   * Reported as a warning, not as a failure: no checks run and `success` stays true.
+   */
+  unavailable?: string;
   /** Full page screenshot on failure */
   pageScreenshot?: string;
   /** Android: one screenshot per step of the check, in order (saved when the SKU fails) */
@@ -98,6 +103,8 @@ export interface MonitoringReport {
     passed: number;
     failed: number;
     errors: number;
+    /** PDPs that answered 404/410 (product unavailable), not counted in passed/failed/errors */
+    unavailable?: number;
     /** Failing checks that didn't fail in the SKU's previous run (see reportHistory.ts). */
     newFailures?: number;
   };

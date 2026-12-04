@@ -104,7 +104,24 @@ function registerPreNavigationCaptures(page: Page, params: CheckPdpParams): PreN
   return captures;
 }
 
-/** page.goto with one retry on HTTP2 errors; throws on failure or HTTP >= 400. */
+/** HTTP statuses meaning the product page no longer exists (product removed from the catalog). */
+const PRODUCT_UNAVAILABLE_STATUSES = new Set([404, 410]);
+
+/** The PDP answered 404/410: the product is unavailable, not a broken page. */
+export class ProductUnavailableError extends Error {
+  constructor(readonly httpStatus: number) {
+    super(
+      `Produto indisponível: a PDP respondeu HTTP ${httpStatus} (página não encontrada). ` +
+        "Confira se o SKU saiu do catálogo e, se for o caso, remova-o da lista.",
+    );
+    this.name = "ProductUnavailableError";
+  }
+}
+
+/**
+ * page.goto with one retry on HTTP2 errors; throws ProductUnavailableError on 404/410 and a
+ * plain Error on other failures or HTTP >= 400.
+ */
 async function navigateToPdp(page: Page, url: string): Promise<void> {
   let response;
   let lastError: unknown;
@@ -123,6 +140,9 @@ async function navigateToPdp(page: Page, url: string): Promise<void> {
   }
   if (lastError) {
     throw lastError;
+  }
+  if (response && PRODUCT_UNAVAILABLE_STATUSES.has(response.status())) {
+    throw new ProductUnavailableError(response.status());
   }
   if (!response || response.status() >= 400) {
     throw new Error(`HTTP ${response?.status() || "unknown"} - Page failed to load`);
@@ -247,6 +267,7 @@ export async function checkPdp(params: CheckPdpParams): Promise<PdpCheckResult> 
     success: boolean,
     playwrightTracePath: string | undefined,
     error?: string,
+    unavailable?: string,
   ): PdpCheckResult => ({
     sku: sku.sku,
     name: sku.name,
@@ -259,6 +280,7 @@ export async function checkPdp(params: CheckPdpParams): Promise<PdpCheckResult> 
     loadTime,
     features,
     ...(error !== undefined && { error }),
+    ...(unavailable !== undefined && { unavailable }),
     pageScreenshot,
     playwrightTracePath,
     remoteConfigFlags: remoteConfigFlags ?? undefined,
@@ -328,6 +350,13 @@ export async function checkPdp(params: CheckPdpParams): Promise<PdpCheckResult> 
     const playwrightTracePath = await finalizeTrace(success);
     return result(success, playwrightTracePath);
   } catch (error) {
+    if (error instanceof ProductUnavailableError) {
+      // Product out of the catalog: a warning, not a failure of the PDP
+      console.log(`   🚫 ${error.message}`);
+      pageScreenshot = await screenshot("fullpage");
+      const playwrightTracePath = await finalizeTrace(true);
+      return result(true, playwrightTracePath, undefined, error.message);
+    }
     const message = error instanceof Error ? error.message : String(error);
     console.log(`   ❌ Error: ${message}`);
     pageScreenshot = await screenshot("error");

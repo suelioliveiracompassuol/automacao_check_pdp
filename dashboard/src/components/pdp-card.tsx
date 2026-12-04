@@ -9,7 +9,15 @@ import { VendorLogo } from './vendor-logo';
 import { featureRefUrls, type FeatureRefIndex } from '@/lib/feature-refs';
 import { screenshotsForSku, summarizeFeatures } from '@/lib/report';
 import type { PdpCheckResult } from '@/lib/types';
-import { ChevronDown, ExternalLink, Clock, AlertCircle, CheckCircle2, XCircle } from 'lucide-react';
+import {
+  ChevronDown,
+  ExternalLink,
+  Clock,
+  AlertCircle,
+  AlertTriangle,
+  CheckCircle2,
+  XCircle,
+} from 'lucide-react';
 import { useId, useState } from 'react';
 import { FaAndroid } from 'react-icons/fa';
 import { m, AnimatePresence } from 'framer-motion';
@@ -23,7 +31,8 @@ interface PdpCardProps {
 }
 
 export function PdpCard({ result, runId, screenshots, featureRefs }: PdpCardProps) {
-  const [expanded, setExpanded] = useState(!result.success);
+  const unavailable = !!result.unavailable;
+  const [expanded, setExpanded] = useState(!result.success || unavailable);
   const panelId = useId();
 
   const skuScreenshots = screenshotsForSku(screenshots, result.sku, result.pageScreenshot);
@@ -37,9 +46,11 @@ export function PdpCard({ result, runId, screenshots, featureRefs }: PdpCardProp
   return (
     <Card
       className={`bg-platform-tint-subtle border-l-4 overflow-hidden transition-all duration-200 hover:shadow-md ${
-        result.success
-          ? 'border-l-success hover:border-l-success'
-          : 'border-l-alert hover:border-l-alert'
+        unavailable
+          ? 'border-l-warning hover:border-l-warning'
+          : result.success
+            ? 'border-l-success hover:border-l-success'
+            : 'border-l-alert hover:border-l-alert'
       }`}
     >
       {/* WAI accordion pattern: heading wraps the disclosure button */}
@@ -56,10 +67,20 @@ export function PdpCard({ result, runId, screenshots, featureRefs }: PdpCardProp
             <div className="flex items-center gap-3 min-w-0 max-sm:basis-full">
               <div
                 className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 ${
-                  result.success ? 'bg-success-lightest' : 'bg-alert-lightest'
+                  unavailable
+                    ? 'bg-warning-lightest'
+                    : result.success
+                      ? 'bg-success-lightest'
+                      : 'bg-alert-lightest'
                 }`}
               >
-                {result.success ? (
+                {unavailable ? (
+                  <AlertTriangle
+                    className="h-5 w-5 text-warning-dark"
+                    role="img"
+                    aria-label="Produto indisponível"
+                  />
+                ) : result.success ? (
                   <CheckCircle2 className="h-5 w-5 text-success" role="img" aria-label="Aprovado" />
                 ) : (
                   <XCircle className="h-5 w-5 text-alert" role="img" aria-label="Reprovado" />
@@ -79,9 +100,15 @@ export function PdpCard({ result, runId, screenshots, featureRefs }: PdpCardProp
                       {result.loadTime}ms
                     </span>
                   )}
-                  <span className="text-xs text-low-emphasis max-sm:whitespace-nowrap">
-                    {passPercentage}% features ok
-                  </span>
+                  {unavailable ? (
+                    <span className="text-xs font-medium text-warning-darkest max-sm:whitespace-nowrap">
+                      Produto indisponível
+                    </span>
+                  ) : (
+                    <span className="text-xs text-low-emphasis max-sm:whitespace-nowrap">
+                      {passPercentage}% features ok
+                    </span>
+                  )}
                 </div>
               </div>
             </div>
@@ -140,6 +167,16 @@ export function PdpCard({ result, runId, screenshots, featureRefs }: PdpCardProp
                   {result.url}
                 </a>
               </div>
+
+              {result.unavailable && (
+                <div
+                  role="status"
+                  className="flex items-start gap-2 bg-warning-lightest/60 text-warning-darkest text-sm px-3 py-2.5 rounded-lg border border-warning-lightest"
+                >
+                  <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
+                  <span>{result.unavailable}</span>
+                </div>
+              )}
 
               {result.error && (
                 <div className="flex items-start gap-2 bg-alert-lightest/50 text-alert-dark text-sm px-3 py-2.5 rounded-lg border border-alert-lightest">
