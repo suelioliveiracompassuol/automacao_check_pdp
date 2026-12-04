@@ -59,3 +59,6 @@ dashboard/out
 # Dev symlink for screenshots
 dashboard/public/reports
 dashboard/tsconfig.tsbuildinfo
+
+# Notas locais (sugestões, rascunhos de setup), fora do repositório público
+/docs/ai/

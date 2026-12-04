@@ -16,6 +16,8 @@
     "fixtures:android": "tsc && node dist/captureNetworkFixture.js",
     "fixtures:web": "tsc && node dist/captureWebFixture.js",
     "skus:coverage": "tsc && node dist/skuCoverage.js",
+    "catalog": "tsc && node dist/catalog/index.js",
+    "catalog:ci": "tsc && cross-env CATALOG_PUBLISH=true node dist/catalog/index.js",
     "test": "npx playwright test",
     "test:unit": "npx playwright test src/tests/",
     "lint": "eslint src/",
@@ -44,6 +46,7 @@
     "@radix-ui/react-tabs": "^1.1.21",
     "chrome-launcher": "^1.2.2",
     "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
     "firebase-admin": "^14.3.0",
     "lighthouse": "^12.8.2",
     "webdriverio": "^9.31.5"
