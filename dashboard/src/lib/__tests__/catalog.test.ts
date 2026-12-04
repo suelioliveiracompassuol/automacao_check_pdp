@@ -180,4 +180,17 @@ describe('ordenação por coluna', () => {
     expect(formatRating(5)).toBe('5,0');
     expect(formatRating(null)).toBe('—');
   });
+
+  it('nome vazio ordena pelo SKU; categoria ausente fica no fim nas duas direções', () => {
+    const items = [
+      makeCatalogProduct({ sku: 'NATBRA-9', name: '', category: undefined }),
+      makeCatalogProduct({ sku: 'NATBRA-5', name: 'Batom', category: 'maquiagem' }),
+      makeCatalogProduct({ sku: 'NATBRA-7', name: 'Creme', category: 'corpo e banho' }),
+    ];
+    const by = (key: 'name' | 'category', direction: 'asc' | 'desc') =>
+      sortCatalog(items, { key, direction }).map((p) => p.sku);
+    expect(by('name', 'asc')).toEqual(['NATBRA-5', 'NATBRA-7', 'NATBRA-9']);
+    expect(by('category', 'asc')).toEqual(['NATBRA-7', 'NATBRA-5', 'NATBRA-9']);
+    expect(by('category', 'desc')).toEqual(['NATBRA-5', 'NATBRA-7', 'NATBRA-9']);
+  });
 });

@@ -107,4 +107,18 @@ test.describe("Catálogo publicado no Firestore", () => {
     const stale = { index: plan.chunks.length, fetchedAt: "2026-12-03T08:00:00.000Z", products: [] };
     expect(assembleSnapshot(plan.meta, [...plan.chunks, stale]).products).toHaveLength(4_000);
   });
+
+  test("metadados levam só os campos desta rodada (sobrescrevem os anteriores por inteiro)", () => {
+    const withDate = { ...snapshot(3), source: { file: "/a/b.psv", lastModified: "2026-12-04T07:00:00.000Z", rows: 3 } };
+    expect(Object.keys(planSnapshotWrite(withDate, 0).meta).sort()).toEqual(
+      ["baselineAt", "chunkCount", "fetchedAt", "operation", "productCount", "source"].sort(),
+    );
+    expect(planSnapshotWrite(withDate, 0).meta.source).toEqual({
+      file: "b.psv",
+      lastModified: "2026-12-04T07:00:00.000Z",
+      rows: 3,
+    });
+    // Rodada seguinte sem Last-Modified: o campo some, não herda o valor anterior.
+    expect(planSnapshotWrite(snapshot(3), 0).meta.source).toEqual({ file: "catalog_export_retrofit.psv", rows: 3 });
+  });
 });
