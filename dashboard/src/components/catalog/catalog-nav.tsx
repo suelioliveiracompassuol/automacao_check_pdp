@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils';
 const LINKS = [
   { href: '/catalogo', key: 'products', label: 'Produtos' },
   { href: '/catalogo/qualidade', key: 'quality', label: 'Qualidade' },
+  { href: '/catalogo/feed-google', key: 'merchantFeed', label: 'Feed Google' },
 ] as const;
 
 /** Abas do catálogo: cada uma é uma rota (export estático), por isso links e não Radix Tabs. */

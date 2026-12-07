@@ -1,0 +1,52 @@
+name: Google Merchant Feed
+
+on:
+  # Diário às 8:30 UTC (5:30 BRT). Independente do catálogo: é outro arquivo do SFCC
+  # (googleMerchantCenter.xml), gerado para o Google Merchant Center.
+  schedule:
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+
+# Só leitura: nada é commitado (o repositório é público); a análise vai para o Firestore.
+permissions:
+  contents: read
+
+concurrency:
+  group: merchant-feed-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  merchant-feed:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+    steps:
+      - name: 📥 Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.ref_name }}
+
+      - name: 🟢 Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      # Só fetch para o SFCC e o Firestore: não precisa de navegador do Playwright.
+      - name: 📦 Install dependencies
+        run: npm ci
+
+      - name: 🛒 Analyze and publish Google Merchant Center feed
+        # Baixa o googleMerchantCenter.xml do WebDAV, calcula o preenchimento de cada campo e as
+        # regras que reprovam ou limitam itens no Merchant Center, e publica em
+        # merchantFeedQuality/natura-BR (só usuários logados leem), lida pela página Feed Google.
+        run: npm run merchant-feed:ci
+        env:
+          SFCC_CLIENT_ID: ${{ secrets.SFCC_CLIENT_ID }}
+          SFCC_CLIENT_SECRET: ${{ secrets.SFCC_CLIENT_SECRET }}
+          FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+          FIREBASE_CLIENT_EMAIL: ${{ secrets.FIREBASE_CLIENT_EMAIL }}
+          FIREBASE_PRIVATE_KEY: ${{ secrets.FIREBASE_PRIVATE_KEY }}

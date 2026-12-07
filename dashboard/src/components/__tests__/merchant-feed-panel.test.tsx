@@ -1,0 +1,148 @@
+import { fireEvent, render, screen, within } from '@testing-library/react';
+import { describe, it, expect, vi } from 'vitest';
+import { FEED_PAGE_SIZE, MerchantFeedPanel } from '../catalog/merchant-feed-panel';
+import { makeMerchantFeedReport } from '@/test/fixtures';
+
+const issueTable = () =>
+  within(screen.getByRole('region', { name: 'Itens com problema' }).querySelector('table')!);
+const issueRows = () => issueTable().getAllByRole('row').slice(1);
+
+describe('MerchantFeedPanel', () => {
+  it('mostra o resumo e a tabela de preenchimento por campo', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    const summary = within(screen.getByRole('region', { name: 'Resumo do feed' }));
+    expect(summary.getByText('Itens no feed').nextSibling).toHaveTextContent('4');
+    expect(summary.getByText('3 em estoque')).toBeInTheDocument();
+    expect(summary.getByText('Itens com erro').nextSibling).toHaveTextContent('2');
+    expect(summary.getByText('Itens sem problema').nextSibling).toHaveTextContent('1');
+
+    const fields = within(screen.getByRole('region', { name: 'Preenchimento por campo' }));
+    const title = fields.getByText('g:title').closest('tr')!;
+    expect(title).toHaveTextContent('Obrigatório');
+    expect(within(title).getByText('75,0%')).toHaveClass('text-alert-dark');
+    // Marca vazia no arquivo é esperada (preenchida no Merchant Center): neutra, não vermelha.
+    const brand = fields.getByText('g:brand').closest('tr')!;
+    expect(brand).toHaveTextContent('Obrigatório');
+    expect(brand).toHaveTextContent(
+      'Vai vazio no arquivo; pode estar sendo preenchido no Google Merchant Center.',
+    );
+    expect(within(brand).getByText('0,0%')).toHaveClass('text-medium-emphasis');
+    expect(fields.getByText('473')).toBeInTheDocument();
+    expect(fields.getByText('Total de itens').closest('tr')).toHaveTextContent('4');
+  });
+
+  it('mostra a exigência com os ícones e a legenda do Google', () => {
+    const { container } = render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    const legend = screen.getByRole('list', { name: 'Níveis de exigência do Google' });
+    expect(within(legend).getByText('Depende')).toBeInTheDocument();
+    expect(legend).toHaveTextContent(/dependendo do produto ou dos países/);
+    const levels = [...container.querySelectorAll('tbody svg[data-level]')].map((svg) =>
+      svg.getAttribute('data-level'),
+    );
+    // id, title, brand (Merchant Center), gtin, google_product_category, sale_price
+    expect(levels.slice(0, 6)).toEqual([
+      'required',
+      'required',
+      'required',
+      'dependent',
+      'optional',
+      'optional',
+    ]);
+  });
+
+  it('explica como o arquivo é montado, em linguagem simples', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    const sources = within(screen.getByRole('region', { name: 'Como o arquivo é montado' }));
+    expect(sources.getByText(/entra como produto "pai"/)).toBeInTheDocument();
+    const images = sources.getByText('g:additional_image_link').closest('tr')!;
+    expect(images).toHaveTextContent('Somente a segunda foto do produto.');
+    expect(sources.getByText('custom.natg_friendlyName').closest('tr')).toHaveTextContent(
+      'g:title',
+    );
+    expect(sources.getByText('custom.natg_gtin').closest('tr')).toHaveTextContent('g:gtin');
+    expect(sources.getByText('g:condition').closest('tr')).toHaveTextContent('—');
+  });
+
+  it('rodapé com a documentação do Google para cada campo enviado', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    const refs = within(screen.getByRole('contentinfo'));
+    expect(refs.getByRole('link', { name: /Especificação dos dados do produto/ })).toHaveAttribute(
+      'href',
+      'https://support.google.com/merchants/answer/7052112?hl=pt-BR',
+    );
+    expect(refs.getByRole('link', { name: /g:gtin/ })).toHaveAttribute(
+      'href',
+      'https://support.google.com/merchants/answer/6324461?hl=pt-BR',
+    );
+    expect(refs.getAllByRole('link')).toHaveLength(15);
+  });
+
+  it('lista os problemas com link da PDP, detalhe e estoque', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    expect(issueRows()).toHaveLength(3);
+    expect(screen.getByRole('link', { name: 'NATBRA-1' })).toHaveAttribute(
+      'href',
+      'https://www.natura.com.br/p/produto/NATBRA-1',
+    );
+    expect(screen.getByText('fora de https://www.natura.com.br')).toBeInTheDocument();
+    expect(screen.getByText('fora de estoque')).toBeInTheDocument();
+  });
+
+  it('item sem link mostra só o id', () => {
+    render(
+      <MerchantFeedPanel report={makeMerchantFeedReport({ storeLink: undefined, items: {} })} />,
+    );
+    expect(screen.queryByRole('link', { name: 'NATBRA-1' })).not.toBeInTheDocument();
+    expect(issueTable().getAllByText('NATBRA-1')[0]).toBeInTheDocument();
+  });
+
+  it('clicar numa regra filtra a lista e "mostrar todas" desfaz; regra limpa fica desabilitada', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    expect(screen.getByRole('button', { name: /GTIN inválido/ })).toBeDisabled();
+    const card = screen.getByRole('button', { name: /Título com mais de 150/ });
+    fireEvent.click(card);
+    expect(card).toHaveAttribute('aria-pressed', 'true');
+    expect(issueRows()).toHaveLength(1);
+    fireEvent.click(screen.getByRole('button', { name: 'Mostrar todas as regras' }));
+    expect(issueRows()).toHaveLength(3);
+  });
+
+  it('filtra por estoque, severidade e busca', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Só em estoque' }));
+    expect(issueRows()).toHaveLength(2);
+    fireEvent.click(screen.getByRole('button', { name: 'Feed todo' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Alertas' }));
+    expect(issueRows()).toHaveLength(1);
+    fireEvent.click(screen.getByRole('button', { name: 'Todos' }));
+    fireEvent.change(screen.getByPlaceholderText('g:id, título ou detalhe'), {
+      target: { value: 'nada disso' },
+    });
+    expect(screen.getByText('Nenhum problema com esses filtros.')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Limpar busca' }));
+    expect(issueRows()).toHaveLength(3);
+  });
+
+  it('exporta campos e problemas em CSV', () => {
+    const createObjectURL = vi.fn(() => 'blob:x');
+    const revokeObjectURL = vi.fn();
+    Object.assign(URL, { createObjectURL, revokeObjectURL });
+    const click = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => {});
+    render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    for (const button of screen.getAllByRole('button', { name: /Exportar CSV/ })) {
+      fireEvent.click(button);
+    }
+    expect(createObjectURL).toHaveBeenCalledTimes(2);
+    expect(click).toHaveBeenCalledTimes(2);
+    click.mockRestore();
+  });
+
+  it('pagina a lista', () => {
+    const ids = Array.from({ length: FEED_PAGE_SIZE + 5 }, (_, i) => `NATBRA-${i}`);
+    const report = makeMerchantFeedReport();
+    render(<MerchantFeedPanel report={{ ...report, rules: [{ ...report.rules[0], ids }] }} />);
+    expect(issueRows()).toHaveLength(FEED_PAGE_SIZE);
+    fireEvent.click(screen.getByRole('button', { name: 'Mostrar mais (5 restantes)' }));
+    expect(issueRows()).toHaveLength(FEED_PAGE_SIZE + 5);
+  });
+});
