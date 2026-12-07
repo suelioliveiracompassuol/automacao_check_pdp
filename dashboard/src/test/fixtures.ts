@@ -3,6 +3,7 @@ import type {
   CatalogProduct,
   CatalogQualityReport,
   CheckResult,
+  MerchantFeedReport,
   MonitoringReport,
   PdpCheckResult,
   PerfIndexEntry,
@@ -214,6 +215,110 @@ export function makeCatalogQualityReport(
         message: '"licha" (seria "lichia"?)',
       }),
     ],
+    ...overrides,
+  };
+}
+
+/**
+ * Feed do Merchant Center com 4 itens: NATBRA-1 com campo obrigatório vazio (erro), NATBRA-PAI2
+ * com título longo (alerta) fora de estoque, NATBRA-3 com link errado e NATBRA-4 sem problema.
+ */
+export function makeMerchantFeedReport(
+  overrides: Partial<MerchantFeedReport> = {},
+): MerchantFeedReport {
+  return {
+    operation: 'natura-BR',
+    fetchedAt: '2026-12-04T10:00:00.000Z',
+    source: {
+      file: 'googleMerchantCenter.xml',
+      lastModified: '2026-12-04T09:00:00.000Z',
+      bytes: 1000,
+    },
+    storeLink: 'https://www.natura.com.br',
+    totalItems: 4,
+    inStock: 3,
+    fields: [
+      { tag: 'id', requirement: 'required', present: 4, filled: 4, empty: 0, distinctValues: 4 },
+      { tag: 'title', requirement: 'required', present: 4, filled: 3, empty: 1, distinctValues: 3 },
+      {
+        tag: 'brand',
+        requirement: 'merchantCenter',
+        present: 4,
+        filled: 0,
+        empty: 4,
+        distinctValues: 0,
+      },
+      {
+        tag: 'gtin',
+        requirement: 'dependent',
+        present: 4,
+        filled: 3,
+        empty: 1,
+        distinctValues: 3,
+      },
+      {
+        tag: 'google_product_category',
+        requirement: 'optional',
+        present: 4,
+        filled: 4,
+        empty: 0,
+        distinctValues: 1,
+        topValue: { value: '473', count: 4 },
+      },
+      {
+        tag: 'sale_price',
+        requirement: 'optional',
+        present: 2,
+        filled: 2,
+        empty: 2,
+        distinctValues: 2,
+      },
+    ],
+    rules: [
+      {
+        key: 'missingRequired',
+        label: 'Campo obrigatório vazio',
+        description: 'Falta um campo obrigatório.',
+        severity: 'error',
+        fields: ['g:description'],
+        ids: ['NATBRA-1'],
+      },
+      {
+        key: 'linkMismatch',
+        label: 'Link do produto',
+        description: 'Link fora do padrão.',
+        severity: 'error',
+        fields: ['g:link'],
+        ids: ['NATBRA-3'],
+        details: { 'NATBRA-3': 'fora de https://www.natura.com.br' },
+      },
+      {
+        key: 'invalidGtin',
+        label: 'GTIN inválido',
+        description: 'Dígito verificador.',
+        severity: 'error',
+        fields: ['g:gtin'],
+        ids: [],
+      },
+      {
+        key: 'longTitle',
+        label: 'Título com mais de 150 caracteres',
+        description: 'O Google corta o título.',
+        severity: 'warning',
+        fields: ['g:title'],
+        ids: ['NATBRA-PAI2'],
+        details: { 'NATBRA-PAI2': '160 caracteres' },
+      },
+    ],
+    items: {
+      'NATBRA-1': { title: 'Batom Matte Faces', inStock: true },
+      'NATBRA-PAI2': { title: 'Corretivo Una', inStock: false },
+      'NATBRA-3': {
+        title: 'Shampoo Mamãe e Bebê',
+        inStock: true,
+        link: 'https://www.natura.com.br/p/x/OUTRO',
+      },
+    },
     ...overrides,
   };
 }

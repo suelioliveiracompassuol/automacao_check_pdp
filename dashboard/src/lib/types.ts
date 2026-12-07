@@ -289,3 +289,58 @@ export interface CatalogQualityReport {
   rules: CatalogRule[];
   issues: CatalogIssue[];
 }
+
+/**
+ * Análise do feed do Google Merchant Center (`npm run merchant-feed` no monitor), publicada em
+ * `merchantFeedQuality/{operação}` no Firestore. Cópia dos tipos de `src/merchantFeed/types.ts`.
+ */
+/** merchantCenter: obrigatório no Google, mas preenchido no próprio Merchant Center (ex.: marca). */
+export type FeedFieldRequirement = 'required' | 'merchantCenter' | 'dependent' | 'optional';
+
+export interface FeedFieldStats {
+  /** Tag sem o namespace, ex.: "brand" (g:brand). */
+  tag: string;
+  requirement: FeedFieldRequirement;
+  /** Itens com a tag, mesmo vazia. */
+  present: number;
+  /** Itens com a tag preenchida. */
+  filled: number;
+  /** Itens com a tag vazia ou ausente. */
+  empty: number;
+  distinctValues: number;
+  /** Valor que cobre a maioria dos itens (ex.: a mesma categoria para o feed todo). */
+  topValue?: { value: string; count: number };
+}
+
+export type FeedSeverity = 'error' | 'warning';
+
+export interface FeedRuleResult {
+  key: string;
+  label: string;
+  description: string;
+  severity: FeedSeverity;
+  fields: string[];
+  /** g:id dos itens que quebram a regra. */
+  ids: string[];
+  details?: Record<string, string>;
+}
+
+export interface FeedItemSummary {
+  title: string;
+  inStock: boolean;
+  /** Só quando o próprio link é o problema; os demais são montados com storeLink + id. */
+  link?: string;
+}
+
+export interface MerchantFeedReport {
+  operation: string;
+  fetchedAt: string;
+  source: { file: string; lastModified?: string; bytes: number };
+  storeLink?: string;
+  totalItems: number;
+  inStock: number;
+  fields: FeedFieldStats[];
+  rules: FeedRuleResult[];
+  /** Itens com pelo menos um problema, por g:id. */
+  items: Record<string, FeedItemSummary>;
+}

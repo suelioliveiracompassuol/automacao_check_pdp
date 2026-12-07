@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { ToggleButton, ToggleGroup } from '@/components/ui/toggle-group';
+import { downloadCsv } from '@/lib/download-csv';
 import {
   DEFAULT_QUALITY_FILTERS,
   filterIssues,
@@ -129,17 +130,6 @@ function IssueRow({ issue, ruleLabel }: { issue: CatalogIssue; ruleLabel: string
       </td>
     </tr>
   );
-}
-
-function downloadCsv(content: string, fileName: string) {
-  // BOM para o Excel reconhecer UTF-8 (acentos).
-  const blob = new Blob(['﻿', content], { type: 'text/csv;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = fileName;
-  link.click();
-  URL.revokeObjectURL(url);
 }
 
 export function CatalogQualityPanel({ report }: { report: CatalogQualityReport }) {

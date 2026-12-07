@@ -62,3 +62,6 @@ dashboard/tsconfig.tsbuildinfo
 
 # Notas locais (sugestões, rascunhos de setup), fora do repositório público
 /docs/ai/
+
+# Instruções locais para atualizar a regra do Firestore (Feed Google)
+FIRESTORE_RULES_FEED_GOOGLE.md

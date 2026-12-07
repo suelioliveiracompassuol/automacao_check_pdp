@@ -18,6 +18,8 @@
     "skus:coverage": "tsc && node dist/skuCoverage.js",
     "catalog": "tsc && node dist/catalog/index.js",
     "catalog:ci": "tsc && cross-env CATALOG_PUBLISH=true node dist/catalog/index.js",
+    "merchant-feed": "tsc && node dist/merchantFeed/index.js",
+    "merchant-feed:ci": "tsc && cross-env MERCHANT_FEED_PUBLISH=true node dist/merchantFeed/index.js",
     "test": "npx playwright test",
     "test:unit": "npx playwright test src/tests/",
     "lint": "eslint src/",

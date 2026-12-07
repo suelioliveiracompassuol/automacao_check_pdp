@@ -1,0 +1,391 @@
+import { parseChannelLink, parseFeedItems } from "./parseFeed.js";
+import type {
+  FeedFieldRequirement,
+  FeedFieldStats,
+  FeedItem,
+  FeedItemSummary,
+  FeedRule,
+  FeedRuleKey,
+  FeedRuleResult,
+  MerchantFeedReport,
+} from "./types.js";
+
+/**
+ * Completeness and Merchant Center rules for the Google feed, using the feed alone (no
+ * catalog, no browser). Limits and requirements follow Google's product data specification.
+ */
+
+/**
+ * How the Merchant Center treats each tag the feed sends. Only tags actually in the file are
+ * analyzed: tags the SFCC job never sends (mpn, identifier_exists, item_group_id...) are left out.
+ */
+export const FEED_FIELD_REQUIREMENTS: Record<string, FeedFieldRequirement> = {
+  id: "required",
+  title: "required",
+  description: "required",
+  link: "required",
+  image_link: "required",
+  availability: "required",
+  price: "required",
+  // Filled in the Merchant Center (feed rules), not in the file: empty here is expected.
+  brand: "merchantCenter",
+  // Optional for new products (answer/7052112, answer/6324469).
+  condition: "optional",
+  // "Depende (altamente recomendado se disponível)" (answer/7052112, answer/6324461).
+  gtin: "dependent",
+  sale_price: "optional",
+  // Opcional (answer/7052112).
+  additional_image_link: "optional",
+  // Optional: Google assigns a category itself (answer/6324436).
+  google_product_category: "optional",
+  custom_label_0: "optional",
+};
+
+/** Required tags covered by missingRequired (brand is filled in the Merchant Center, not here). */
+const REQUIRED_TAGS = [
+  "id",
+  "title",
+  "description",
+  "link",
+  "image_link",
+  "availability",
+  "price",
+];
+
+/** answer/6324448 documents in_stock, out_of_stock, preorder, backorder; the feed sends "in stock". */
+const VALID_AVAILABILITY = new Set([
+  "in_stock",
+  "out_of_stock",
+  "preorder",
+  "backorder",
+  "in stock",
+  "out of stock",
+]);
+
+const isInStock = (availability: string): boolean =>
+  availability === "in_stock" || availability === "in stock";
+
+export const TITLE_MAX = 150;
+
+export const FEED_RULES: FeedRule[] = [
+  {
+    key: "missingRequired",
+    label: "Campo obrigatório vazio",
+    description:
+      "Falta título, descrição, link, imagem, preço ou disponibilidade (ou a disponibilidade tem um valor que o Google não aceita). O item é reprovado.",
+    severity: "error",
+    fields: REQUIRED_TAGS.map((t) => `g:${t}`),
+  },
+  {
+    key: "missingGtin",
+    label: "Sem GTIN",
+    description:
+      "g:gtin vazio. O Google recomenda enviar o GTIN de todo produto que tem um atribuído pelo fabricante: sem ele a visibilidade pode ser limitada. Produto de marca própria sem GTIN não deve enviar um (answer/6324461).",
+    severity: "warning",
+    fields: ["g:gtin"],
+  },
+  {
+    key: "invalidGtin",
+    label: "GTIN inválido",
+    description:
+      "O GTIN não tem 8, 12, 13 ou 14 dígitos, o dígito verificador não confere ou está num intervalo restrito (02, 04, 2) ou de cupom (05, 98, 99) (answer/6324461).",
+    severity: "error",
+    fields: ["g:gtin"],
+  },
+  {
+    key: "duplicateId",
+    label: "ID repetido",
+    description:
+      "O mesmo g:id em mais de um item: o id precisa ser único (answer/6324405).",
+    severity: "error",
+    fields: ["g:id"],
+  },
+  {
+    key: "invalidPrice",
+    label: "Preço inválido",
+    description:
+      'Preço ou preço promocional fora do formato "valor moeda ISO 4217" (ex.: 139.60 BRL) (answer/6324371).',
+    severity: "error",
+    fields: ["g:price", "g:sale_price"],
+  },
+  {
+    key: "salePriceNotLower",
+    label: "Promoção não é menor que o preço",
+    description:
+      "g:sale_price igual ou maior que g:price: o preço promocional precisa ser menor que o preço (answer/6324471).",
+    severity: "error",
+    fields: ["g:price", "g:sale_price"],
+  },
+  {
+    key: "linkMismatch",
+    label: "Link do produto",
+    description:
+      "O link não começa com http:// ou https:// ou não é do domínio da loja (o domínio verificado no Merchant Center) (answer/6324416).",
+    severity: "error",
+    fields: ["g:link"],
+  },
+  {
+    key: "imageLink",
+    label: "Link da imagem",
+    description:
+      "Imagem principal ou adicional que não começa com http:// ou https:// (answer/6324350, answer/6324370).",
+    severity: "error",
+    fields: ["g:image_link", "g:additional_image_link"],
+  },
+  {
+    key: "longTitle",
+    label: `Título com mais de ${TITLE_MAX} caracteres`,
+    description: `O título aceita de 1 a ${TITLE_MAX} caracteres; acima disso o Google corta o texto (answer/6324415).`,
+    severity: "warning",
+    fields: ["g:title"],
+  },
+];
+
+const first = (item: FeedItem, tag: string): string =>
+  item.fields[tag]?.[0] ?? "";
+const all = (item: FeedItem, tag: string): string[] =>
+  (item.fields[tag] ?? []).filter(Boolean);
+
+/** "139.6BRL", "139.60 BRL" → {value, currency}; null when the format is wrong. */
+export function parsePrice(
+  text: string,
+): { value: number; currency: string } | null {
+  const match = /^(\d+(?:\.\d+)?)\s*([A-Z]{3})$/.exec(text.trim());
+  return match ? { value: Number(match[1]), currency: match[2] } : null;
+}
+
+/** Restricted (02, 04, 2) and coupon (05, 98, 99) GS1 prefixes, answer/6324461. */
+const BLOCKED_GTIN_PREFIXES = ["02", "04", "2", "05", "98", "99"];
+
+/**
+ * GTIN-8/12/13/14 with a valid check digit and outside the restricted and coupon ranges
+ * (answer/6324461). Spaces and dashes are accepted and ignored, as the spec says. The prefixes
+ * are checked on the 13-digit form (a GTIN-12 gets a leading 0, a GTIN-14 loses a leading 0).
+ */
+export function isValidGtin(raw: string): boolean {
+  const gtin = raw.replace(/[\s-]/g, "");
+  if (!/^(\d{8}|\d{12,14})$/.test(gtin)) {
+    return false;
+  }
+  const gtin13 =
+    gtin.length === 12
+      ? `0${gtin}`
+      : gtin.length === 14 && gtin.startsWith("0")
+        ? gtin.slice(1)
+        : gtin;
+  if (
+    gtin13.length === 13 &&
+    BLOCKED_GTIN_PREFIXES.some((prefix) => gtin13.startsWith(prefix))
+  ) {
+    return false;
+  }
+  const digits = gtin.split("").map(Number);
+  const check = digits.pop() as number;
+  const sum = digits
+    .reverse()
+    .reduce((acc, d, i) => acc + d * (i % 2 === 0 ? 3 : 1), 0);
+  return (10 - (sum % 10)) % 10 === check;
+}
+
+function fieldStats(items: FeedItem[]): FeedFieldStats[] {
+  const tags: string[] = [];
+  for (const item of items) {
+    for (const tag of Object.keys(item.fields)) {
+      if (!tags.includes(tag)) {
+        tags.push(tag);
+      }
+    }
+  }
+  return tags.map((tag) => {
+    const counts = new Map<string, number>();
+    let present = 0;
+    let filled = 0;
+    for (const item of items) {
+      if (item.fields[tag]) {
+        present++;
+      }
+      const value = first(item, tag);
+      if (all(item, tag).length > 0) {
+        filled++;
+        counts.set(value, (counts.get(value) ?? 0) + 1);
+      }
+    }
+    const top = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
+    return {
+      tag,
+      requirement: FEED_FIELD_REQUIREMENTS[tag] ?? "optional",
+      present,
+      filled,
+      empty: items.length - filled,
+      distinctValues: counts.size,
+      // Only when one value dominates (a category or label that is the same for everyone).
+      ...(top && top[1] > filled / 2 && top[0].length <= 200
+        ? { topValue: { value: top[0], count: top[1] } }
+        : {}),
+    };
+  });
+}
+
+/** Ids that appear in more than one group of `key` (same title, same GTIN...). */
+function groupBy(
+  items: FeedItem[],
+  key: (item: FeedItem) => string,
+): Map<string, string[]> {
+  const groups = new Map<string, string[]>();
+  for (const item of items) {
+    const value = key(item);
+    if (value) {
+      const group = groups.get(value);
+      if (group) {
+        group.push(first(item, "id"));
+      } else {
+        groups.set(value, [first(item, "id")]);
+      }
+    }
+  }
+  return groups;
+}
+
+/** Same host as the store (http or https: the spec accepts both). */
+function sameHost(link: string, store: string): boolean {
+  try {
+    return new URL(link).host === new URL(store).host;
+  } catch {
+    return false;
+  }
+}
+
+export interface FeedMeta {
+  operation: string;
+  fetchedAt: string;
+  source: MerchantFeedReport["source"];
+}
+
+export function analyzeFeedItems(
+  items: FeedItem[],
+  meta: FeedMeta,
+  storeLink?: string,
+): MerchantFeedReport {
+  const hits = new Map<
+    FeedRuleKey,
+    { ids: Set<string>; details: Record<string, string> }
+  >(FEED_RULES.map((r) => [r.key, { ids: new Set<string>(), details: {} }]));
+  const flag = (rule: FeedRuleKey, id: string, detail?: string) => {
+    const hit = hits.get(rule)!;
+    hit.ids.add(id);
+    if (detail) {
+      hit.details[id] = detail;
+    }
+  };
+
+  const ids = groupBy(items, (i) => first(i, "id"));
+  const store = storeLink?.replace(/\/+$/, "");
+
+  items.forEach((item, index) => {
+    // An item without id still has to be listed somewhere.
+    const id = first(item, "id") || `(sem id, item ${index + 1})`;
+
+    const missing = REQUIRED_TAGS.filter((tag) => !first(item, tag)).map(
+      (t) => `g:${t}`,
+    );
+    const availability = first(item, "availability");
+    if (availability && !VALID_AVAILABILITY.has(availability)) {
+      missing.push(`g:availability="${availability}"`);
+    }
+    if (missing.length > 0) {
+      flag("missingRequired", id, missing.join(", "));
+    }
+
+    const gtin = first(item, "gtin");
+    if (!gtin) {
+      flag("missingGtin", id);
+    }
+    if (gtin && !isValidGtin(gtin)) {
+      flag("invalidGtin", id, `GTIN ${gtin}`);
+    }
+    if (first(item, "id") && (ids.get(id)?.length ?? 0) > 1) {
+      flag("duplicateId", id, `${ids.get(id)!.length} itens com este id`);
+    }
+
+    const priceText = first(item, "price");
+    const saleText = first(item, "sale_price");
+    const price = priceText ? parsePrice(priceText) : null;
+    const sale = saleText ? parsePrice(saleText) : null;
+    const badPrices = [
+      priceText && !price ? `price "${priceText}"` : "",
+      saleText && !sale ? `sale_price "${saleText}"` : "",
+    ].filter(Boolean);
+    if (badPrices.length > 0) {
+      flag("invalidPrice", id, badPrices.join(", "));
+    }
+    if (price && sale && sale.value >= price.value) {
+      flag(
+        "salePriceNotLower",
+        id,
+        `price ${priceText} · sale_price ${saleText}`,
+      );
+    }
+
+    const link = first(item, "link");
+    if (link) {
+      const problems = [
+        !/^https?:\/\//.test(link) ? "não começa com http(s)://" : "",
+        store && !sameHost(link, store) ? `fora de ${store}` : "",
+      ].filter(Boolean);
+      if (problems.length > 0) {
+        flag("linkMismatch", id, problems.join(", "));
+      }
+    }
+
+    const insecure = [
+      first(item, "image_link"),
+      ...all(item, "additional_image_link"),
+    ].filter((url) => url && !/^https?:\/\//.test(url));
+    if (insecure.length > 0) {
+      flag("imageLink", id, insecure[0]);
+    }
+
+    const title = first(item, "title");
+    if (title.length > TITLE_MAX) {
+      flag("longTitle", id, `${title.length} caracteres`);
+    }
+  });
+
+  const rules: FeedRuleResult[] = FEED_RULES.map((rule) => {
+    const { ids: idSet, details } = hits.get(rule.key)!;
+    const ruleIds = [...idSet];
+    return Object.keys(details).length > 0
+      ? { ...rule, ids: ruleIds, details }
+      : { ...rule, ids: ruleIds };
+  });
+
+  const flagged = new Set(rules.flatMap((r) => r.ids));
+  const badLinks = new Set(hits.get("linkMismatch")!.ids);
+  const summaries: Record<string, FeedItemSummary> = {};
+  items.forEach((item, index) => {
+    const id = first(item, "id") || `(sem id, item ${index + 1})`;
+    if (flagged.has(id) && !summaries[id]) {
+      summaries[id] = {
+        title: first(item, "title"),
+        inStock: isInStock(first(item, "availability")),
+        // The full link only when it is the problem; the others are built from storeLink and the
+        // id (the PDP resolves by the SKU, whatever the slug), which keeps the document small.
+        ...(badLinks.has(id) ? { link: first(item, "link") } : {}),
+      };
+    }
+  });
+
+  return {
+    ...meta,
+    ...(store ? { storeLink: store } : {}),
+    totalItems: items.length,
+    inStock: items.filter((i) => isInStock(first(i, "availability"))).length,
+    fields: fieldStats(items),
+    rules,
+    items: summaries,
+  };
+}
+
+export function analyzeFeed(xml: string, meta: FeedMeta): MerchantFeedReport {
+  return analyzeFeedItems(parseFeedItems(xml), meta, parseChannelLink(xml));
+}
