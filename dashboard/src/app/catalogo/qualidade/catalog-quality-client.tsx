@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { AuthRequiredNotice } from '@/components/auth-guard';
 import { useAuth } from '@/components/auth-context';
 import { CatalogQualityPanel } from '@/components/catalog/catalog-quality-panel';
+import { ProfileCoveragePanel } from '@/components/catalog/profile-coverage-panel';
 import { readCatalogQuality } from '@/lib/catalog-quality-client';
 import { formatDateTime } from '@/lib/format';
 import type { CatalogQualityReport } from '@/lib/types';
@@ -13,8 +14,69 @@ type LoadState =
   | { status: 'error' }
   | { status: 'loaded'; report: CatalogQualityReport | null };
 
+/** O mesmo documento alimenta duas abas: a validação e os atributos de perfil. */
+export type CatalogQualityView = 'quality' | 'profile';
+
+function ReportView({ report, view }: { report: CatalogQualityReport; view: CatalogQualityView }) {
+  return (
+    <div className="space-y-6">
+      <p className="text-xs text-medium-emphasis sm:text-sm">
+        Feed do SFCC ({report.source.file.split('/').pop()}) · validado em{' '}
+        {formatDateTime(report.fetchedAt)}
+      </p>
+      {view === 'quality' ? (
+        <CatalogQualityPanel report={report} />
+      ) : report.profileCoverage ? (
+        <ProfileCoveragePanel coverage={report.profileCoverage} />
+      ) : (
+        <p className="rounded-lg border border-dashed border-neutral-75 p-6 text-center text-sm text-medium-emphasis">
+          A validação publicada ainda não tem os atributos de perfil. Eles entram na próxima rodada
+          do workflow <strong>PDP Catalog</strong>.
+        </p>
+      )}
+    </div>
+  );
+}
+
+/**
+ * `localReport` só vem no `npm run dev`, quando existe ../reports/catalog/<operação>.quality.json
+ * (rodada local do `npm run catalog`): mostra essa validação sem login e sem Firestore. Fora
+ * disso, a validação publicada no Firestore, só com alguém logado.
+ */
+export function CatalogQualityClient({
+  operation,
+  view = 'quality',
+  localReport = null,
+}: {
+  operation: string;
+  view?: CatalogQualityView;
+  localReport?: CatalogQualityReport | null;
+}) {
+  if (localReport) {
+    return (
+      <div className="space-y-6">
+        <p
+          role="note"
+          className="rounded-lg border border-warning bg-warning-lightest p-3 text-xs text-warning-darkest sm:text-sm"
+        >
+          <strong>Validação local</strong> (<code>npm run catalog</code>, em reports/catalog): só
+          aparece no <code>npm run dev</code>. A versão publicada vem do Firestore.
+        </p>
+        <ReportView report={localReport} view={view} />
+      </div>
+    );
+  }
+  return <CatalogQualityFromFirestore operation={operation} view={view} />;
+}
+
 /** Só busca a validação com alguém logado; sem login não há nada na página além do aviso. */
-export function CatalogQualityClient({ operation }: { operation: string }) {
+function CatalogQualityFromFirestore({
+  operation,
+  view,
+}: {
+  operation: string;
+  view: CatalogQualityView;
+}) {
   const { user, loading: authLoading } = useAuth();
   const uid = user?.uid ?? null;
   const [state, setState] = useState<LoadState>({ status: 'loading' });
@@ -47,7 +109,11 @@ export function CatalogQualityClient({ operation }: { operation: string }) {
   }
 
   if (!user) {
-    return <AuthRequiredNotice action="ver a qualidade do catálogo" />;
+    return (
+      <AuthRequiredNotice
+        action={view === 'quality' ? 'ver a qualidade do catálogo' : 'ver os atributos de perfil'}
+      />
+    );
   }
 
   if (state.status === 'loading') {
@@ -76,13 +142,5 @@ export function CatalogQualityClient({ operation }: { operation: string }) {
     );
   }
 
-  return (
-    <div className="space-y-6">
-      <p className="text-xs text-medium-emphasis sm:text-sm">
-        Feed do SFCC ({report.source.file.split('/').pop()}) · validado em{' '}
-        {formatDateTime(report.fetchedAt)}
-      </p>
-      <CatalogQualityPanel report={report} />
-    </div>
-  );
+  return <ReportView report={report} view={view} />;
 }

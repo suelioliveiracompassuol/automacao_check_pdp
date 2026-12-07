@@ -92,4 +92,35 @@ export interface CatalogQualityReport {
   checked: number;
   rules: CatalogRule[];
   issues: CatalogIssue[];
+  /** Which product columns answer the customer-profile questions (`profileCoverage.ts`). */
+  profileCoverage?: CatalogProfileCoverage;
+}
+
+/** One suggested export column for a profile question, over the question's PDPs. */
+export interface ProfileFieldCoverage {
+  column: string;
+  filled: number;
+  empty: number;
+  /** Each value as the export writes it, with how many PDPs have it (most common first). */
+  values: { value: string; count: number }[];
+}
+
+export interface ProfileQuestionCoverage {
+  key: string;
+  /** Block of the profile form: Cabelos, Maquiagem or Rosto. */
+  block: string;
+  /** Name of the card's tag, e.g. "tipo de cabelo". */
+  label: string;
+  /** The question as the customer reads it (pt-BR). */
+  question: string;
+  answers: string[];
+  /** Which PDPs the question applies to, e.g. "cabelos". */
+  universeLabel: string;
+  /** Available PDPs of that category. */
+  universe: number;
+  fields: ProfileFieldCoverage[];
+}
+
+export interface CatalogProfileCoverage {
+  questions: ProfileQuestionCoverage[];
 }

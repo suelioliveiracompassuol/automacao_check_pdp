@@ -2,6 +2,7 @@ import type {
   CatalogIssue,
   CatalogProduct,
   CatalogQualityReport,
+  ProfileQuestionCoverage,
   CheckResult,
   MerchantFeedReport,
   MonitoringReport,
@@ -214,6 +215,42 @@ export function makeCatalogQualityReport(
         fields: ['Top Note'],
         message: '"licha" (seria "lichia"?)',
       }),
+    ],
+    ...overrides,
+  };
+}
+
+/** Pergunta "química" com os números do export natura-BR de 07/12/2026 (dois campos). */
+export function makeProfileQuestion(
+  overrides: Partial<ProfileQuestionCoverage> = {},
+): ProfileQuestionCoverage {
+  return {
+    key: 'hairChemistry',
+    block: 'Cabelos',
+    label: 'química',
+    question: 'seu cabelo tem química?',
+    answers: ['sim', 'não'],
+    universeLabel: 'cabelos',
+    universe: 228,
+    fields: [
+      {
+        column: 'Treatment Type',
+        filled: 160,
+        empty: 68,
+        values: [
+          { value: 'antiqueda e crescimento', count: 17 },
+          { value: 'brilho e proteção da cor', count: 8 },
+        ],
+      },
+      {
+        column: 'Hair Type',
+        filled: 202,
+        empty: 26,
+        values: [
+          { value: 'todos os tipos de cabelos', count: 125 },
+          { value: 'para cabelos com coloração', count: 7 },
+        ],
+      },
     ],
     ...overrides,
   };

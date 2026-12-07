@@ -288,6 +288,33 @@ export interface CatalogQualityReport {
   checked: number;
   rules: CatalogRule[];
   issues: CatalogIssue[];
+  /** Ausente em validações publicadas antes da aba de atributos de perfil. */
+  profileCoverage?: CatalogProfileCoverage;
+}
+
+/** Um campo do cadastro sugerido para uma pergunta de perfil, nos PDPs da pergunta. */
+export interface ProfileFieldCoverage {
+  column: string;
+  filled: number;
+  empty: number;
+  /** Cada valor como o export escreve, com quantos PDPs o têm (mais comum primeiro). */
+  values: { value: string; count: number }[];
+}
+
+export interface ProfileQuestionCoverage {
+  key: string;
+  block: string;
+  label: string;
+  question: string;
+  answers: string[];
+  universeLabel: string;
+  /** PDPs disponíveis da categoria da pergunta. */
+  universe: number;
+  fields: ProfileFieldCoverage[];
+}
+
+export interface CatalogProfileCoverage {
+  questions: ProfileQuestionCoverage[];
 }
 
 /**

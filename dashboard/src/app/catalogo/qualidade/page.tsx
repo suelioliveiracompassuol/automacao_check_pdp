@@ -1,6 +1,7 @@
 import { Info, ShieldCheck } from 'lucide-react';
 import { AuthLogin } from '@/components/auth-login';
 import { CatalogNav } from '@/components/catalog/catalog-nav';
+import { readLocalCatalogQuality } from '@/lib/catalog-quality-local';
 import { CatalogQualityClient } from './catalog-quality-client';
 
 export const metadata = {
@@ -47,7 +48,10 @@ export default function CatalogQualityPage() {
         </div>
       </div>
 
-      <CatalogQualityClient operation={OPERATION} />
+      <CatalogQualityClient
+        operation={OPERATION}
+        localReport={readLocalCatalogQuality(OPERATION)}
+      />
     </div>
   );
 }
