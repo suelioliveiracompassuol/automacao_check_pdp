@@ -355,7 +355,44 @@ export function makeMerchantFeedReport(
         inStock: true,
         link: 'https://www.natura.com.br/p/x/OUTRO',
       },
+      // Só abaixo de uma oportunidade: não é item com problema.
+      'NATBRA-4': { title: 'Óleo Ekos Castanha', inStock: true },
     },
     ...overrides,
   };
+}
+
+/** Oportunidades do Google (descrição abaixo de 500 e imagem não medida), para somar às regras. */
+export const MERCHANT_FEED_OPPORTUNITY_RULES: MerchantFeedReport['rules'] = [
+  {
+    key: 'descriptionLength',
+    label: 'Descrição com menos de 500 caracteres',
+    description: 'Oportunidade do Google: conta só o texto.',
+    severity: 'opportunity',
+    fields: ['g:description'],
+    metric: '% items with description length >= 500',
+    benchmark: 80,
+    ids: ['NATBRA-4', 'NATBRA-PAI2', 'NATBRA-1'],
+    details: {
+      'NATBRA-4': '480 caracteres',
+      'NATBRA-PAI2': '320 caracteres',
+      'NATBRA-1': '0 caracteres',
+    },
+  },
+  {
+    key: 'imageQuality',
+    label: 'Imagem principal menor que 1500×1500',
+    description: 'Oportunidade do Google: mede a g:image_link.',
+    severity: 'opportunity',
+    fields: ['g:image_link'],
+    metric: '% items with image quality >= 1500x1500',
+    benchmark: 55,
+    ids: [],
+    skipped: true,
+  },
+];
+
+export function makeMerchantFeedReportWithOpportunities(): MerchantFeedReport {
+  const report = makeMerchantFeedReport();
+  return { ...report, rules: [...report.rules, ...MERCHANT_FEED_OPPORTUNITY_RULES] };
 }

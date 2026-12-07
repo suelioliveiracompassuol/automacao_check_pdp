@@ -7,6 +7,7 @@ import {
   Download,
   ExternalLink,
   Search,
+  TrendingUp,
   X,
   XCircle,
 } from 'lucide-react';
@@ -24,6 +25,7 @@ import {
   fillRate,
   GOOGLE_REQUIREMENT_LEVELS,
   requirementLabel,
+  SEVERITY_LABEL,
   requirementLevel,
   type GoogleRequirementLevel,
   filterFeedIssues,
@@ -44,23 +46,45 @@ const SEVERITIES: { key: FeedSeverityFilter; label: string }[] = [
   { key: 'all', label: 'Todos' },
   { key: 'error', label: 'Erros' },
   { key: 'warning', label: 'Alertas' },
+  { key: 'opportunity', label: 'Oportunidades' },
 ];
 
 const pct = (value: number) =>
   `${value.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 
+/** Ícone e cores de cada severidade: oportunidade em azul (informativo, não é problema). */
+const SEVERITY_STYLE = {
+  error: {
+    Icon: XCircle,
+    icon: 'text-alert',
+    count: 'text-alert-dark',
+    badge: 'bg-alert/10 text-alert-dark',
+  },
+  warning: {
+    Icon: AlertTriangle,
+    icon: 'text-warning-dark',
+    count: 'text-warning-darkest',
+    badge: 'bg-warning-lightest text-warning-darkest',
+  },
+  opportunity: {
+    Icon: TrendingUp,
+    icon: 'text-info-dark',
+    count: 'text-info-darkest',
+    badge: 'bg-info-lightest text-info-darkest',
+  },
+} as const;
+
 function SeverityBadge({ severity }: { severity: FeedSeverity }) {
-  const isError = severity === 'error';
-  const Icon = isError ? XCircle : AlertTriangle;
+  const { Icon, badge } = SEVERITY_STYLE[severity];
   return (
     <span
       className={cn(
         'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold whitespace-nowrap',
-        isError ? 'bg-alert/10 text-alert-dark' : 'bg-warning-lightest text-warning-darkest',
+        badge,
       )}
     >
       <Icon className="h-3 w-3" aria-hidden="true" />
-      {isError ? 'Erro' : 'Alerta'}
+      {SEVERITY_LABEL[severity]}
     </span>
   );
 }
@@ -220,7 +244,8 @@ function RuleCard({
   onClick: () => void;
 }) {
   const clean = rule.count === 0;
-  const isError = rule.severity === 'error';
+  const style = SEVERITY_STYLE[rule.severity];
+  const isOpportunity = rule.severity === 'opportunity';
   return (
     <button
       type="button"
@@ -236,22 +261,38 @@ function RuleCard({
     >
       <span className="flex items-start justify-between gap-2">
         <span className="text-xs font-medium text-medium-emphasis">{rule.label}</span>
-        {clean ? (
+        {clean && !rule.skipped ? (
           <CheckCircle2 className="h-4 w-4 shrink-0 text-success" aria-label="sem problemas" />
-        ) : isError ? (
-          <XCircle className="h-4 w-4 shrink-0 text-alert" aria-hidden="true" />
         ) : (
-          <AlertTriangle className="h-4 w-4 shrink-0 text-warning-dark" aria-hidden="true" />
+          <style.Icon
+            className={cn('h-4 w-4 shrink-0', style.icon)}
+            aria-label={SEVERITY_LABEL[rule.severity]}
+          />
         )}
       </span>
-      <span
-        className={cn(
-          'mt-1 text-2xl font-bold',
-          clean ? 'text-low-emphasis' : isError ? 'text-alert-dark' : 'text-warning-darkest',
-        )}
-      >
-        {rule.count.toLocaleString('pt-BR')}
+      <span className={cn('mt-1 text-2xl font-bold', clean ? 'text-low-emphasis' : style.count)}>
+        {rule.skipped ? '—' : rule.count.toLocaleString('pt-BR')}
       </span>
+      {isOpportunity && (
+        <span className="text-[11px] text-medium-emphasis">
+          {rule.skipped || rule.rate == null ? (
+            'não medido nesta rodada'
+          ) : (
+            <>
+              atual{' '}
+              <strong
+                className={cn(
+                  'tabular-nums',
+                  rule.rate >= (rule.benchmark ?? 0) ? 'text-success-dark' : style.count,
+                )}
+              >
+                {pct(rule.rate)}
+              </strong>{' '}
+              · benchmark do Google {rule.benchmark}%
+            </>
+          )}
+        </span>
+      )}
       <span className="mt-auto pt-1 text-[11px] leading-snug text-low-emphasis">
         {rule.description}
       </span>
@@ -380,7 +421,7 @@ export function MerchantFeedPanel({ report }: { report: MerchantFeedReport }) {
       <section aria-labelledby="feed-rules-title" className="space-y-3">
         <div className="flex items-baseline justify-between gap-2">
           <h2 id="feed-rules-title" className="text-lg font-bold text-highlight">
-            Regras do Merchant Center
+            Regras e oportunidades do Merchant Center
           </h2>
           {filters.rule && (
             <button
@@ -483,7 +524,7 @@ export function MerchantFeedPanel({ report }: { report: MerchantFeedReport }) {
 
             <p className="text-xs text-medium-emphasis" aria-live="polite">
               {issues.length.toLocaleString('pt-BR')} problema(s)
-              {activeRule && ` · ${activeRule.label}`} · erros primeiro
+              {activeRule && ` · ${activeRule.label}`} · erros primeiro, oportunidades por último
             </p>
 
             {issues.length === 0 ? (

@@ -74,12 +74,22 @@ export function itemUrl(report: MerchantFeedReport, id: string): string | null {
   return `${report.storeLink}/p/produto/${encodeURIComponent(id)}`;
 }
 
-/** Erros primeiro, na ordem das regras do monitor; dentro da regra, na ordem do feed. */
+const SEVERITY_ORDER: FeedSeverity[] = ['error', 'warning', 'opportunity'];
+
+export const SEVERITY_LABEL: Record<FeedSeverity, string> = {
+  error: 'Erro',
+  warning: 'Alerta',
+  opportunity: 'Oportunidade',
+};
+
+/**
+ * Erros, alertas e por fim as oportunidades, na ordem das regras do monitor; dentro da regra, na
+ * ordem em que o monitor publicou (descrição: as mais perto do mínimo primeiro).
+ */
 export function flattenIssues(report: MerchantFeedReport): FeedIssue[] {
-  const ordered = [
-    ...report.rules.filter((r) => r.severity === 'error'),
-    ...report.rules.filter((r) => r.severity === 'warning'),
-  ];
+  const ordered = SEVERITY_ORDER.flatMap((severity) =>
+    report.rules.filter((r) => r.severity === severity),
+  );
   return ordered.flatMap((rule) =>
     rule.ids.map((id) => ({
       id,
@@ -139,6 +149,8 @@ export function filterFeedIssues(issues: FeedIssue[], filters: FeedFilters): Fee
 
 export interface FeedRuleSummary extends FeedRuleResult {
   count: number;
+  /** Oportunidades: % de itens que atingem o mínimo (0 a 100); null se não foi medido. */
+  rate?: number | null;
 }
 
 export interface FeedSummary {
@@ -146,6 +158,8 @@ export interface FeedSummary {
   inStock: number;
   errors: number;
   warnings: number;
+  /** Itens abaixo de uma oportunidade do Google (somando as oportunidades). */
+  opportunities: number;
   /** Itens com pelo menos um erro (reprovados ou limitados no Merchant Center). */
   itemsWithErrors: number;
   /** Itens sem nenhum problema. */
@@ -156,19 +170,33 @@ export interface FeedSummary {
 
 export function summarizeFeed(report: MerchantFeedReport, onlyInStock: boolean): FeedSummary {
   const keep = (id: string) => !onlyInStock || report.items[id]?.inStock === true;
-  const rules = report.rules.map((rule) => ({ ...rule, count: rule.ids.filter(keep).length }));
+  const total = onlyInStock ? report.inStock : report.totalItems;
+  const rules = report.rules.map((rule): FeedRuleSummary => {
+    const count = rule.ids.filter(keep).length;
+    if (rule.severity !== 'opportunity') {
+      return { ...rule, count };
+    }
+    // Imagens que não deu para baixar ficam de fora da conta (só no feed todo: não se sabe
+    // quantas delas estão em estoque).
+    const base = !onlyInStock && rule.evaluated !== undefined ? rule.evaluated : total;
+    const rate = rule.skipped || base === 0 ? null : (Math.max(0, base - count) / base) * 100;
+    return { ...rule, count, rate };
+  });
   const sum = (severity: FeedSeverity) =>
     rules.filter((r) => r.severity === severity).reduce((n, r) => n + r.count, 0);
   const withErrors = new Set(
     report.rules.filter((r) => r.severity === 'error').flatMap((r) => r.ids.filter(keep)),
   );
-  const flagged = Object.keys(report.items).filter(keep).length;
-  const total = onlyInStock ? report.inStock : report.totalItems;
+  // Item só abaixo de uma oportunidade do Google não tem problema.
+  const flagged = new Set(
+    report.rules.filter((r) => r.severity !== 'opportunity').flatMap((r) => r.ids.filter(keep)),
+  ).size;
   return {
     totalItems: total,
     inStock: report.inStock,
     errors: sum('error'),
     warnings: sum('warning'),
+    opportunities: sum('opportunity'),
     itemsWithErrors: withErrors.size,
     cleanItems: Math.max(0, total - flagged),
     rules,
@@ -232,7 +260,7 @@ export function feedIssuesToCsv(issues: FeedIssue[]): string {
     [
       i.id,
       i.title,
-      i.severity === 'error' ? 'erro' : 'alerta',
+      SEVERITY_LABEL[i.severity].toLowerCase(),
       i.ruleLabel,
       i.detail ?? '',
       i.inStock ? 'sim' : 'não',

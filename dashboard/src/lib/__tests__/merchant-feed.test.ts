@@ -11,7 +11,7 @@ import {
   itemUrl,
   summarizeFeed,
 } from '../merchant-feed';
-import { makeMerchantFeedReport } from '@/test/fixtures';
+import { makeMerchantFeedReport, makeMerchantFeedReportWithOpportunities } from '@/test/fixtures';
 
 describe('merchant-feed', () => {
   it('monta o link da PDP pelo id, ou usa o link do feed quando ele é o problema', () => {
@@ -112,5 +112,37 @@ describe('merchant-feed', () => {
     expect(lines[3]).toBe(
       '"NATBRA-PAI2";"Corretivo Una";"alerta";"Título com mais de 150 caracteres";"160 caracteres";"não";""',
     );
+  });
+});
+
+describe('merchant-feed: oportunidades do Google', () => {
+  it('oportunidades vêm por último, não contam como erro/alerta nem como item com problema', () => {
+    const report = makeMerchantFeedReportWithOpportunities();
+    const issues = flattenIssues(report);
+    expect(issues.slice(-3).map((i) => `${i.severity}:${i.id}`)).toEqual([
+      'opportunity:NATBRA-4',
+      'opportunity:NATBRA-PAI2',
+      'opportunity:NATBRA-1',
+    ]);
+    const summary = summarizeFeed(report, false);
+    expect(summary).toMatchObject({ errors: 2, warnings: 1, opportunities: 3, cleanItems: 1 });
+    expect(feedIssuesToCsv(issues).split('\r\n').at(-1)).toContain('"oportunidade"');
+  });
+
+  it('% atual sobre o feed todo, só em estoque, imagens não medidas e rodada sem medição', () => {
+    const report = makeMerchantFeedReportWithOpportunities();
+    const rule = (onlyInStock: boolean, key: string, r = report) =>
+      summarizeFeed(r, onlyInStock).rules.find((x) => x.key === key)!;
+    // 4 itens, 3 abaixo.
+    expect(rule(false, 'descriptionLength').rate).toBe(25);
+    // 3 em estoque, 2 abaixo (NATBRA-PAI2 está fora de estoque).
+    expect(rule(true, 'descriptionLength').rate).toBeCloseTo(33.33, 1);
+    expect(rule(false, 'imageQuality').rate).toBeNull();
+    const measured = makeMerchantFeedReport({
+      rules: [{ ...report.rules.at(-1)!, skipped: undefined, ids: ['NATBRA-1'], evaluated: 2 }],
+    });
+    expect(rule(false, 'imageQuality', measured).rate).toBe(50);
+    expect(rule(true, 'imageQuality', measured).rate).toBeCloseTo(66.67, 1);
+    expect(rule(false, 'linkMismatch').rate).toBeUndefined();
   });
 });

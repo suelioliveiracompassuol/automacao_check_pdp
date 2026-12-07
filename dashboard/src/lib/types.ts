@@ -339,7 +339,11 @@ export interface FeedFieldStats {
   topValue?: { value: string; count: number };
 }
 
-export type FeedSeverity = 'error' | 'warning';
+/**
+ * opportunity: métrica da "Prioritization list" do Google (ex.: % de itens com descrição de 500+
+ * caracteres). Não reprova o item; não conta como erro, alerta nem item com problema.
+ */
+export type FeedSeverity = 'error' | 'warning' | 'opportunity';
 
 export interface FeedRuleResult {
   key: string;
@@ -350,6 +354,14 @@ export interface FeedRuleResult {
   /** g:id dos itens que quebram a regra. */
   ids: string[];
   details?: Record<string, string>;
+  /** Oportunidades: a métrica como o Google escreve. */
+  metric?: string;
+  /** Oportunidades: % de itens que o Google espera que atinjam o mínimo (0 a 100). */
+  benchmark?: number;
+  /** Itens avaliados, quando não foram todos (imagens que não deu para baixar). */
+  evaluated?: number;
+  /** Não medido nesta rodada (medição de imagens desligada). */
+  skipped?: boolean;
 }
 
 export interface FeedItemSummary {
@@ -368,6 +380,6 @@ export interface MerchantFeedReport {
   inStock: number;
   fields: FeedFieldStats[];
   rules: FeedRuleResult[];
-  /** Itens com pelo menos um problema, por g:id. */
+  /** Itens com pelo menos um problema ou abaixo de uma oportunidade, por g:id. */
   items: Record<string, FeedItemSummary>;
 }

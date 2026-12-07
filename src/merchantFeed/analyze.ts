@@ -9,6 +9,7 @@ import type {
   FeedRuleResult,
   MerchantFeedReport,
 } from "./types.js";
+import type { ImageSizes } from "./imageSize.js";
 
 /**
  * Completeness and Merchant Center rules for the Google feed, using the feed alone (no
@@ -66,6 +67,16 @@ const isInStock = (availability: string): boolean =>
   availability === "in_stock" || availability === "in stock";
 
 export const TITLE_MAX = 150;
+
+/**
+ * Opportunities come from the "Prioritization list" Google gave the team (category "4. Increase
+ * Impressions"). The help pages have no such minimum (answer/6324415 only caps the title at 150,
+ * answer/6324468 the description at 5,000): the thresholds and benchmarks are from that list.
+ */
+export const OPPORTUNITY_SOURCE = "Fonte: Prioritization list do Google (snapshot 20261029)";
+export const DESCRIPTION_MIN = 500;
+export const TITLE_MIN = 30;
+export const IMAGE_MIN = 1500;
 
 export const FEED_RULES: FeedRule[] = [
   {
@@ -139,7 +150,54 @@ export const FEED_RULES: FeedRule[] = [
     severity: "warning",
     fields: ["g:title"],
   },
+  {
+    key: "descriptionLength",
+    label: `Descrição com menos de ${DESCRIPTION_MIN} caracteres`,
+    description: `Oportunidade do Google: o item não é reprovado, mas descrições curtas tendem a ter menos impressões. Conta só o texto (as tags HTML não entram). ${OPPORTUNITY_SOURCE}.`,
+    severity: "opportunity",
+    fields: ["g:description"],
+    metric: `% items with description length >= ${DESCRIPTION_MIN}`,
+    benchmark: 80,
+  },
+  {
+    key: "titleLength",
+    label: `Título com menos de ${TITLE_MIN} caracteres`,
+    description: `Oportunidade do Google: o item não é reprovado, mas títulos curtos tendem a ter menos impressões. Costumam ser variantes (tons) com o mesmo nome: cor ou tamanho no título os diferencia. ${OPPORTUNITY_SOURCE}.`,
+    severity: "opportunity",
+    fields: ["g:title"],
+    metric: `% items with title length >= ${TITLE_MIN}`,
+    benchmark: 97,
+  },
+  {
+    key: "imageQuality",
+    label: `Imagem principal menor que ${IMAGE_MIN}×${IMAGE_MIN}`,
+    description: `Oportunidade do Google: o item não é reprovado, mas imagens menores tendem a ter menos impressões. Mede largura e altura da g:image_link. ${OPPORTUNITY_SOURCE}.`,
+    severity: "opportunity",
+    fields: ["g:image_link"],
+    metric: `% items with image quality >= ${IMAGE_MIN}x${IMAGE_MIN}`,
+    benchmark: 55,
+  },
 ];
+
+/** Text the shopper reads: tags removed, entities decoded, whitespace collapsed. */
+export function plainText(html: string): string {
+  return html
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos);/gi, (_, name: string) => {
+      const lower = name.toLowerCase();
+      if (lower[0] === "#") {
+        const code = lower[1] === "x" ? parseInt(lower.slice(2), 16) : parseInt(lower.slice(1), 10);
+        return Number.isFinite(code) ? String.fromCodePoint(code) : " ";
+      }
+      return ({ amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" } as Record<string, string>)[lower];
+    })
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** Characters as a person counts them (code points: an accent or emoji is one). */
+const charCount = (text: string): number => [...text].length;
 
 const first = (item: FeedItem, tag: string): string =>
   item.fields[tag]?.[0] ?? "";
@@ -265,6 +323,7 @@ export function analyzeFeedItems(
   items: FeedItem[],
   meta: FeedMeta,
   storeLink?: string,
+  imageSizes?: ImageSizes,
 ): MerchantFeedReport {
   const hits = new Map<
     FeedRuleKey,
@@ -279,6 +338,8 @@ export function analyzeFeedItems(
   };
 
   const ids = groupBy(items, (i) => first(i, "id"));
+  const shortness = new Map<string, number>();
+  let imagesMeasured = 0;
   const store = storeLink?.replace(/\/+$/, "");
 
   items.forEach((item, index) => {
@@ -349,14 +410,44 @@ export function analyzeFeedItems(
     if (title.length > TITLE_MAX) {
       flag("longTitle", id, `${title.length} caracteres`);
     }
+
+    // Opportunities: detail "N caracteres", so the list shows how far each item is.
+    const descriptionLength = charCount(plainText(first(item, "description")));
+    if (descriptionLength < DESCRIPTION_MIN) {
+      shortness.set(id, descriptionLength);
+      flag("descriptionLength", id, `${descriptionLength} caracteres`);
+    }
+    const titleLength = charCount(title);
+    if (titleLength < TITLE_MIN) {
+      flag("titleLength", id, `${titleLength} caracteres`);
+    }
+    const image = imageSizes?.get(first(item, "image_link"));
+    if (image) {
+      imagesMeasured++;
+      if (image.width < IMAGE_MIN || image.height < IMAGE_MIN) {
+        flag("imageQuality", id, `${image.width}×${image.height}`);
+      }
+    }
   });
 
   const rules: FeedRuleResult[] = FEED_RULES.map((rule) => {
     const { ids: idSet, details } = hits.get(rule.key)!;
-    const ruleIds = [...idSet];
-    return Object.keys(details).length > 0
+    let ruleIds = [...idSet];
+    if (rule.key === "descriptionLength") {
+      // Closest to the minimum first: the quickest wins for the content team.
+      ruleIds = ruleIds.sort((x, y) => (shortness.get(y) ?? 0) - (shortness.get(x) ?? 0));
+    }
+    const result: FeedRuleResult = Object.keys(details).length > 0
       ? { ...rule, ids: ruleIds, details }
       : { ...rule, ids: ruleIds };
+    if (rule.key === "imageQuality") {
+      if (!imageSizes) {
+        result.skipped = true;
+      } else if (imagesMeasured < items.length) {
+        result.evaluated = imagesMeasured;
+      }
+    }
+    return result;
   });
 
   const flagged = new Set(rules.flatMap((r) => r.ids));
@@ -386,6 +477,6 @@ export function analyzeFeedItems(
   };
 }
 
-export function analyzeFeed(xml: string, meta: FeedMeta): MerchantFeedReport {
-  return analyzeFeedItems(parseFeedItems(xml), meta, parseChannelLink(xml));
+export function analyzeFeed(xml: string, meta: FeedMeta, imageSizes?: ImageSizes): MerchantFeedReport {
+  return analyzeFeedItems(parseFeedItems(xml), meta, parseChannelLink(xml), imageSizes);
 }

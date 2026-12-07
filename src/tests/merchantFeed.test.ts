@@ -3,7 +3,8 @@
  */
 
 import { test, expect } from "@playwright/test";
-import { analyzeFeed, isValidGtin, parsePrice } from "../merchantFeed/analyze.js";
+import { analyzeFeed, FEED_RULES, isValidGtin, parsePrice, plainText } from "../merchantFeed/analyze.js";
+import { imageDimensions } from "../merchantFeed/imageSize.js";
 import { parseChannelLink, parseFeedItems } from "../merchantFeed/parseFeed.js";
 import type { FeedRuleKey, MerchantFeedReport } from "../merchantFeed/types.js";
 
@@ -21,7 +22,8 @@ function item(overrides: Record<string, string | null> = {}): string {
   const tags: Record<string, string | null> = {
     id,
     title: "Kit Sabonete em Barra Puro Vegetal Tododia (4 caixas)",
-    description: "Sabonetes em barra para limpar profundamente e perfumar a pele.",
+    // 500+ characters of text, so a complete item also meets Google's description metric.
+    description: "Sabonetes em barra para limpar profundamente e perfumar a pele. ".repeat(8),
     link: `https://www.natura.com.br/p/kit-sabonete/${id}`,
     condition: "new",
     image_link: `https://production.na01.natura.com/Produtos/${id}_1.jpg`,
@@ -49,8 +51,9 @@ const analyze = (...items: string[]): MerchantFeedReport => analyzeFeed(feed(...
 const idsOf = (report: MerchantFeedReport, rule: FeedRuleKey): string[] =>
   report.rules.find((r) => r.key === rule)!.ids;
 
+/** Rules with items, except Google's opportunities (not problems; tested on their own). */
 const brokenRules = (report: MerchantFeedReport): FeedRuleKey[] =>
-  report.rules.filter((r) => r.ids.length > 0).map((r) => r.key);
+  report.rules.filter((r) => r.ids.length > 0 && r.severity !== "opportunity").map((r) => r.key);
 
 test.describe("Feed do Merchant Center: leitura do XML", () => {
   test("lê CDATA, texto com entidades, tag vazia e tag repetida", () => {
@@ -168,7 +171,7 @@ test.describe("Feed do Merchant Center: completude e regras", () => {
     expect(idsOf(report, "longTitle")).toEqual(["NATBRA-273743"]);
     // Acima de 150 o Google corta o título: alerta, não reprovação (answer/6324415).
     expect(report.rules.find((r) => r.key === "longTitle")!.severity).toBe("warning");
-    // O Google não tem tamanho mínimo de título (só de 1 a 150 caracteres).
+    // A ajuda do Google não tem mínimo de título (só de 1 a 150): título curto é só oportunidade.
     expect(report.rules.some((r) => r.key === ("shortTitle" as FeedRuleKey))).toBe(false);
     // Variações levam o nome do pai (o que muda é a cor): mesmo título não vira regra.
     expect(report.rules.some((r) => r.key === ("duplicateTitle" as FeedRuleKey))).toBe(false);
@@ -194,5 +197,110 @@ test.describe("Feed do Merchant Center: completude e regras", () => {
   test("item sem id ainda aparece nos problemas", () => {
     const report = analyze(item({ id: "" }));
     expect(idsOf(report, "missingRequired")).toEqual(["(sem id, item 1)"]);
+  });
+});
+
+const ruleOf = (report: MerchantFeedReport, key: FeedRuleKey) =>
+  report.rules.find((r) => r.key === key)!;
+
+test.describe("Feed do Merchant Center: oportunidades da Prioritization list do Google", () => {
+  test("limites e benchmarks como na lista do Google; severidade de oportunidade", () => {
+    const opportunities = FEED_RULES.filter((r) => r.severity === "opportunity");
+    expect(opportunities.map((r) => [r.key, r.metric, r.benchmark])).toEqual([
+      ["descriptionLength", "% items with description length >= 500", 80],
+      ["titleLength", "% items with title length >= 30", 97],
+      ["imageQuality", "% items with image quality >= 1500x1500", 55],
+    ]);
+    for (const rule of opportunities) {
+      expect(rule.description).toMatch(/^Oportunidade do Google/);
+      expect(rule.description).toContain("Prioritization list do Google (snapshot 20261029)");
+    }
+  });
+
+  test("descrição conta só o texto, sem as tags HTML; os mais perto do mínimo primeiro", () => {
+    expect(plainText("<p><strong>•</strong> textura&nbsp;leve</p>\n<p>dura 24h &amp; hidrata</p>")).toBe(
+      "• textura leve dura 24h & hidrata",
+    );
+    const report = analyze(
+      item({ id: "NATBRA-1", description: "<p>curta</p>" }),
+      // 499 letras com bastante HTML: o arquivo passa de 500, o texto não.
+      item({ id: "NATBRA-2", description: `<p><strong>${"a".repeat(499)}</strong></p><br />` }),
+      item({ id: "NATBRA-3", description: `<p>${"a".repeat(500)}</p>` }),
+    );
+    const rule = ruleOf(report, "descriptionLength");
+    expect(rule.severity).toBe("opportunity");
+    expect(rule.ids).toEqual(["NATBRA-2", "NATBRA-1"]);
+    expect(rule.details).toEqual({
+      "NATBRA-2": "499 caracteres",
+      "NATBRA-1": "5 caracteres",
+    });
+  });
+
+  test("título abaixo de 30; acentos contam como um caractere; item abaixo ganha resumo", () => {
+    const report = analyze(
+      item({ id: "NATBRA-1", title: "Base Sérum Nude Me Una", availability: "out of stock" }),
+      item({ id: "NATBRA-2", title: "Batom Líquido Matte Faces Ver" }), // 29
+      item({ id: "NATBRA-3", title: "Batom Líquido Matte Faces Verm" }), // 30
+    );
+    expect(ruleOf(report, "titleLength").ids).toEqual(["NATBRA-1", "NATBRA-2"]);
+    expect(ruleOf(report, "titleLength").details!["NATBRA-1"]).toBe("22 caracteres");
+    expect(report.items["NATBRA-1"]).toEqual({ title: "Base Sérum Nude Me Una", inStock: false });
+    expect(report.items["NATBRA-3"]).toBeUndefined();
+    // Oportunidade não é erro nem alerta.
+    expect(brokenRules(report)).toEqual([]);
+  });
+
+  test("imagem principal menor que 1500×1500; sem medida não entra; sem medição a regra fica pulada", () => {
+    const img = (id: string) => `https://production.na01.natura.com/Produtos/${id}_1.jpg`;
+    const sizes = new Map([
+      [img("NATBRA-1"), { width: 1200, height: 1200 }],
+      [img("NATBRA-2"), { width: 1500, height: 1500 }],
+      [img("NATBRA-3"), { width: 2000, height: 1499 }],
+      [img("NATBRA-4"), null],
+    ]);
+    const items = ["NATBRA-1", "NATBRA-2", "NATBRA-3", "NATBRA-4"].map((id) => item({ id }));
+    const rule = ruleOf(analyzeFeed(feed(...items), META, sizes), "imageQuality");
+    expect(rule.ids).toEqual(["NATBRA-1", "NATBRA-3"]);
+    expect(rule.details).toEqual({ "NATBRA-1": "1200×1200", "NATBRA-3": "2000×1499" });
+    expect(rule.evaluated).toBe(3);
+    expect(rule.skipped).toBeUndefined();
+
+    const notMeasured = ruleOf(analyze(item()), "imageQuality");
+    expect(notMeasured).toMatchObject({ ids: [], skipped: true });
+  });
+});
+
+test.describe("Feed do Merchant Center: tamanho da imagem pelo cabeçalho", () => {
+  test("JPEG (com segmento APP antes do SOF), PNG, WebP, GIF e formato desconhecido", () => {
+    const app1 = Buffer.concat([Buffer.from([0xff, 0xe1, 0x00, 0x10]), Buffer.alloc(14)]);
+    const sof = Buffer.from([0xff, 0xc0, 0x00, 0x11, 0x08, 0x04, 0xb0, 0x05, 0xdc, 0x03]);
+    expect(imageDimensions(Buffer.concat([Buffer.from([0xff, 0xd8]), app1, sof]))).toEqual({
+      width: 1500,
+      height: 1200,
+    });
+
+    const png = Buffer.alloc(24);
+    png.writeUInt32BE(0x89504e47, 0);
+    png.writeUInt32BE(1600, 16);
+    png.writeUInt32BE(900, 20);
+    expect(imageDimensions(png)).toEqual({ width: 1600, height: 900 });
+
+    const webp = Buffer.alloc(30);
+    webp.write("RIFF", 0, "latin1");
+    webp.write("WEBP", 8, "latin1");
+    webp.write("VP8X", 12, "latin1");
+    webp.writeUIntLE(1499, 24, 3);
+    webp.writeUIntLE(1999, 27, 3);
+    expect(imageDimensions(webp)).toEqual({ width: 1500, height: 2000 });
+
+    const gif = Buffer.alloc(10);
+    gif.write("GIF89a", 0, "latin1");
+    gif.writeUInt16LE(300, 6);
+    gif.writeUInt16LE(200, 8);
+    expect(imageDimensions(gif)).toEqual({ width: 300, height: 200 });
+
+    expect(imageDimensions(Buffer.from("<html>not an image</html>"))).toBeNull();
+    // JPEG cortado antes do SOF (EXIF grande): sem medida, o monitor baixa o arquivo inteiro.
+    expect(imageDimensions(Buffer.concat([Buffer.from([0xff, 0xd8]), app1]))).toBeNull();
   });
 });

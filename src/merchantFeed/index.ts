@@ -2,7 +2,9 @@ import "../loadEnv.js";
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { downloadWebdavFile, type WebdavFile } from "../sfccWebdav.js";
-import { analyzeFeed } from "./analyze.js";
+import { analyzeFeed, OPPORTUNITY_SOURCE } from "./analyze.js";
+import { measureImages, type ImageSizes } from "./imageSize.js";
+import { parseFeedItems } from "./parseFeed.js";
 import {
   hasFirestoreCredentials,
   MERCHANT_FEED_COLLECTION,
@@ -64,6 +66,18 @@ async function main(): Promise<void> {
     );
     const fetchedAt = new Date().toISOString();
     const download = await loadFeed(operation);
+    // Image quality (Google opportunity): only the header of each g:image_link is downloaded.
+    // MERCHANT_FEED_IMAGES=false skips it (the rule is then shown as not measured).
+    let imageSizes: ImageSizes | undefined;
+    if (process.env.MERCHANT_FEED_IMAGES !== "false") {
+      const urls = parseFeedItems(download.text).map((item) => item.fields.image_link?.[0] ?? "");
+      const started = Date.now();
+      imageSizes = await measureImages(urls);
+      const failed = [...imageSizes.values()].filter((size) => size === null).length;
+      console.log(
+        `🖼️  ${imageSizes.size} imagens medidas em ${Math.round((Date.now() - started) / 1000)} s${failed ? ` (${failed} sem medida)` : ""}`,
+      );
+    }
     const report = analyzeFeed(download.text, {
       operation,
       fetchedAt,
@@ -72,7 +86,7 @@ async function main(): Promise<void> {
         lastModified: download.lastModified,
         bytes: Buffer.byteLength(download.text),
       },
-    });
+    }, imageSizes);
 
     console.log(`   ${report.totalItems} itens (${report.inStock} em estoque)`);
     console.log("   Preenchimento por campo:");
@@ -84,9 +98,22 @@ async function main(): Promise<void> {
     }
     const errors = report.rules.filter((r) => r.severity === "error").reduce((n, r) => n + r.ids.length, 0);
     const warnings = report.rules.filter((r) => r.severity === "warning").reduce((n, r) => n + r.ids.length, 0);
-    console.log(`🔎 ${errors} erro(s) e ${warnings} alerta(s) em ${Object.keys(report.items).length} itens`);
-    for (const rule of report.rules.filter((r) => r.ids.length > 0)) {
+    console.log(`🔎 ${errors} erro(s) e ${warnings} alerta(s)`);
+    for (const rule of report.rules.filter((r) => r.ids.length > 0 && r.severity !== "opportunity")) {
       console.log(`   ${String(rule.ids.length).padStart(5)}  ${rule.severity === "error" ? "❌" : "⚠️ "} ${rule.label}`);
+    }
+
+    console.log(`📈 Oportunidades (${OPPORTUNITY_SOURCE}):`);
+    for (const rule of report.rules.filter((r) => r.severity === "opportunity")) {
+      if (rule.skipped) {
+        console.log(`   ${rule.metric!.padEnd(44)}  não medido`);
+        continue;
+      }
+      const base = rule.evaluated ?? report.totalItems;
+      const pct = base > 0 ? (100 * (base - rule.ids.length)) / base : 0;
+      console.log(
+        `   ${rule.metric!.padEnd(44)} ${pct.toFixed(1).padStart(5)}%  (benchmark ${rule.benchmark}%, ${rule.ids.length} abaixo)`,
+      );
     }
 
     const filePath = path.join(LOCAL_OUTPUT_DIR, `${operation}.json`);

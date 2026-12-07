@@ -1,8 +1,9 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
 import { FEED_PAGE_SIZE, MerchantFeedPanel } from '../catalog/merchant-feed-panel';
-import { makeMerchantFeedReport } from '@/test/fixtures';
+import { makeMerchantFeedReport, makeMerchantFeedReportWithOpportunities } from '@/test/fixtures';
 
+const issuesRegion = () => within(screen.getByRole('region', { name: 'Itens com problema' }));
 const issueTable = () =>
   within(screen.getByRole('region', { name: 'Itens com problema' }).querySelector('table')!);
 const issueRows = () => issueTable().getAllByRole('row').slice(1);
@@ -109,9 +110,9 @@ describe('MerchantFeedPanel', () => {
 
   it('filtra por estoque, severidade e busca', () => {
     render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
-    fireEvent.click(screen.getByRole('button', { name: 'Só em estoque' }));
+    fireEvent.click(issuesRegion().getByRole('button', { name: 'Só em estoque' }));
     expect(issueRows()).toHaveLength(2);
-    fireEvent.click(screen.getByRole('button', { name: 'Feed todo' }));
+    fireEvent.click(issuesRegion().getByRole('button', { name: 'Feed todo' }));
     fireEvent.click(screen.getByRole('button', { name: 'Alertas' }));
     expect(issueRows()).toHaveLength(1);
     fireEvent.click(screen.getByRole('button', { name: 'Todos' }));
@@ -144,5 +145,33 @@ describe('MerchantFeedPanel', () => {
     expect(issueRows()).toHaveLength(FEED_PAGE_SIZE);
     fireEvent.click(screen.getByRole('button', { name: 'Mostrar mais (5 restantes)' }));
     expect(issueRows()).toHaveLength(FEED_PAGE_SIZE + 5);
+  });
+});
+
+describe('MerchantFeedPanel: oportunidades do Google', () => {
+  it('mostra as oportunidades como cards das regras, com % atual e benchmark', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReportWithOpportunities()} />);
+    const rules = within(
+      screen.getByRole('region', { name: 'Regras e oportunidades do Merchant Center' }),
+    );
+    const desc = rules.getByText('Descrição com menos de 500 caracteres').closest('button')!;
+    expect(desc).toHaveTextContent('3');
+    expect(desc).toHaveTextContent('atual 25,0% · benchmark do Google 80%');
+    expect(desc).toHaveTextContent('Oportunidade do Google');
+    expect(within(desc).getByLabelText('Oportunidade')).toBeInTheDocument();
+    const image = rules.getByText('Imagem principal menor que 1500×1500').closest('button')!;
+    expect(image).toHaveTextContent('não medido nesta rodada');
+    expect(image).toBeDisabled();
+  });
+
+  it('não conta item só abaixo de uma oportunidade como problema e filtra as oportunidades', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReportWithOpportunities()} />);
+    // NATBRA-4 só está abaixo da descrição: segue entre os itens sem problema.
+    const summary = within(screen.getByRole('region', { name: 'Resumo do feed' }));
+    expect(summary.getByText('Itens sem problema').nextSibling).toHaveTextContent('1');
+    fireEvent.click(issuesRegion().getByRole('button', { name: 'Oportunidades' }));
+    expect(issueRows()).toHaveLength(3);
+    expect(issueRows()[0]).toHaveTextContent('Oportunidade');
+    expect(issueRows()[0]).toHaveTextContent('480 caracteres');
   });
 });

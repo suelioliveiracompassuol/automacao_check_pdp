@@ -43,18 +43,30 @@ export type FeedRuleKey =
   | "salePriceNotLower"
   | "linkMismatch"
   | "imageLink"
-  | "longTitle";
+  | "longTitle"
+  | "descriptionLength"
+  | "titleLength"
+  | "imageQuality";
 
-export type FeedSeverity = "error" | "warning";
+/**
+ * error: the Merchant Center rejects or limits the item; warning: worth checking; opportunity: a
+ * metric of the "Prioritization list" Google gave the team (e.g. "% items with description
+ * length >= 500"). Nothing is rejected: below the benchmark the feed tends to get fewer
+ * impressions. Opportunities don't count as errors, warnings or items with a problem.
+ */
+export type FeedSeverity = "error" | "warning" | "opportunity";
 
 export interface FeedRule {
   key: FeedRuleKey;
   label: string;
   description: string;
-  /** error: the Merchant Center rejects or limits the item; warning: worth checking. */
   severity: FeedSeverity;
   /** Tags involved, e.g. ["g:price", "g:sale_price"]. */
   fields: string[];
+  /** Opportunities: the metric as Google names it in the list. */
+  metric?: string;
+  /** Opportunities: % of items Google expects to meet it (0-100). */
+  benchmark?: number;
 }
 
 /**
@@ -66,6 +78,13 @@ export interface FeedRuleResult extends FeedRule {
   ids: string[];
   /** Per-item detail when the rule has one (e.g. the invalid GTIN, the two prices). */
   details?: Record<string, string>;
+  /**
+   * Items the rule could evaluate, when not all of them (image quality: images that couldn't be
+   * downloaded). The % is over these. Absent: every item.
+   */
+  evaluated?: number;
+  /** The rule wasn't evaluated in this run (image measuring off), so it has no result. */
+  skipped?: boolean;
 }
 
 /** What the dashboard shows for each item next to its problems. */
@@ -97,6 +116,6 @@ export interface MerchantFeedReport {
   fields: FeedFieldStats[];
   /** Every rule, in order, even the ones nobody breaks. */
   rules: FeedRuleResult[];
-  /** Items with at least one problem, by g:id. */
+  /** Items with at least one problem or opportunity, by g:id. */
   items: Record<string, FeedItemSummary>;
 }
