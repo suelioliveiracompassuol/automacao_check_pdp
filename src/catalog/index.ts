@@ -8,6 +8,7 @@ import {
   publishCatalogSnapshot,
   readPublishedSnapshot,
 } from "./publishSnapshot.js";
+import { buildProfileCoverage } from "./profileCoverage.js";
 import { checkCatalogQuality } from "./quality.js";
 import { CATALOG_SOURCES, downloadCatalog, type DownloadedCatalog } from "./sfcc.js";
 import { buildSnapshot, newProducts } from "./snapshot.js";
@@ -118,7 +119,11 @@ async function main(): Promise<void> {
       console.warn(`⚠️  Não foi possível gravar ${xlsxPath}:`, e instanceof Error ? e.message : e);
     }
 
-    const quality = checkCatalogQuality(catalogRows, { operation, fetchedAt, source });
+    const quality = {
+      ...checkCatalogQuality(catalogRows, { operation, fetchedAt, source }),
+      // Same document as the validation, so it needs no Firestore rule of its own.
+      profileCoverage: buildProfileCoverage(catalogRows),
+    };
     const qualityPath = path.join(LOCAL_OUTPUT_DIR, `${operation}.quality.json`);
     fs.writeFileSync(qualityPath, JSON.stringify(quality, null, 2), "utf-8");
     const errors = quality.issues.filter((i) => i.severity === "error").length;
@@ -130,6 +135,10 @@ async function main(): Promise<void> {
       if (count > 0) {
         console.log(`   ${String(count).padStart(5)}  ${rule.label}`);
       }
+    }
+    for (const q of quality.profileCoverage.questions) {
+      const fields = q.fields.map((f) => `${f.column} ${f.filled} preenchido(s)/${f.empty} vazio(s)`);
+      console.log(`   👤 ${q.block} · ${q.label} (${q.universe} PDPs): ${fields.join(" · ")}`);
     }
     console.log(`💾 ${qualityPath}`);
 

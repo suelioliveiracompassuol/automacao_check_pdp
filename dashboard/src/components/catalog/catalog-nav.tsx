@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils';
 const LINKS = [
   { href: '/catalogo', key: 'products', label: 'Produtos' },
   { href: '/catalogo/qualidade', key: 'quality', label: 'Qualidade' },
+  { href: '/catalogo/perfil', key: 'profile', label: 'Atributos de perfil' },
   { href: '/catalogo/feed-google', key: 'merchantFeed', label: 'Feed Google' },
 ] as const;
 
