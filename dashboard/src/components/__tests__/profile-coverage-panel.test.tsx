@@ -80,6 +80,22 @@ describe('ProfileCoveragePanel', () => {
     expect(screen.getAllByText('todos os tipos de cabelos')).toHaveLength(1);
   });
 
+  it('mesmo campo e mesmo nome de recorte com outros produtos mostra as duas tabelas', () => {
+    const hairType = makeProfileQuestion({
+      key: 'hairType',
+      label: 'tipo de cabelo',
+      fields: [makeProfileQuestion().fields[1]],
+    });
+    const otherProducts = makeProfileQuestion({
+      universe: 30,
+      fields: [{ ...makeProfileQuestion().fields[1], filled: 20, empty: 10 }],
+    });
+    render(<ProfileCoveragePanel coverage={{ questions: [hairType, otherProducts] }} />);
+    expect(screen.getByRole('region', { name: 'tipo de cabelo: Hair Type' })).toBeInTheDocument();
+    expect(screen.getByRole('region', { name: 'química: Hair Type' })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: /valores em/ })).not.toBeInTheDocument();
+  });
+
   it('porcentagem com recorte vazio não divide por zero', () => {
     expect(coveragePct(0, 0)).toBe('0%');
     expect(coveragePct(1, 3)).toBe('33,3%');

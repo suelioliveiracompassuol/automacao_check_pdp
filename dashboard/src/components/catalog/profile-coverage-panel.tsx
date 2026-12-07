@@ -160,20 +160,22 @@ function FieldValues({ q, f }: { q: ProfileQuestionCoverage; f: ProfileFieldCove
 
 /**
  * O mesmo campo nos mesmos produtos (Hair Type em "tipo de cabelo" e em "química") tem a mesma
- * tabela: ela aparece só na primeira pergunta e as outras apontam para lá.
+ * tabela: ela aparece só na primeira pergunta e as outras apontam para lá. Só conta como a mesma
+ * quando a tabela é idêntica (campo, produtos considerados e valores), não pelo nome do recorte.
  */
 export function firstShownIn(questions: ProfileQuestionCoverage[]) {
+  const keyOf = (q: ProfileQuestionCoverage, f: ProfileFieldCoverage) =>
+    JSON.stringify([f.column, q.universe, f.filled, f.empty, f.values]);
   const first = new Map<string, ProfileQuestionCoverage>();
   for (const q of questions) {
     for (const f of q.fields) {
-      const key = `${q.universeLabel}|${f.column}`;
+      const key = keyOf(q, f);
       if (!first.has(key)) {
         first.set(key, q);
       }
     }
   }
-  return (q: ProfileQuestionCoverage, f: ProfileFieldCoverage) =>
-    first.get(`${q.universeLabel}|${f.column}`) ?? q;
+  return (q: ProfileQuestionCoverage, f: ProfileFieldCoverage) => first.get(keyOf(q, f)) ?? q;
 }
 
 function SameFieldAs({ f, owner }: { f: ProfileFieldCoverage; owner: ProfileQuestionCoverage }) {
