@@ -1,4 +1,5 @@
 import "../loadEnv.js";
+import { assertNoFailures, runEachOperation, selectOperations } from "../operationRuns.js";
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { downloadWebdavFile, type WebdavFile } from "../sfccWebdav.js";
@@ -19,9 +20,10 @@ import {
  * Google Merchant Feed workflow) also publishes the analysis to Firestore for the dashboard.
  */
 
-/** Feed per operation. Only Natura BR for now. */
+/** Feed per operation (vendor-COUNTRY): each site has its own folder under merchantCenter. */
 export const MERCHANT_FEED_SOURCES: Record<string, { file: string }> = {
   "natura-BR": { file: "/Impex/merchantCenter/NatBrazil/googleMerchantCenter.xml" },
+  "avon-BR": { file: "/Impex/merchantCenter/AvonBrazil/googleMerchantCenter.xml" },
 };
 
 const LOCAL_OUTPUT_DIR = path.resolve(process.cwd(), "reports/merchant-feed");
@@ -46,10 +48,13 @@ async function loadFeed(operation: string): Promise<WebdavFile> {
 }
 
 async function main(): Promise<void> {
-  const operations = (process.env.MERCHANT_FEED_OPERATIONS || "natura-BR")
-    .split(",")
-    .map((p) => p.trim())
-    .filter(Boolean);
+  const operations = selectOperations({
+    list: process.env.MERCHANT_FEED_OPERATIONS,
+    all: Object.keys(MERCHANT_FEED_SOURCES),
+    listVar: "MERCHANT_FEED_OPERATIONS",
+    localFile: process.env.MERCHANT_FEED_FILE,
+    localFileVar: "MERCHANT_FEED_FILE",
+  });
   const publish = process.env.MERCHANT_FEED_PUBLISH === "true";
   if (publish && !hasFirestoreCredentials()) {
     throw new Error(
@@ -58,7 +63,7 @@ async function main(): Promise<void> {
   }
   fs.mkdirSync(LOCAL_OUTPUT_DIR, { recursive: true });
 
-  for (const operation of operations) {
+  const failed = await runEachOperation(operations, async (operation) => {
     console.log(
       process.env.MERCHANT_FEED_FILE
         ? `🛒 Lendo feed do Merchant Center ${operation} de ${process.env.MERCHANT_FEED_FILE}...`
@@ -122,15 +127,18 @@ async function main(): Promise<void> {
 
     if (!publish) {
       console.log("ℹ️  Rodada local: nada publicado no Firestore (use npm run merchant-feed:ci para publicar).");
-      continue;
+      return;
     }
     // Only the file name goes out (the WebDAV path is internal).
-    await publishMerchantFeedReport({
+    const plan = await publishMerchantFeedReport({
       ...report,
       source: { ...report.source, file: path.posix.basename(report.source.file) },
     });
-    console.log(`☁️  Análise publicada no Firestore (${MERCHANT_FEED_COLLECTION}/${operation})`);
-  }
+    console.log(
+      `☁️  Análise publicada no Firestore (${MERCHANT_FEED_COLLECTION}/${operation}${plan.chunks.length ? `, itens em ${plan.chunks.length} partes` : ""})`,
+    );
+  });
+  assertNoFailures(failed, operations.length);
 }
 
 main().catch((error) => {

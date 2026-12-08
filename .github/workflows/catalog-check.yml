@@ -6,6 +6,15 @@ on:
   schedule:
     - cron: "0 8 * * *"
   workflow_dispatch:
+    inputs:
+      operation:
+        description: "Operação (todas = Natura BR e Avon BR)"
+        type: choice
+        default: todas
+        options:
+          - todas
+          - natura-BR
+          - avon-BR
 
 # Só leitura: nada do catálogo é commitado (o repositório é público); tudo vai para o Firestore.
 permissions:
@@ -19,7 +28,8 @@ concurrency:
 jobs:
   catalog:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Uma operação depois da outra (Natura BR e Avon BR).
+    timeout-minutes: 25
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
 
@@ -50,6 +60,8 @@ jobs:
         # O .xlsx do feed completo e as cópias locais ficam no runner e somem com ele.
         run: npm run catalog:ci
         env:
+          # Vazio (agendado ou "todas") = todas as operações.
+          CATALOG_OPERATIONS: ${{ inputs.operation != 'todas' && inputs.operation || '' }}
           SFCC_CLIENT_ID: ${{ secrets.SFCC_CLIENT_ID }}
           SFCC_CLIENT_SECRET: ${{ secrets.SFCC_CLIENT_SECRET }}
           FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}

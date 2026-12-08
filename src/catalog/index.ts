@@ -1,4 +1,5 @@
 import "../loadEnv.js";
+import { assertNoFailures, runEachOperation, selectOperations } from "../operationRuns.js";
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { parseCatalogRows, toProduct } from "./parseCatalog.js";
@@ -57,10 +58,13 @@ async function loadCatalog(operation: string): Promise<DownloadedCatalog> {
 }
 
 async function main(): Promise<void> {
-  const operations = (process.env.CATALOG_OPERATIONS || "natura-BR")
-    .split(",")
-    .map((p) => p.trim())
-    .filter(Boolean);
+  const operations = selectOperations({
+    list: process.env.CATALOG_OPERATIONS,
+    all: Object.keys(CATALOG_SOURCES),
+    listVar: "CATALOG_OPERATIONS",
+    localFile: process.env.CATALOG_FILE,
+    localFileVar: "CATALOG_FILE",
+  });
   const publish = isPublishRun();
   if (publish && !hasFirestoreCredentials()) {
     throw new Error(
@@ -69,7 +73,7 @@ async function main(): Promise<void> {
   }
   fs.mkdirSync(LOCAL_OUTPUT_DIR, { recursive: true });
 
-  for (const operation of operations) {
+  const failed = await runEachOperation(operations, async (operation) => {
     console.log(
       process.env.CATALOG_FILE
         ? `📦 Lendo catálogo ${operation} de ${process.env.CATALOG_FILE}...`
@@ -144,7 +148,7 @@ async function main(): Promise<void> {
 
     if (!publish) {
       console.log("ℹ️  Rodada local: nada publicado no Firestore (use npm run catalog:ci para publicar).");
-      continue;
+      return;
     }
     const plan = await publishCatalogSnapshot(snapshot);
     console.log(
@@ -153,7 +157,8 @@ async function main(): Promise<void> {
     // Only the file name of the export goes out, like the snapshot (the WebDAV path is internal).
     await publishCatalogQuality({ ...quality, source: { ...source, file: path.posix.basename(source.file) } });
     console.log(`☁️  Validação publicada no Firestore (${CATALOG_QUALITY_COLLECTION}/${operation})`);
-  }
+  });
+  assertNoFailures(failed, operations.length);
 }
 
 main().catch((error) => {

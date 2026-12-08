@@ -2,8 +2,12 @@
  * Como o googleMerchantCenter.xml é montado, em linguagem para quem não é técnico (PM, time de
  * catálogo). Escrito a partir do job do SFCC que gera o arquivo
  * (ncf-natura-commerce-be: cartridges/app_custom_feed/cartridge/scripts/jobs/googleMerchantCenter.js,
- * revisado em 07/12/2026). Se o job mudar, atualize este texto.
+ * revisado em 07/12/2026). Se o job mudar, atualize este texto. O mesmo job gera o arquivo de
+ * cada site (Natura BR e Avon BR têm as mesmas tags, categoria e condição); o que muda por
+ * operação são os exemplos (FEED_OPERATION_EXAMPLES) e a marca, lida da própria análise.
  */
+
+import type { MerchantFeedReport } from './types';
 
 export interface FeedFieldSource {
   /** Tag(s) do feed, ex.: "g:price · g:sale_price". */
@@ -22,22 +26,83 @@ export interface FeedFieldSource {
 export const FEED_PRODUCT_SELECTION: string[] = [
   'Uma rotina automática do SFCC (a plataforma da loja) gera o arquivo a partir do catálogo do site.',
   'Entram todos os produtos que estão no ar e aparecem na busca do site (online e searchable no SFCC). Cada código aparece uma única vez.',
-  'Produto com variações (ex.: um batom com várias cores) entra como produto "pai" e também com cada cor como item separado.',
+  'Produto com variações (ex.: um batom com várias cores) entra como produto "pai" e também com cada variação como item separado.',
 ];
 
-export const FEED_FIELD_SOURCES: FeedFieldSource[] = [
+/** Exemplos reais de cada operação (conferidos no catálogo e no feed de 08/12/2026). */
+interface FeedOperationExamples {
+  id: string;
+  parent: string;
+  lines: string;
+}
+
+export const FEED_OPERATION_EXAMPLES: Record<string, FeedOperationExamples> = {
+  'natura-BR': {
+    id: 'NATBRA-273743',
+    parent: 'Produtos "pai" têm PAI no código (ex.: NATBRA-PAI243260).',
+    lines: 'Tododia, Una, Ekos…',
+  },
+  'avon-BR': {
+    id: 'AVNBRA-271285',
+    parent: 'Produtos "pai" têm um código curto, sem PAI (ex.: AVNBRA-175).',
+    lines: 'Disney, Color Trend, Power Stay…',
+  },
+};
+
+/** Marca: um valor só para o site inteiro; o texto diz o que o arquivo desta operação manda. */
+function brandNote(report: MerchantFeedReport): string {
+  const brand = report.fields.find((f) => f.tag === 'brand');
+  if (!brand || brand.filled === 0 || !brand.topValue) {
+    return 'Vai vazio no arquivo; pode estar sendo preenchido no Google Merchant Center.';
+  }
+  const { value, count } = brand.topValue;
+  // "Em todos" só quando é mesmo um valor só, em todos os itens.
+  if (brand.empty === 0 && brand.distinctValues === 1) {
+    return `Vai "${value}" em todos os itens.`;
+  }
+  const total = brand.filled + brand.empty;
+  return `O valor mais comum é "${value}" (${count.toLocaleString('pt-BR')} de ${total.toLocaleString('pt-BR')} itens).`;
+}
+
+/** Campo a campo, com os exemplos e a marca da operação do relatório. */
+export function feedFieldSources(report: MerchantFeedReport): FeedFieldSource[] {
+  const examples = FEED_OPERATION_EXAMPLES[report.operation];
+  return FEED_FIELD_SOURCES.map((field) => {
+    switch (field.tags) {
+      case 'g:id':
+        return {
+          ...field,
+          source: examples
+            ? `Código do produto no site (ex.: ${examples.id}).`
+            : 'Código do produto no site.',
+          note: examples?.parent,
+        };
+      case 'g:custom_label_0':
+        return {
+          ...field,
+          source: examples ? `Linha do produto (${examples.lines}).` : 'Linha do produto.',
+        };
+      case 'g:brand':
+        return { ...field, note: brandNote(report) };
+      default:
+        return field;
+    }
+  });
+}
+
+/** Texto comum a todas as operações; use {@link feedFieldSources} para mostrar. */
+const FEED_FIELD_SOURCES: FeedFieldSource[] = [
   {
     tags: 'g:id',
     sfcc: ['product.ID'],
-    source: 'Código do produto no site (ex.: NATBRA-273743).',
-    note: 'Produtos "pai" têm PAI no código (ex.: NATBRA-PAI243260).',
+    source: 'Código do produto no site.',
   },
   {
     tags: 'g:title',
     sfcc: ['custom.natg_friendlyName'],
     source:
       'Nome amigável cadastrado no produto: uma versão resumida do nome completo do cadastro.',
-    note: 'Por isso alguns títulos são curtos (ex.: "Batom Matte Faces"). As variações têm o mesmo nome do pai (o que muda é a cor), o que é esperado.',
+    note: 'Por isso alguns títulos são curtos. As variações têm o mesmo nome do pai (o que muda é a cor), o que é esperado.',
   },
   {
     tags: 'g:description',
@@ -92,14 +157,13 @@ export const FEED_FIELD_SOURCES: FeedFieldSource[] = [
   {
     tags: 'g:custom_label_0',
     sfcc: ['product.brand'],
-    source: 'Linha do produto (Tododia, Una, Ekos…).',
+    source: 'Linha do produto.',
     note: 'Usado para organizar as campanhas.',
   },
   {
     tags: 'g:brand',
     sfcc: ['natg_customFeedBrandName (preferência do site)'],
     source: 'Um único valor configurado para o site inteiro, igual em todos os itens.',
-    note: 'Vai vazio no arquivo; pode estar sendo preenchido no Google Merchant Center.',
   },
   {
     tags: 'g:google_product_category',

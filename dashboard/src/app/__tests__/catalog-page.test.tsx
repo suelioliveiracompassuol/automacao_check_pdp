@@ -16,7 +16,10 @@ vi.mock('@/components/auth-context', () => ({
 }));
 vi.mock('@/components/auth-login', () => ({ AuthLogin: () => <div>login</div> }));
 
-import CatalogPage from '../catalogo/page';
+import CatalogPage from '../catalogo/[operacao]/page';
+
+const renderPage = async (operacao = 'natura-br') =>
+  render(await CatalogPage({ params: Promise.resolve({ operacao }) }));
 
 const BASE = '2026-10-30T10:00:00.000Z';
 
@@ -36,24 +39,24 @@ describe('CatalogPage', () => {
     api.readCatalogSnapshot.mockResolvedValue(snapshot);
   });
 
-  it('sem login, avisa que precisa entrar e não busca nem mostra produtos', () => {
-    render(<CatalogPage />);
+  it('sem login, avisa que precisa entrar e não busca nem mostra produtos', async () => {
+    await renderPage();
     expect(screen.getByRole('heading', { name: 'Catálogo Natura BR' })).toBeInTheDocument();
     expect(screen.getByText(/precisa estar logado para ver o catálogo/)).toBeInTheDocument();
     expect(api.readCatalogSnapshot).not.toHaveBeenCalled();
     expect(screen.queryByRole('table')).not.toBeInTheDocument();
   });
 
-  it('enquanto verifica o login, não busca', () => {
+  it('enquanto verifica o login, não busca', async () => {
     auth.loading = true;
-    render(<CatalogPage />);
+    await renderPage();
     expect(screen.getByText('Verificando autenticação…')).toBeInTheDocument();
     expect(api.readCatalogSnapshot).not.toHaveBeenCalled();
   });
 
   it('logado, lê do Firestore e no primeiro download avisa que ainda não há novos', async () => {
     auth.user = { uid: 'u1', email: 'a@b.c' };
-    render(<CatalogPage />);
+    await renderPage();
     expect(await screen.findByText(/Este é o primeiro download/)).toBeInTheDocument();
     expect(api.readCatalogSnapshot).toHaveBeenCalledWith('natura-BR');
     expect(screen.getByText(/catalog_export_retrofit\.psv/)).toBeInTheDocument();
@@ -65,7 +68,7 @@ describe('CatalogPage', () => {
   it('logado, sem catálogo publicado, explica de onde ele vem', async () => {
     auth.user = { uid: 'u1', email: 'a@b.c' };
     api.readCatalogSnapshot.mockResolvedValue(null);
-    render(<CatalogPage />);
+    await renderPage();
     expect(await screen.findByText(/Ainda não há catálogo publicado/)).toBeInTheDocument();
   });
 
@@ -73,7 +76,7 @@ describe('CatalogPage', () => {
     auth.user = { uid: 'u1', email: 'a@b.c' };
     api.readCatalogSnapshot.mockRejectedValue(new Error('permission-denied'));
     vi.spyOn(console, 'error').mockImplementation(() => {});
-    render(<CatalogPage />);
+    await renderPage();
     expect(await screen.findByRole('alert')).toHaveTextContent(
       'Não foi possível carregar o catálogo',
     );

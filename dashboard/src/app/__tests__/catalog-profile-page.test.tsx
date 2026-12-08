@@ -15,8 +15,11 @@ vi.mock('@/components/auth-context', () => ({
 }));
 vi.mock('@/components/auth-login', () => ({ AuthLogin: () => <div>login</div> }));
 
-import CatalogProfilePage from '../catalogo/perfil/page';
-import { CatalogQualityClient } from '../catalogo/qualidade/catalog-quality-client';
+import CatalogProfilePage from '../catalogo/[operacao]/perfil/page';
+
+const renderPage = async (operacao = 'natura-br') =>
+  render(await CatalogProfilePage({ params: Promise.resolve({ operacao }) }));
+import { CatalogQualityClient } from '../catalogo/[operacao]/qualidade/catalog-quality-client';
 
 const withCoverage = () =>
   makeCatalogQualityReport({ profileCoverage: { questions: [makeProfileQuestion()] } });
@@ -29,8 +32,8 @@ describe('CatalogProfilePage', () => {
     api.readCatalogQuality.mockResolvedValue(withCoverage());
   });
 
-  it('sem login, avisa que precisa entrar e não busca dados', () => {
-    render(<CatalogProfilePage />);
+  it('sem login, avisa que precisa entrar e não busca dados', async () => {
+    await renderPage();
     expect(
       screen.getByRole('heading', { name: 'Atributos de perfil no catálogo Natura BR' }),
     ).toBeInTheDocument();
@@ -42,7 +45,7 @@ describe('CatalogProfilePage', () => {
 
   it('com login, lê o documento da validação e mostra a cobertura', async () => {
     auth.user = { uid: 'u1', email: 'a@b.com' };
-    render(<CatalogProfilePage />);
+    await renderPage();
     expect(await screen.findByRole('article', { name: 'química' })).toBeInTheDocument();
     expect(api.readCatalogQuality).toHaveBeenCalledWith('natura-BR');
     expect(screen.getByRole('link', { name: 'Atributos de perfil' })).toHaveAttribute(
@@ -55,7 +58,7 @@ describe('CatalogProfilePage', () => {
   it('validação publicada antes da aba avisa que entra na próxima rodada', async () => {
     auth.user = { uid: 'u1', email: 'a@b.com' };
     api.readCatalogQuality.mockResolvedValue(makeCatalogQualityReport());
-    render(<CatalogProfilePage />);
+    await renderPage();
     expect(await screen.findByText(/ainda não tem os atributos de perfil/)).toBeInTheDocument();
   });
 

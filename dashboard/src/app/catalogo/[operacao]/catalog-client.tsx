@@ -89,7 +89,6 @@ export function CatalogClient({ operation }: { operation: string }) {
     );
   }
 
-  const summary = summarizeCatalog(snapshot);
   const isBaseline = snapshot.fetchedAt === snapshot.baselineAt;
 
   return (
@@ -110,6 +109,15 @@ export function CatalogClient({ operation }: { operation: string }) {
         </div>
       </div>
 
+      <CatalogProducts snapshot={snapshot} />
+    </div>
+  );
+}
+
+function CatalogProducts({ snapshot }: { snapshot: CatalogSnapshot }) {
+  const summary = summarizeCatalog(snapshot);
+  return (
+    <div className="space-y-8">
       <section aria-label="Resumo do catálogo" className="grid grid-cols-2 gap-3 lg:grid-cols-5">
         <Kpi label="PDPs" value={summary.total} />
         <Kpi label="Disponíveis" value={summary.available} />

@@ -6,6 +6,15 @@ on:
   schedule:
     - cron: "30 8 * * *"
   workflow_dispatch:
+    inputs:
+      operation:
+        description: "Operação (todas = Natura BR e Avon BR)"
+        type: choice
+        default: todas
+        options:
+          - todas
+          - natura-BR
+          - avon-BR
 
 # Só leitura: nada é commitado (o repositório é público); a análise vai para o Firestore.
 permissions:
@@ -18,7 +27,8 @@ concurrency:
 jobs:
   merchant-feed:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    # Uma operação depois da outra (Natura BR e Avon BR), com a medição das imagens de cada feed.
+    timeout-minutes: 20
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
 
@@ -42,9 +52,11 @@ jobs:
       - name: 🛒 Analyze and publish Google Merchant Center feed
         # Baixa o googleMerchantCenter.xml do WebDAV, calcula o preenchimento de cada campo e as
         # regras que reprovam ou limitam itens no Merchant Center, e publica em
-        # merchantFeedQuality/natura-BR (só usuários logados leem), lida pela página Feed Google.
+        # merchantFeedQuality/<operação> (só usuários logados leem), lida pela página Feed Google.
         run: npm run merchant-feed:ci
         env:
+          # Vazio (agendado ou "todas") = todas as operações.
+          MERCHANT_FEED_OPERATIONS: ${{ inputs.operation != 'todas' && inputs.operation || '' }}
           SFCC_CLIENT_ID: ${{ secrets.SFCC_CLIENT_ID }}
           SFCC_CLIENT_SECRET: ${{ secrets.SFCC_CLIENT_SECRET }}
           FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}

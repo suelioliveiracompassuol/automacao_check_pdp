@@ -12,6 +12,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { Card } from '@/components/ui/card';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { GoogleRequirementIcon } from './google-requirement-icon';
 import { MerchantFeedReferences } from './merchant-feed-references';
 import { MerchantFeedSources } from './merchant-feed-sources';
@@ -30,9 +31,10 @@ import {
   type GoogleRequirementLevel,
   filterFeedIssues,
   flattenIssues,
+  groupIssuesByItem,
   summarizeFeed,
   type FeedFilters,
-  type FeedIssue,
+  type FeedItemIssues,
   type FeedRuleSummary,
   type FeedSeverityFilter,
 } from '@/lib/merchant-feed';
@@ -74,7 +76,7 @@ const SEVERITY_STYLE = {
   },
 } as const;
 
-function SeverityBadge({ severity }: { severity: FeedSeverity }) {
+export function SeverityBadge({ severity }: { severity: FeedSeverity }) {
   const { Icon, badge } = SEVERITY_STYLE[severity];
   return (
     <span
@@ -303,42 +305,55 @@ function RuleCard({
   );
 }
 
-function IssueRow({ issue }: { issue: FeedIssue }) {
+function IssueRow({ item }: { item: FeedItemIssues }) {
   return (
     <tr className="border-t border-neutral-75 align-top">
       <td className="py-2.5 pr-3">
-        <SeverityBadge severity={issue.severity} />
-      </td>
-      <td className="py-2.5 pr-3">
-        <div className="font-medium text-high-emphasis">{issue.title || issue.id}</div>
-        {issue.url ? (
+        <div className="font-medium text-high-emphasis">{item.title || item.id}</div>
+        {item.url ? (
           <a
-            href={issue.url}
+            href={item.url}
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1 font-mono text-xs text-medium-emphasis hover:text-primary-dark hover:underline"
           >
-            {issue.id}
+            {item.id}
             <ExternalLink className="h-3 w-3" aria-hidden="true" />
           </a>
         ) : (
-          <span className="font-mono text-xs text-medium-emphasis">{issue.id}</span>
+          <span className="font-mono text-xs text-medium-emphasis">{item.id}</span>
         )}
-        {!issue.inStock && <span className="ml-2 text-xs text-low-emphasis">fora de estoque</span>}
+        {!item.inStock && <span className="ml-2 text-xs text-low-emphasis">fora de estoque</span>}
       </td>
       <td className="py-2.5">
-        <div className="text-sm text-high-emphasis">{issue.ruleLabel}</div>
-        {issue.detail && (
-          <div className="mt-0.5 text-xs break-all text-medium-emphasis">{issue.detail}</div>
-        )}
+        <ul className="space-y-2">
+          {item.problems.map((problem) => (
+            <li key={problem.rule} className="flex items-start gap-2">
+              <span className="w-28 shrink-0">
+                <SeverityBadge severity={problem.severity} />
+              </span>
+              <div className="min-w-0">
+                <div className="text-sm text-high-emphasis">{problem.ruleLabel}</div>
+                {problem.detail && (
+                  <div className="mt-0.5 text-xs break-all text-medium-emphasis">
+                    {problem.detail}
+                  </div>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
       </td>
     </tr>
   );
 }
 
+type FeedTab = 'analysis' | 'sources';
+
 export function MerchantFeedPanel({ report }: { report: MerchantFeedReport }) {
   const [filters, setFilters] = useState<FeedFilters>(DEFAULT_FEED_FILTERS);
   const [visible, setVisible] = useState(FEED_PAGE_SIZE);
+  const [tab, setTab] = useState<FeedTab>('analysis');
 
   const summary = useMemo(
     () => summarizeFeed(report, filters.onlyInStock),
@@ -346,6 +361,7 @@ export function MerchantFeedPanel({ report }: { report: MerchantFeedReport }) {
   );
   const allIssues = useMemo(() => flattenIssues(report), [report]);
   const issues = useMemo(() => filterFeedIssues(allIssues, filters), [allIssues, filters]);
+  const items = useMemo(() => groupIssuesByItem(issues), [issues]);
   const activeRule = report.rules.find((r) => r.key === filters.rule);
 
   const update = (patch: Partial<FeedFilters>) => {
@@ -394,182 +410,196 @@ export function MerchantFeedPanel({ report }: { report: MerchantFeedReport }) {
         </Card>
       </section>
 
-      <MerchantFeedSources />
+      <Tabs value={tab} onValueChange={(value) => setTab(value as FeedTab)}>
+        <TabsList aria-label="Seções do feed" className="mb-6">
+          <TabsTrigger value="analysis" isActive={tab === 'analysis'} indicatorId="feed-tabs">
+            Análise do feed
+          </TabsTrigger>
+          <TabsTrigger value="sources" isActive={tab === 'sources'} indicatorId="feed-tabs">
+            Como o arquivo é montado
+          </TabsTrigger>
+        </TabsList>
 
-      <section aria-labelledby="feed-fields-title" className="space-y-3">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="feed-fields-title" className="text-lg font-bold text-highlight">
-            Preenchimento por campo
-          </h2>
-          <button
-            type="button"
-            onClick={() =>
-              downloadCsv(fieldsToCsv(report), `feed-google-${report.operation}-campos.csv`)
-            }
-            className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-75 bg-surface px-3 py-1.5 text-xs font-medium text-high-emphasis shadow-tiny hover:bg-neutral-50"
-          >
-            <Download className="h-3.5 w-3.5" aria-hidden="true" />
-            Exportar CSV
-          </button>
-        </div>
-        <Card>
-          <RequirementLegend />
-          <FieldsTable report={report} />
-        </Card>
-      </section>
+        <TabsContent value="sources">
+          <MerchantFeedSources report={report} />
+        </TabsContent>
 
-      <section aria-labelledby="feed-rules-title" className="space-y-3">
-        <div className="flex items-baseline justify-between gap-2">
-          <h2 id="feed-rules-title" className="text-lg font-bold text-highlight">
-            Regras e oportunidades do Merchant Center
-          </h2>
-          {filters.rule && (
-            <button
-              type="button"
-              onClick={() => update({ rule: null })}
-              className="text-xs font-medium text-primary-dark hover:underline"
-            >
-              Mostrar todas as regras
-            </button>
-          )}
-        </div>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {summary.rules.map((rule) => (
-            <RuleCard
-              key={rule.key}
-              rule={rule}
-              active={filters.rule === rule.key}
-              onClick={() => update({ rule: filters.rule === rule.key ? null : rule.key })}
-            />
-          ))}
-        </div>
-      </section>
-
-      <section aria-labelledby="feed-issues-title" className="space-y-4">
-        <h2 id="feed-issues-title" className="text-lg font-bold text-highlight">
-          Itens com problema
-        </h2>
-        <Card>
-          <div className="space-y-4">
-            <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-              <label className="relative block w-full lg:max-w-sm">
-                <span className="sr-only">Buscar itens</span>
-                <Search
-                  className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-low-emphasis"
-                  aria-hidden="true"
-                />
-                <input
-                  type="search"
-                  value={filters.query}
-                  onChange={(e) => update({ query: e.target.value })}
-                  placeholder="g:id, título ou detalhe"
-                  className="w-full rounded-lg border border-neutral-75 bg-surface py-2 pr-9 pl-9 text-sm focus:border-primary focus:outline-none"
-                />
-                {filters.query && (
-                  <button
-                    type="button"
-                    aria-label="Limpar busca"
-                    onClick={() => update({ query: '' })}
-                    className="absolute top-1/2 right-2 -translate-y-1/2 rounded p-1 text-low-emphasis hover:text-high-emphasis"
-                  >
-                    <X className="h-4 w-4" aria-hidden="true" />
-                  </button>
-                )}
-              </label>
-              <div className="flex flex-wrap items-center gap-2">
-                <ToggleGroup label="Filtrar por severidade">
-                  {SEVERITIES.map(({ key, label }) => (
-                    <ToggleButton
-                      key={key}
-                      size="sm"
-                      pressed={filters.severity === key}
-                      onClick={() => update({ severity: key })}
-                    >
-                      {label}
-                    </ToggleButton>
-                  ))}
-                </ToggleGroup>
-                <ToggleGroup label="Filtrar por estoque">
-                  <ToggleButton
-                    size="sm"
-                    pressed={!filters.onlyInStock}
-                    onClick={() => update({ onlyInStock: false })}
-                  >
-                    Feed todo
-                  </ToggleButton>
-                  <ToggleButton
-                    size="sm"
-                    pressed={filters.onlyInStock}
-                    onClick={() => update({ onlyInStock: true })}
-                  >
-                    Só em estoque
-                  </ToggleButton>
-                </ToggleGroup>
-                <button
-                  type="button"
-                  disabled={issues.length === 0}
-                  onClick={() =>
-                    downloadCsv(
-                      feedIssuesToCsv(issues),
-                      `feed-google-${report.operation}-problemas.csv`,
-                    )
-                  }
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-75 bg-surface px-3 py-1.5 text-xs font-medium text-high-emphasis shadow-tiny hover:bg-neutral-50 disabled:cursor-not-allowed disabled:opacity-50"
-                >
-                  <Download className="h-3.5 w-3.5" aria-hidden="true" />
-                  Exportar CSV
-                </button>
-              </div>
+        <TabsContent value="analysis" className="space-y-8">
+          <section aria-labelledby="feed-fields-title" className="space-y-3">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 id="feed-fields-title" className="text-lg font-bold text-highlight">
+                Preenchimento por campo
+              </h2>
+              <button
+                type="button"
+                onClick={() =>
+                  downloadCsv(fieldsToCsv(report), `feed-google-${report.operation}-campos.csv`)
+                }
+                className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-75 bg-surface px-3 py-1.5 text-xs font-medium text-high-emphasis shadow-tiny hover:bg-neutral-50"
+              >
+                <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                Exportar CSV
+              </button>
             </div>
+            <Card>
+              <RequirementLegend />
+              <FieldsTable report={report} />
+            </Card>
+          </section>
 
-            <p className="text-xs text-medium-emphasis" aria-live="polite">
-              {issues.length.toLocaleString('pt-BR')} problema(s)
-              {activeRule && ` · ${activeRule.label}`} · erros primeiro, oportunidades por último
-            </p>
-
-            {issues.length === 0 ? (
-              <p className="rounded-lg border border-dashed border-neutral-75 p-6 text-center text-sm text-medium-emphasis">
-                Nenhum problema com esses filtros.
-              </p>
-            ) : (
-              <div className="overflow-x-auto">
-                <table className="w-full text-left text-sm">
-                  <thead className="text-xs text-low-emphasis uppercase">
-                    <tr>
-                      <th scope="col" className="w-24 py-2 pr-3">
-                        Severidade
-                      </th>
-                      <th scope="col" className="py-2 pr-3">
-                        Item
-                      </th>
-                      <th scope="col" className="py-2">
-                        Problema
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {issues.slice(0, visible).map((issue) => (
-                      <IssueRow key={`${issue.id}-${issue.rule}`} issue={issue} />
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-
-            {issues.length > visible && (
-              <div className="text-center">
+          <section aria-labelledby="feed-rules-title" className="space-y-3">
+            <div className="flex items-baseline justify-between gap-2">
+              <h2 id="feed-rules-title" className="text-lg font-bold text-highlight">
+                Regras e oportunidades do Merchant Center
+              </h2>
+              {filters.rule && (
                 <button
                   type="button"
-                  onClick={() => setVisible((v) => v + FEED_PAGE_SIZE)}
-                  className="rounded-lg border border-neutral-75 bg-surface px-4 py-2 text-sm font-medium text-high-emphasis shadow-tiny hover:bg-neutral-50"
+                  onClick={() => update({ rule: null })}
+                  className="text-xs font-medium text-primary-dark hover:underline"
                 >
-                  Mostrar mais ({(issues.length - visible).toLocaleString('pt-BR')} restantes)
+                  Mostrar todas as regras
                 </button>
+              )}
+            </div>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              {summary.rules.map((rule) => (
+                <RuleCard
+                  key={rule.key}
+                  rule={rule}
+                  active={filters.rule === rule.key}
+                  onClick={() => update({ rule: filters.rule === rule.key ? null : rule.key })}
+                />
+              ))}
+            </div>
+          </section>
+
+          <section aria-labelledby="feed-issues-title" className="space-y-4">
+            <h2 id="feed-issues-title" className="text-lg font-bold text-highlight">
+              Itens com problema
+            </h2>
+            <Card>
+              <div className="space-y-4">
+                <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                  <label className="relative block w-full lg:max-w-sm">
+                    <span className="sr-only">Buscar itens</span>
+                    <Search
+                      className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-low-emphasis"
+                      aria-hidden="true"
+                    />
+                    <input
+                      type="search"
+                      value={filters.query}
+                      onChange={(e) => update({ query: e.target.value })}
+                      placeholder="g:id, título ou detalhe"
+                      className="w-full rounded-lg border border-neutral-75 bg-surface py-2 pr-9 pl-9 text-sm focus:border-primary focus:outline-none"
+                    />
+                    {filters.query && (
+                      <button
+                        type="button"
+                        aria-label="Limpar busca"
+                        onClick={() => update({ query: '' })}
+                        className="absolute top-1/2 right-2 -translate-y-1/2 rounded p-1 text-low-emphasis hover:text-high-emphasis"
+                      >
+                        <X className="h-4 w-4" aria-hidden="true" />
+                      </button>
+                    )}
+                  </label>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <ToggleGroup label="Filtrar por severidade">
+                      {SEVERITIES.map(({ key, label }) => (
+                        <ToggleButton
+                          key={key}
+                          size="sm"
+                          pressed={filters.severity === key}
+                          onClick={() => update({ severity: key })}
+                        >
+                          {label}
+                        </ToggleButton>
+                      ))}
+                    </ToggleGroup>
+                    <ToggleGroup label="Filtrar por estoque">
+                      <ToggleButton
+                        size="sm"
+                        pressed={!filters.onlyInStock}
+                        onClick={() => update({ onlyInStock: false })}
+                      >
+                        Feed todo
+                      </ToggleButton>
+                      <ToggleButton
+                        size="sm"
+                        pressed={filters.onlyInStock}
+                        onClick={() => update({ onlyInStock: true })}
+                      >
+                        Só em estoque
+                      </ToggleButton>
+                    </ToggleGroup>
+                    <button
+                      type="button"
+                      disabled={issues.length === 0}
+                      onClick={() =>
+                        downloadCsv(
+                          feedIssuesToCsv(issues),
+                          `feed-google-${report.operation}-problemas.csv`,
+                        )
+                      }
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-75 bg-surface px-3 py-1.5 text-xs font-medium text-high-emphasis shadow-tiny hover:bg-neutral-50 disabled:cursor-not-allowed disabled:opacity-50"
+                    >
+                      <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                      Exportar CSV
+                    </button>
+                  </div>
+                </div>
+
+                <p className="text-xs text-medium-emphasis" aria-live="polite">
+                  {items.length.toLocaleString('pt-BR')} item(ns) ·{' '}
+                  {issues.length.toLocaleString('pt-BR')} problema(s)
+                  {activeRule && ` · ${activeRule.label}`} · erros primeiro, oportunidades por
+                  último
+                </p>
+
+                {issues.length === 0 ? (
+                  <p className="rounded-lg border border-dashed border-neutral-75 p-6 text-center text-sm text-medium-emphasis">
+                    Nenhum problema com esses filtros.
+                  </p>
+                ) : (
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-left text-sm">
+                      <thead className="text-xs text-low-emphasis uppercase">
+                        <tr>
+                          <th scope="col" className="py-2 pr-3">
+                            Item
+                          </th>
+                          <th scope="col" className="py-2">
+                            Problemas
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {items.slice(0, visible).map((item) => (
+                          <IssueRow key={item.id} item={item} />
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+
+                {items.length > visible && (
+                  <div className="text-center">
+                    <button
+                      type="button"
+                      onClick={() => setVisible((v) => v + FEED_PAGE_SIZE)}
+                      className="rounded-lg border border-neutral-75 bg-surface px-4 py-2 text-sm font-medium text-high-emphasis shadow-tiny hover:bg-neutral-50"
+                    >
+                      Mostrar mais ({(items.length - visible).toLocaleString('pt-BR')} restantes)
+                    </button>
+                  </div>
+                )}
               </div>
-            )}
-          </div>
-        </Card>
-      </section>
+            </Card>
+          </section>
+        </TabsContent>
+      </Tabs>
 
       <MerchantFeedReferences />
     </div>

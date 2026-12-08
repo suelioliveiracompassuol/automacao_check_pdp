@@ -104,6 +104,39 @@ export function flattenIssues(report: MerchantFeedReport): FeedIssue[] {
   );
 }
 
+/** Um item com todos os seus problemas (uma linha por SKU na lista). */
+export interface FeedItemIssues {
+  id: string;
+  title: string;
+  inStock: boolean;
+  url: string | null;
+  problems: FeedIssue[];
+}
+
+/**
+ * Junta os problemas de cada item numa entrada só. Os itens ficam na ordem do primeiro problema
+ * (como a lista já vem com erros primeiro, o item com erro aparece antes); dentro do item, na
+ * mesma ordem.
+ */
+export function groupIssuesByItem(issues: FeedIssue[]): FeedItemIssues[] {
+  const byId = new Map<string, FeedItemIssues>();
+  for (const issue of issues) {
+    const item = byId.get(issue.id);
+    if (item) {
+      item.problems.push(issue);
+    } else {
+      byId.set(issue.id, {
+        id: issue.id,
+        title: issue.title,
+        inStock: issue.inStock,
+        url: issue.url,
+        problems: [issue],
+      });
+    }
+  }
+  return [...byId.values()];
+}
+
 export type FeedSeverityFilter = 'all' | FeedSeverity;
 
 export interface FeedFilters {

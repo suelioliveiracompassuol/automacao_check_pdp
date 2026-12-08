@@ -16,6 +16,23 @@ const META = {
 
 const cdata = (v: string) => `<![CDATA[${v}]]>`;
 
+/**
+ * A valid GTIN-13 of its own for each id (the same GTIN on two items is an error), with
+ * 7891033110018 for the default item.
+ */
+function gtinFor(id: string): string {
+  if (id === "NATBRA-273743") {
+    return "7891033110018";
+  }
+  let hash = 0;
+  for (const char of id) {
+    hash = (hash * 31 + char.charCodeAt(0)) % 1_000_000_000;
+  }
+  const body = `789${String(hash).padStart(9, "0")}`;
+  const sum = [...body].reduce((acc, d, i) => acc + Number(d) * (i % 2 === 0 ? 1 : 3), 0);
+  return `${body}${(10 - (sum % 10)) % 10}`;
+}
+
 /** A complete, valid item; each test overrides (or removes, with null) one tag. */
 function item(overrides: Record<string, string | null> = {}): string {
   const id = overrides.id ?? "NATBRA-273743";
@@ -30,7 +47,7 @@ function item(overrides: Record<string, string | null> = {}): string {
     availability: "in stock",
     price: "139.6BRL",
     sale_price: "118.66BRL",
-    gtin: "7891033110018",
+    gtin: gtinFor(id),
     custom_label_0: "Tododia",
     brand: "Natura",
     google_product_category: "473",
@@ -117,15 +134,42 @@ test.describe("Feed do Merchant Center: completude e regras", () => {
     expect(missing.details?.["NATBRA-273743"]).toBe('g:description, g:availability="talvez"');
   });
 
-  test("GTIN inválido; o mesmo GTIN no pai e na variação não é problema (é o mesmo produto)", () => {
+  test("GTIN inválido; o mesmo GTIN no pai e na variação é erro (cada um tem o seu GTIN)", () => {
+    // Caso real do feed Natura BR: o pai NATBRA-PAI95773 e a variação NATBRA-95773 com o mesmo GTIN.
     const report = analyze(
       item({ gtin: "7891033110015" }),
       item({ id: "NATBRA-PAI95773", gtin: "7908240826332" }),
-      item({ id: "NATBRA-95773", gtin: "7908240826332" }),
+      item({ id: "NATBRA-95773", gtin: "07908240826332" }),
+      item({ id: "NATBRA-2", gtin: "" }),
+      item({ id: "NATBRA-3", gtin: "" }),
     );
     expect(idsOf(report, "invalidGtin")).toEqual(["NATBRA-273743"]);
-    expect(report.rules.some((r) => r.key === ("duplicateGtin" as FeedRuleKey))).toBe(false);
-    expect(report.items["NATBRA-95773"]).toBeUndefined();
+    const duplicate = report.rules.find((r) => r.key === "duplicateGtin")!;
+    expect(duplicate.severity).toBe("error");
+    expect(duplicate.description).toContain("answer/6324461");
+    // A forma GTIN-14 com zero à esquerda é o mesmo GTIN; GTIN vazio não conta como repetido.
+    expect(duplicate.ids).toEqual(["NATBRA-PAI95773", "NATBRA-95773"]);
+    expect(duplicate.details).toEqual({
+      "NATBRA-PAI95773": "GTIN 7908240826332 também em NATBRA-95773",
+      "NATBRA-95773": "GTIN 07908240826332 também em NATBRA-PAI95773",
+    });
+    expect(report.items["NATBRA-95773"]).toBeDefined();
+  });
+
+  test("GTIN repetido em muitos itens: o detalhe lista só 5 ids; GTIN inválido repetido não vira grupo", () => {
+    const shared = Array.from({ length: 8 }, (_, i) => item({ id: `NATBRA-${i + 1}`, gtin: "7908240826332" }));
+    const placeholder = "1234567890120";
+    expect(isValidGtin(placeholder)).toBe(false);
+    const filler = Array.from({ length: 3 }, (_, i) => item({ id: `NATBRA-${i + 20}`, gtin: placeholder }));
+    const report = analyze(...shared, ...filler);
+    const duplicate = report.rules.find((r) => r.key === "duplicateGtin")!;
+    expect(duplicate.ids).toHaveLength(8);
+    expect(duplicate.details!["NATBRA-1"]).toBe(
+      "GTIN 7908240826332 também em NATBRA-2, NATBRA-3, NATBRA-4, NATBRA-5, NATBRA-6 e mais 2",
+    );
+    // O GTIN de preenchimento já é erro de GTIN inválido, não de repetido.
+    expect(idsOf(report, "invalidGtin")).toEqual(["NATBRA-20", "NATBRA-21", "NATBRA-22"]);
+    expect(duplicate.ids).not.toContain("NATBRA-20");
   });
 
   test("disponibilidade: aceita o valor documentado (in_stock) e o enviado hoje (in stock)", () => {
