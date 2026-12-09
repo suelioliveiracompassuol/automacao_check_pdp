@@ -24,17 +24,21 @@ function ReportView({ report, view }: { report: CatalogQualityReport; view: Cata
         Feed do SFCC ({report.source.file.split('/').pop()}) · validado em{' '}
         {formatDateTime(report.fetchedAt)}
       </p>
-      {view === 'quality' ? (
-        <CatalogQualityPanel report={report} />
-      ) : report.profileCoverage ? (
-        <ProfileCoveragePanel coverage={report.profileCoverage} />
-      ) : (
-        <p className="rounded-lg border border-dashed border-neutral-75 p-6 text-center text-sm text-medium-emphasis">
-          A validação publicada ainda não tem os atributos de perfil. Eles entram na próxima rodada
-          do workflow <strong>PDP Catalog</strong>.
-        </p>
-      )}
+      <ReportBody report={report} view={view} />
     </div>
+  );
+}
+
+function ReportBody({ report, view }: { report: CatalogQualityReport; view: CatalogQualityView }) {
+  return view === 'quality' ? (
+    <CatalogQualityPanel report={report} />
+  ) : report.profileCoverage ? (
+    <ProfileCoveragePanel coverage={report.profileCoverage} />
+  ) : (
+    <p className="rounded-lg border border-dashed border-neutral-75 p-6 text-center text-sm text-medium-emphasis">
+      A validação publicada ainda não tem os atributos de perfil. Eles entram na próxima rodada do
+      workflow <strong>PDP Catalog</strong>.
+    </p>
   );
 }
 

@@ -4,9 +4,10 @@
 
 import { downloadWebdavFile, type WebdavFile } from "../sfccWebdav.js";
 
-/** Export file per operation. Only Natura BR for now; other countries have their own site folder. */
+/** Export file per operation (vendor-COUNTRY): each site has its own folder under mccfeeds. */
 export const CATALOG_SOURCES: Record<string, { file: string }> = {
   "natura-BR": { file: "/Impex/mccfeeds/NatBrazil/catalog_export_retrofit.psv" },
+  "avon-BR": { file: "/Impex/mccfeeds/AvonBrazil/catalog_export_retrofit.psv" },
 };
 
 export type DownloadedCatalog = WebdavFile;

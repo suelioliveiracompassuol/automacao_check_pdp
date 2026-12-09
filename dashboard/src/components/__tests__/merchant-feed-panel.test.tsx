@@ -51,8 +51,18 @@ describe('MerchantFeedPanel', () => {
     ]);
   });
 
-  it('explica como o arquivo é montado, em linguagem simples', () => {
+  it('explica como o arquivo é montado, em linguagem simples, numa aba separada da análise', () => {
     render(<MerchantFeedPanel report={makeMerchantFeedReport()} />);
+    // A análise abre primeiro; a explicação fica na outra aba.
+    expect(screen.getByRole('tab', { name: 'Análise do feed' })).toHaveAttribute(
+      'aria-selected',
+      'true',
+    );
+    expect(screen.queryByRole('region', { name: 'Como o arquivo é montado' })).toBeNull();
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Como o arquivo é montado' }));
+    expect(screen.queryByRole('region', { name: 'Itens com problema' })).toBeNull();
+    // O resumo (total de itens) continua visível nas duas abas.
+    expect(screen.getByRole('region', { name: 'Resumo do feed' })).toBeInTheDocument();
     const sources = within(screen.getByRole('region', { name: 'Como o arquivo é montado' }));
     expect(sources.getByText(/entra como produto "pai"/)).toBeInTheDocument();
     const images = sources.getByText('g:additional_image_link').closest('tr')!;
@@ -62,6 +72,50 @@ describe('MerchantFeedPanel', () => {
     );
     expect(sources.getByText('custom.natg_gtin').closest('tr')).toHaveTextContent('g:gtin');
     expect(sources.getByText('g:condition').closest('tr')).toHaveTextContent('—');
+  });
+
+  it('"como o arquivo é montado" usa os exemplos e a marca de cada operação', () => {
+    const report = makeMerchantFeedReport();
+    const avon = makeMerchantFeedReport({
+      operation: 'avon-BR',
+      fields: report.fields.map((f) =>
+        f.tag === 'brand'
+          ? {
+              ...f,
+              filled: 4,
+              empty: 0,
+              distinctValues: 1,
+              topValue: { value: 'Avon Brazil', count: 4 },
+            }
+          : f,
+      ),
+    });
+    const { unmount } = render(<MerchantFeedPanel report={avon} />);
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Como o arquivo é montado' }));
+    let sources = within(screen.getByRole('region', { name: 'Como o arquivo é montado' }));
+    expect(sources.getByText('g:id').closest('tr')).toHaveTextContent('AVNBRA-271285');
+    expect(sources.getByText('g:id').closest('tr')).toHaveTextContent('código curto, sem PAI');
+    expect(sources.getByText('g:brand').closest('tr')).toHaveTextContent(
+      'Vai "Avon Brazil" em todos os itens.',
+    );
+    unmount();
+
+    render(<MerchantFeedPanel report={report} />);
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Como o arquivo é montado' }));
+    sources = within(screen.getByRole('region', { name: 'Como o arquivo é montado' }));
+    expect(sources.getByText('g:id').closest('tr')).toHaveTextContent('NATBRA-PAI243260');
+    expect(sources.getByText('g:brand').closest('tr')).toHaveTextContent('Vai vazio no arquivo');
+    expect(sources.getByText('g:custom_label_0').closest('tr')).toHaveTextContent('Tododia, Una');
+  });
+
+  it('operação sem exemplos cadastrados mostra o texto sem exemplos', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReport({ operation: 'natura-AR' })} />);
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Como o arquivo é montado' }));
+    const sources = within(screen.getByRole('region', { name: 'Como o arquivo é montado' }));
+    expect(sources.getByText('g:id').closest('tr')).toHaveTextContent('Código do produto no site.');
+    expect(sources.getByText('g:custom_label_0').closest('tr')).toHaveTextContent(
+      'Linha do produto.',
+    );
   });
 
   it('rodapé com a documentação do Google para cada campo enviado', () => {
@@ -173,5 +227,17 @@ describe('MerchantFeedPanel: oportunidades do Google', () => {
     expect(issueRows()).toHaveLength(3);
     expect(issueRows()[0]).toHaveTextContent('Oportunidade');
     expect(issueRows()[0]).toHaveTextContent('480 caracteres');
+  });
+
+  it('mostra os vários problemas do mesmo SKU numa linha só', () => {
+    render(<MerchantFeedPanel report={makeMerchantFeedReportWithOpportunities()} />);
+    // NATBRA-1, NATBRA-3, NATBRA-PAI2 e NATBRA-4: 6 problemas em 4 itens.
+    expect(issueRows()).toHaveLength(4);
+    expect(issuesRegion().getByText(/4 item\(ns\) · 6\s+problema\(s\)/)).toBeInTheDocument();
+    const row = issueRows()[0];
+    expect(within(row).getByRole('link', { name: 'NATBRA-1' })).toBeInTheDocument();
+    expect(within(row).getAllByRole('listitem')).toHaveLength(2);
+    expect(row).toHaveTextContent('Erro');
+    expect(row).toHaveTextContent('0 caracteres');
   });
 });

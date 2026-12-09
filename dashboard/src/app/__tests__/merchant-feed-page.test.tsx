@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { makeMerchantFeedReport } from '@/test/fixtures';
 
@@ -15,8 +15,11 @@ vi.mock('@/components/auth-context', () => ({
 }));
 vi.mock('@/components/auth-login', () => ({ AuthLogin: () => <div>login</div> }));
 
-import MerchantFeedPage from '../catalogo/feed-google/page';
-import { MerchantFeedClient } from '../catalogo/feed-google/merchant-feed-client';
+import MerchantFeedPage from '../catalogo/[operacao]/feed-google/page';
+
+const renderPage = async (operacao = 'natura-br') =>
+  render(await MerchantFeedPage({ params: Promise.resolve({ operacao }) }));
+import { MerchantFeedClient } from '../catalogo/[operacao]/feed-google/merchant-feed-client';
 
 describe('MerchantFeedPage', () => {
   beforeEach(() => {
@@ -26,8 +29,8 @@ describe('MerchantFeedPage', () => {
     api.readMerchantFeedReport.mockResolvedValue(makeMerchantFeedReport());
   });
 
-  it('sem login, avisa que precisa entrar e não busca nem mostra dados', () => {
-    render(<MerchantFeedPage />);
+  it('sem login, avisa que precisa entrar e não busca nem mostra dados', async () => {
+    await renderPage();
     expect(screen.getByRole('heading', { name: 'Feed do Google Natura BR' })).toBeInTheDocument();
     expect(screen.getByText('Acesso Restrito')).toBeInTheDocument();
     expect(
@@ -37,16 +40,16 @@ describe('MerchantFeedPage', () => {
     expect(screen.queryByRole('region', { name: 'Resumo do feed' })).not.toBeInTheDocument();
   });
 
-  it('enquanto verifica o login não mostra nada', () => {
+  it('enquanto verifica o login não mostra nada', async () => {
     auth.loading = true;
-    render(<MerchantFeedPage />);
+    await renderPage();
     expect(screen.getByRole('status')).toHaveTextContent('Verificando autenticação');
     expect(api.readMerchantFeedReport).not.toHaveBeenCalled();
   });
 
   it('com login, busca no Firestore e mostra o painel', async () => {
     auth.user = { uid: 'u1', email: 'a@b.com' };
-    render(<MerchantFeedPage />);
+    await renderPage();
     expect(screen.getByRole('status')).toHaveTextContent('Carregando análise do feed');
     expect(await screen.findByRole('region', { name: 'Resumo do feed' })).toBeInTheDocument();
     expect(api.readMerchantFeedReport).toHaveBeenCalledWith('natura-BR');
@@ -57,7 +60,28 @@ describe('MerchantFeedPage', () => {
     );
     expect(screen.getByRole('link', { name: 'Qualidade' })).toHaveAttribute(
       'href',
-      '/catalogo/qualidade',
+      '/catalogo/natura-br/qualidade',
+    );
+  });
+
+  it('outra operação: título, leitura no Firestore e troca de operação na mesma seção', async () => {
+    auth.user = { uid: 'u1', email: 'a@b.com' };
+    await renderPage('avon-br');
+    expect(screen.getByRole('heading', { name: 'Feed do Google Avon BR' })).toBeInTheDocument();
+    expect(await screen.findByRole('region', { name: 'Resumo do feed' })).toBeInTheDocument();
+    expect(api.readMerchantFeedReport).toHaveBeenCalledWith('avon-BR');
+    const operations = within(screen.getByRole('navigation', { name: 'Operação' }));
+    expect(operations.getByRole('link', { name: 'Avon BR' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
+    expect(operations.getByRole('link', { name: 'Natura BR' })).toHaveAttribute(
+      'href',
+      '/catalogo/natura-br/feed-google',
+    );
+    expect(screen.getByRole('link', { name: 'Qualidade' })).toHaveAttribute(
+      'href',
+      '/catalogo/avon-br/qualidade',
     );
   });
 
@@ -66,14 +90,14 @@ describe('MerchantFeedPage', () => {
     api.readMerchantFeedReport.mockResolvedValue(
       makeMerchantFeedReport({ source: { file: 'googleMerchantCenter.xml', bytes: 1 } }),
     );
-    render(<MerchantFeedPage />);
+    await renderPage();
     expect(await screen.findByText(/googleMerchantCenter\.xml · analisado em/)).toBeInTheDocument();
   });
 
   it('com login e sem análise publicada, explica como gerar', async () => {
     auth.user = { uid: 'u1', email: 'a@b.com' };
     api.readMerchantFeedReport.mockResolvedValue(null);
-    render(<MerchantFeedPage />);
+    await renderPage();
     expect(await screen.findByText('npm run merchant-feed:ci')).toBeInTheDocument();
   });
 
@@ -81,7 +105,7 @@ describe('MerchantFeedPage', () => {
     vi.spyOn(console, 'error').mockImplementation(() => {});
     auth.user = { uid: 'u1', email: 'a@b.com' };
     api.readMerchantFeedReport.mockRejectedValue(new Error('permission-denied'));
-    render(<MerchantFeedPage />);
+    await renderPage();
     expect(await screen.findByRole('alert')).toHaveTextContent(
       'Não foi possível carregar a análise do feed',
     );

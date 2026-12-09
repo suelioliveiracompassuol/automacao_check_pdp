@@ -104,6 +104,14 @@ export const FEED_RULES: FeedRule[] = [
     fields: ["g:gtin"],
   },
   {
+    key: "duplicateGtin",
+    label: "GTIN repetido",
+    description:
+      "O mesmo GTIN em mais de um item, inclusive num produto pai e na sua variação. Cada produto e cada variação tem o seu próprio GTIN; não envie mais de um produto com o mesmo GTIN (answer/6324461).",
+    severity: "error",
+    fields: ["g:gtin"],
+  },
+  {
     key: "duplicateId",
     label: "ID repetido",
     description:
@@ -284,6 +292,24 @@ function fieldStats(items: FeedItem[]): FeedFieldStats[] {
   });
 }
 
+/**
+ * The same GTIN in any of its forms (GTIN-12 "0" + 12 digits = GTIN-13 = GTIN-14 with leading
+ * zeros): digits only, padded to 14. Empty for an empty or invalid GTIN: an invalid one already
+ * fails invalidGtin, and a placeholder repeated on many items (e.g. "0000000000000") must not
+ * also become one huge duplicate group.
+ */
+function gtinKey(raw: string): string {
+  return isValidGtin(raw) ? raw.replace(/[\s-]/g, "").padStart(14, "0") : "";
+}
+
+/** At most this many other ids in a duplicateGtin detail (details stay in the Firestore document). */
+const MAX_IDS_IN_DETAIL = 5;
+
+function listIds(ids: string[]): string {
+  const shown = ids.slice(0, MAX_IDS_IN_DETAIL).join(", ");
+  return ids.length > MAX_IDS_IN_DETAIL ? `${shown} e mais ${ids.length - MAX_IDS_IN_DETAIL}` : shown;
+}
+
 /** Ids that appear in more than one group of `key` (same title, same GTIN...). */
 function groupBy(
   items: FeedItem[],
@@ -338,6 +364,7 @@ export function analyzeFeedItems(
   };
 
   const ids = groupBy(items, (i) => first(i, "id"));
+  const gtins = groupBy(items, (i) => gtinKey(first(i, "gtin")));
   const shortness = new Map<string, number>();
   let imagesMeasured = 0;
   const store = storeLink?.replace(/\/+$/, "");
@@ -363,6 +390,11 @@ export function analyzeFeedItems(
     }
     if (gtin && !isValidGtin(gtin)) {
       flag("invalidGtin", id, `GTIN ${gtin}`);
+    }
+    const key = gtinKey(gtin);
+    const sameGtin = key ? (gtins.get(key) ?? []).filter((other) => other !== id) : [];
+    if (sameGtin.length > 0) {
+      flag("duplicateGtin", id, `GTIN ${gtin} também em ${listIds(sameGtin)}`);
     }
     if (first(item, "id") && (ids.get(id)?.length ?? 0) > 1) {
       flag("duplicateId", id, `${ids.get(id)!.length} itens com este id`);
@@ -477,6 +509,10 @@ export function analyzeFeedItems(
   };
 }
 
-export function analyzeFeed(xml: string, meta: FeedMeta, imageSizes?: ImageSizes): MerchantFeedReport {
+export function analyzeFeed(
+  xml: string,
+  meta: FeedMeta,
+  imageSizes?: ImageSizes,
+): MerchantFeedReport {
   return analyzeFeedItems(parseFeedItems(xml), meta, parseChannelLink(xml), imageSizes);
 }

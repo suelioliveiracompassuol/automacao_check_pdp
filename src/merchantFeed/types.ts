@@ -38,6 +38,7 @@ export type FeedRuleKey =
   | "missingRequired"
   | "missingGtin"
   | "invalidGtin"
+  | "duplicateGtin"
   | "duplicateId"
   | "invalidPrice"
   | "salePriceNotLower"

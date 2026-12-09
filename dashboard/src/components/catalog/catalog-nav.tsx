@@ -1,35 +1,77 @@
 import Link from 'next/link';
+import {
+  CATALOG_OPERATIONS,
+  CATALOG_OVERVIEW_HREF,
+  catalogHref,
+  type CatalogOperation,
+  type CatalogSection,
+} from '@/lib/catalog-operations';
 import { cn } from '@/lib/utils';
 
-const LINKS = [
-  { href: '/catalogo', key: 'products', label: 'Produtos' },
-  { href: '/catalogo/qualidade', key: 'quality', label: 'Qualidade' },
-  { href: '/catalogo/perfil', key: 'profile', label: 'Atributos de perfil' },
-  { href: '/catalogo/feed-google', key: 'merchantFeed', label: 'Feed Google' },
-] as const;
+const SECTIONS: { key: CatalogSection; label: string }[] = [
+  { key: 'products', label: 'Produtos' },
+  { key: 'quality', label: 'Qualidade' },
+  { key: 'profile', label: 'Atributos de perfil' },
+  { key: 'merchantFeed', label: 'Feed Google' },
+];
 
-/** Abas do catálogo: cada uma é uma rota (export estático), por isso links e não Radix Tabs. */
-export function CatalogNav({ active }: { active: (typeof LINKS)[number]['key'] }) {
+const GROUP =
+  'inline-flex w-fit items-center gap-1 rounded-full border border-neutral-75 bg-surface p-1 shadow-tiny';
+
+function pillClass(active: boolean) {
+  return cn(
+    'rounded-full px-4 py-1.5 text-sm font-medium transition-colors',
+    active ? 'bg-highlight font-bold text-white' : 'text-medium-emphasis hover:text-high-emphasis',
+  );
+}
+
+/**
+ * Abas do catálogo: cada uma é uma rota (export estático), por isso links e não Radix Tabs. A
+ * troca de operação leva para a mesma seção da outra operação. Sem operação, é a visão geral
+ * (/catalogo): os links das operações abrem os produtos e não há seções.
+ */
+export function CatalogNav({
+  operation,
+  active = 'products',
+}: {
+  operation?: CatalogOperation;
+  active?: CatalogSection;
+}) {
   return (
-    <nav
-      aria-label="Seções do catálogo"
-      className="inline-flex w-fit items-center gap-1 rounded-full border border-neutral-75 bg-surface p-1 shadow-tiny"
-    >
-      {LINKS.map(({ href, key, label }) => (
+    <div className="flex flex-wrap items-center gap-3">
+      <nav aria-label="Operação" className={GROUP}>
         <Link
-          key={key}
-          href={href}
-          aria-current={active === key ? 'page' : undefined}
-          className={cn(
-            'rounded-full px-4 py-1.5 text-sm font-medium transition-colors',
-            active === key
-              ? 'bg-highlight font-bold text-white'
-              : 'text-medium-emphasis hover:text-high-emphasis',
-          )}
+          href={CATALOG_OVERVIEW_HREF}
+          aria-current={operation ? undefined : 'page'}
+          className={pillClass(!operation)}
         >
-          {label}
+          Visão geral
         </Link>
-      ))}
-    </nav>
+        {CATALOG_OPERATIONS.map((op) => (
+          <Link
+            key={op.key}
+            href={catalogHref(op, active)}
+            aria-current={op.key === operation?.key ? 'page' : undefined}
+            className={pillClass(op.key === operation?.key)}
+          >
+            {op.label}
+          </Link>
+        ))}
+      </nav>
+      {operation && (
+        <nav aria-label="Seções do catálogo" className={GROUP}>
+          {SECTIONS.map(({ key, label }) => (
+            <Link
+              key={key}
+              href={catalogHref(operation, key)}
+              aria-current={active === key ? 'page' : undefined}
+              className={pillClass(active === key)}
+            >
+              {label}
+            </Link>
+          ))}
+        </nav>
+      )}
+    </div>
   );
 }

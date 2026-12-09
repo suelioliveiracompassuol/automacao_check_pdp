@@ -8,6 +8,7 @@ import {
   fillRate,
   filterFeedIssues,
   flattenIssues,
+  groupIssuesByItem,
   itemUrl,
   summarizeFeed,
 } from '../merchant-feed';
@@ -144,5 +145,15 @@ describe('merchant-feed: oportunidades do Google', () => {
     expect(rule(false, 'imageQuality', measured).rate).toBe(50);
     expect(rule(true, 'imageQuality', measured).rate).toBeCloseTo(66.67, 1);
     expect(rule(false, 'linkMismatch').rate).toBeUndefined();
+  });
+});
+
+describe('groupIssuesByItem', () => {
+  it('junta os problemas do mesmo item, na ordem do primeiro problema', () => {
+    const items = groupIssuesByItem(flattenIssues(makeMerchantFeedReportWithOpportunities()));
+    expect(items.map((i) => i.id)).toEqual(['NATBRA-1', 'NATBRA-3', 'NATBRA-PAI2', 'NATBRA-4']);
+    expect(items[0].problems.map((p) => p.rule)).toEqual(['missingRequired', 'descriptionLength']);
+    expect(items[0]).toMatchObject({ title: 'Batom Matte Faces', inStock: true });
+    expect(groupIssuesByItem([])).toEqual([]);
   });
 });
