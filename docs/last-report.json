@@ -1,8 +1,8 @@
 {
-  "runId": "run_1797285288364",
-  "startTime": "2026-12-14T21:54:48.364Z",
-  "endTime": "2026-12-14T22:03:27.875Z",
-  "durationMs": 519511,
+  "runId": "run_1797382405616",
+  "startTime": "2026-12-16T00:53:25.616Z",
+  "endTime": "2026-12-16T01:01:41.255Z",
+  "durationMs": 495639,
   "skuSource": "firestore",
   "summary": {
     "total": 28,
@@ -19,9 +19,9 @@
       "url": "https://www.avon.com.ar/p/eau-de-toilette-musk-instinct-masculino-75-ml/AVNARG-135885",
       "vendor": "avon",
       "country": "AR",
-      "timestamp": "2026-12-14T21:54:53.209Z",
+      "timestamp": "2026-12-16T00:53:30.516Z",
       "success": true,
-      "loadTime": 681,
+      "loadTime": 2261,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -90,7 +90,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:54:53.290Z",
+        "capturedAt": "2026-12-16T00:53:30.604Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": false,
@@ -154,7 +154,7 @@
           "enable_consultant_portrait": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":false,\"es-AR\":false,\"pt-BR\":true}",
-          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": true,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_gift_pdp_new_experience": "{   \"es-AR\": false,   \"es-MX\": false,   \"pt-BR\": false }",
@@ -349,7 +349,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:54:59.390Z",
+        "capturedAt": "2026-12-16T00:53:38.165Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -535,6 +535,7 @@
           "tikTokScript": true,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -560,9 +561,9 @@
       "url": "https://www.avon.com.ar/p/perfume-de-mujer-lov-u/AVNARG-207446",
       "vendor": "avon",
       "country": "AR",
-      "timestamp": "2026-12-14T21:55:30.751Z",
+      "timestamp": "2026-12-16T00:54:11.152Z",
       "success": true,
-      "loadTime": 699,
+      "loadTime": 1067,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -631,7 +632,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:55:30.776Z",
+        "capturedAt": "2026-12-16T00:54:11.182Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": false,
@@ -695,7 +696,7 @@
           "enable_consultant_portrait": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":false,\"es-AR\":false,\"pt-BR\":true}",
-          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": true,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_gift_pdp_new_experience": "{   \"es-AR\": false,   \"es-MX\": false,   \"pt-BR\": false }",
@@ -890,7 +891,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:55:36.879Z",
+        "capturedAt": "2026-12-16T00:54:17.403Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -1076,6 +1077,7 @@
           "tikTokScript": true,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -1101,9 +1103,9 @@
       "url": "https://www.avon.com.br/p/far-away-infinity-deo-parfum-50ml/AVNBRA-215542",
       "vendor": "avon",
       "country": "BR",
-      "timestamp": "2026-12-14T21:54:53.210Z",
+      "timestamp": "2026-12-16T00:53:30.516Z",
       "success": true,
-      "loadTime": 900,
+      "loadTime": 2209,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -1323,7 +1325,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:54:53.287Z",
+        "capturedAt": "2026-12-16T00:53:30.599Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -1582,7 +1584,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:55:00.063Z",
+        "capturedAt": "2026-12-16T00:53:38.969Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -1770,6 +1772,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "block",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -1795,9 +1798,9 @@
       "url": "https://www.avon.com.br/p/avon-supershock-volume-max-mascara-para-cilios-10-ml/AVNBRA-222050",
       "vendor": "avon",
       "country": "BR",
-      "timestamp": "2026-12-14T21:55:06.465Z",
+      "timestamp": "2026-12-16T00:53:45.905Z",
       "success": true,
-      "loadTime": 2378,
+      "loadTime": 2041,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -2013,7 +2016,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:55:06.492Z",
+        "capturedAt": "2026-12-16T00:53:45.936Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -2272,7 +2275,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:55:15.137Z",
+        "capturedAt": "2026-12-16T00:53:54.143Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -2460,6 +2463,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "block",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -2486,9 +2490,9 @@
       "vendor": "avon",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-14T21:54:53.210Z",
+      "timestamp": "2026-12-16T00:53:30.517Z",
       "success": true,
-      "loadTime": 1625,
+      "loadTime": 1433,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -2619,7 +2623,7 @@
           "details": {
             "ratingValue": 5,
             "starCount": 0,
-            "ratingText": "5.0",
+            "ratingText": "5.0(27) avaliações",
             "source": "dom",
             "productRating": 5
           }
@@ -2740,7 +2744,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:54:53.285Z",
+        "capturedAt": "2026-12-16T00:53:30.595Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -3124,7 +3128,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:55:00.778Z",
+        "capturedAt": "2026-12-16T00:53:38.224Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -3315,6 +3319,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": true
@@ -3341,9 +3346,9 @@
       "vendor": "avon",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-14T21:55:39.251Z",
+      "timestamp": "2026-12-16T00:54:17.280Z",
       "success": true,
-      "loadTime": 2564,
+      "loadTime": 1876,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -3421,12 +3426,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 46 produto(s) [contentZone: CZ_OM_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 46 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
           "details": {
             "productCount": 46,
             "title": "",
-            "einsteinContentZone": "CZ_OM_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA",
+            "einsteinCampaignCount": 10
           }
         },
         {
@@ -3434,12 +3439,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 26 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
+          "message": "Vitrine de recomendações presente com 32 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
           "details": {
-            "productCount": 26,
+            "productCount": 32,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA",
-            "einsteinCampaignCount": 8
+            "einsteinCampaignCount": 10
           }
         },
         {
@@ -3591,7 +3596,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:55:39.278Z",
+        "capturedAt": "2026-12-16T00:54:17.310Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -3975,7 +3980,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:55:47.609Z",
+        "capturedAt": "2026-12-16T00:54:24.833Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -4166,6 +4171,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": true
@@ -4191,9 +4197,9 @@
       "url": "https://www.avon.mx/p/anew-serum-fac-power-renovador-30ml/AVNMEX-201619",
       "vendor": "avon",
       "country": "MX",
-      "timestamp": "2026-12-14T21:55:15.976Z",
+      "timestamp": "2026-12-16T00:53:55.269Z",
       "success": true,
-      "loadTime": 857,
+      "loadTime": 2298,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -4262,7 +4268,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:55:16.011Z",
+        "capturedAt": "2026-12-16T00:53:55.356Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": false,
@@ -4521,7 +4527,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:55:21.965Z",
+        "capturedAt": "2026-12-16T00:54:02.931Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -4703,6 +4709,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -4727,9 +4734,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me/NATARG-00068",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-12-14T21:55:52.001Z",
+      "timestamp": "2026-12-16T00:54:32.962Z",
       "success": true,
-      "loadTime": 1269,
+      "loadTime": 1643,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -5000,7 +5007,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:55:52.372Z",
+        "capturedAt": "2026-12-16T00:54:33.373Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -5089,6 +5096,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -5435,7 +5443,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:55:59.413Z",
+        "capturedAt": "2026-12-16T00:54:40.782Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -5623,6 +5631,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -5648,9 +5657,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/homem-potence-edp-100-ml/NATARG-81950",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-12-14T21:56:40.865Z",
+      "timestamp": "2026-12-16T00:55:22.750Z",
       "success": true,
-      "loadTime": 1004,
+      "loadTime": 1705,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -5671,18 +5680,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 09/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma agradable, dulce y amaderado, y varios comentan que la fragancia dura muchas horas en la piel o la ropa.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 14/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma agradable, dulce y amaderado, así como su buena duración y fijación en la piel.\"",
           "details": {
             "apiUrl": "https://www.naturacosmeticos.com.ar/bff-app-natura-argentina/reviews/v2/details?productId=NATARG-81950",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-09T21:33:31.674Z",
-              "text": "Los clientes destacan su aroma agradable, dulce y amaderado, y varios comentan que la fragancia dura muchas horas en la piel o la ropa.",
+              "processedDate": "2026-12-14T22:18:30.808Z",
+              "text": "Los clientes destacan su aroma agradable, dulce y amaderado, así como su buena duración y fijación en la piel.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "Los clientes destacan su aroma agradable, dulce y amaderado, y varios comentan que la fragancia dura muchas horas en la piel o la ropa."
+            "pageText": "Los clientes destacan su aroma agradable, dulce y amaderado, así como su buena duración y fijación en la piel."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -5735,9 +5744,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 55 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 56 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 55,
+            "productCount": 56,
             "title": "",
             "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -5913,7 +5922,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:56:40.994Z",
+        "capturedAt": "2026-12-16T00:55:22.909Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -6002,6 +6011,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -6348,7 +6358,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:56:47.636Z",
+        "capturedAt": "2026-12-16T00:55:30.553Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -6536,6 +6546,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -6561,9 +6572,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/kriska-shock-eau-de-toilette-femenino-100ml/NATARG-83323",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-12-14T21:57:27.813Z",
+      "timestamp": "2026-12-16T00:56:11.241Z",
       "success": true,
-      "loadTime": 1428,
+      "loadTime": 1567,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -6584,19 +6595,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 10/12/2026; tópicos: Aroma (positivo), Calidad (positivo)): \"Los clientes destacan su aroma dulce, con notas que recuerdan a vainilla y algodón de azúcar, y su buena duración en la piel y la ropa.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 15/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma dulce y agradable, con notas que recuerdan al algodón de azúcar y la vainilla. También valoran que la fragancia dure varias horas y se fije bien en la ropa.\"",
           "details": {
             "apiUrl": "https://www.naturacosmeticos.com.ar/bff-app-natura-argentina/reviews/v2/details?productId=NATARG-83323",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-10T16:03:32.486Z",
-              "text": "Los clientes destacan su aroma dulce, con notas que recuerdan a vainilla y algodón de azúcar, y su buena duración en la piel y la ropa.",
+              "processedDate": "2026-12-15T21:54:07.066Z",
+              "text": "Los clientes destacan su aroma dulce y agradable, con notas que recuerdan al algodón de azúcar y la vainilla. También valoran que la fragancia dure varias horas y se fije bien en la ropa.",
               "topics": {
-                "Aroma": "positive",
-                "Calidad": "positive"
+                "Aroma": "positive"
               }
             },
-            "pageText": "Los clientes destacan su aroma dulce, con notas que recuerdan a vainilla y algodón de azúcar, y su buena duración en la piel y la ropa."
+            "pageText": "Los clientes destacan su aroma dulce y agradable, con notas que recuerdan al algodón de azúcar y la vainilla. También valoran que la fragancia dure varias horas y se fije bien en la ropa."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -6650,9 +6660,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 38 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 42 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 38,
+            "productCount": 42,
             "title": "",
             "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -6827,7 +6837,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:57:27.941Z",
+        "capturedAt": "2026-12-16T00:56:11.402Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -6916,6 +6926,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -7262,7 +7273,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:57:35.161Z",
+        "capturedAt": "2026-12-16T00:56:18.801Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -7450,6 +7461,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -7476,19 +7488,19 @@
       "vendor": "natura",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-14T21:56:06.914Z",
+      "timestamp": "2026-12-16T00:54:47.441Z",
       "success": true,
-      "loadTime": 1538,
+      "loadTime": 1427,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1089 reviews",
+          "message": "Seção de avaliações presente com 1092 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1089,
+            "reviewCount": 1092,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -7499,18 +7511,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 09/12/2026; tópicos: Aroma (positivo)): \"Os clientes destacam a fragrância agradável, fresca e refrescante, além da boa fixação e projeção. Alguns mencionam que o aroma dura bastante na pele.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 14/12/2026; tópicos: Aroma (positivo)): \"A fragrância é elogiada pelo cheiro agradável e fresco. Muitos clientes destacam a boa fixação e projeção, embora alguns esperassem que durasse mais na pele.\"",
           "details": {
             "apiUrl": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-108404",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-09T22:28:30.609Z",
-              "text": "Os clientes destacam a fragrância agradável, fresca e refrescante, além da boa fixação e projeção. Alguns mencionam que o aroma dura bastante na pele.",
+              "processedDate": "2026-12-14T22:33:29.859Z",
+              "text": "A fragrância é elogiada pelo cheiro agradável e fresco. Muitos clientes destacam a boa fixação e projeção, embora alguns esperassem que durasse mais na pele.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "Os clientes destacam a fragrância agradável, fresca e refrescante, além da boa fixação e projeção. Alguns mencionam que o aroma dura bastante na pele."
+            "pageText": "A fragrância é elogiada pelo cheiro agradável e fresco. Muitos clientes destacam a boa fixação e projeção, embora alguns esperassem que durasse mais na pele."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -7606,7 +7618,7 @@
           "details": {
             "ratingValue": 4.8,
             "starCount": 0,
-            "ratingText": "4.8(1089) avaliações",
+            "ratingText": "4.8(1092) avaliações",
             "source": "dom",
             "productRating": 4.8
           }
@@ -7725,15 +7737,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-108404&sortField=created&sortOrder=desc&page=1&pageSize=1089&filterMedia=pictures"
+                "url": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-108404&sortField=created&sortOrder=desc&page=1&pageSize=1092&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-108404\",\"aggregatedRating\":4.8,\"reviewsCount\":1089,\"recommendedPercentage\":97.61248852157944,\"reviews\":[{\"id\":\"6b0aec3964d6915b1de12836\",\"createdAt\":\"2026-11-28T14:59:05.300Z\",\"ra"
+            "bodyPreview": "{\"productId\":\"NATBRA-108404\",\"aggregatedRating\":4.8,\"reviewsCount\":1092,\"recommendedPercentage\":97.61904761904762,\"reviews\":[{\"id\":\"6b0aec3964d6915b1de12836\",\"createdAt\":\"2026-11-28T14:59:05.300Z\",\"ra"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:56:06.943Z",
+        "capturedAt": "2026-12-16T00:54:47.477Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -8117,7 +8129,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:56:14.592Z",
+        "capturedAt": "2026-12-16T00:54:55.176Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -8308,6 +8320,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": true
@@ -8334,19 +8347,19 @@
       "vendor": "natura",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-14T21:56:55.570Z",
+      "timestamp": "2026-12-16T00:55:36.103Z",
       "success": true,
-      "loadTime": 1296,
+      "loadTime": 1503,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 141 reviews",
+          "message": "Seção de avaliações presente com 142 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 141,
+            "reviewCount": 142,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -8465,7 +8478,7 @@
           "details": {
             "ratingValue": 4.9,
             "starCount": 0,
-            "ratingText": "4.9(141) avaliações",
+            "ratingText": "4.9(142) avaliações",
             "source": "dom",
             "productRating": 4.9
           }
@@ -8584,15 +8597,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-172407&sortField=created&sortOrder=desc&page=1&pageSize=141&filterMedia=pictures"
+                "url": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-172407&sortField=created&sortOrder=desc&page=1&pageSize=142&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-172407\",\"aggregatedRating\":4.9,\"reviewsCount\":141,\"recommendedPercentage\":100,\"reviews\":[{\"id\":\"6af73173ae4bf16f292d6e00\",\"createdAt\":\"2026-11-13T15:49:07.774Z\",\"rating\":5,\"helpfu"
+            "bodyPreview": "{\"productId\":\"NATBRA-172407\",\"aggregatedRating\":4.9,\"reviewsCount\":142,\"recommendedPercentage\":100,\"reviews\":[{\"id\":\"6af73173ae4bf16f292d6e00\",\"createdAt\":\"2026-11-13T15:49:07.774Z\",\"rating\":5,\"helpfu"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:56:55.595Z",
+        "capturedAt": "2026-12-16T00:55:36.133Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -8976,7 +8989,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:57:02.503Z",
+        "capturedAt": "2026-12-16T00:55:43.403Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -9167,6 +9180,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": true
@@ -9192,9 +9206,9 @@
       "url": "https://www.natura.com.br/p/base-serum-nude-me-una-30-ml/NATBRA-110181",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T21:56:26.455Z",
+      "timestamp": "2026-12-16T00:55:04.354Z",
       "success": true,
-      "loadTime": 710,
+      "loadTime": 2680,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -9292,9 +9306,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 43 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 42 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 43,
+            "productCount": 42,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -9463,7 +9477,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:56:26.498Z",
+        "capturedAt": "2026-12-16T00:55:04.410Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -9552,6 +9566,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -9898,7 +9913,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:56:32.947Z",
+        "capturedAt": "2026-12-16T00:55:12.759Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -9932,6 +9947,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -10097,6 +10113,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -10123,19 +10140,19 @@
       "url": "https://www.natura.com.br/p/corretivo-cobertura-extrema-24h-una-8-ml/NATBRA-122112",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T21:57:13.784Z",
+      "timestamp": "2026-12-16T00:55:54.941Z",
       "success": true,
-      "loadTime": 550,
+      "loadTime": 859,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 130 reviews",
+          "message": "Seção de avaliações presente com 132 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 130,
+            "reviewCount": 132,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -10223,9 +10240,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 45 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 43 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 45,
+            "productCount": 43,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -10253,7 +10270,7 @@
           "details": {
             "ratingValue": 4.4,
             "starCount": 0,
-            "ratingText": "4.4(130) avaliações",
+            "ratingText": "4.4(132) avaliações",
             "source": "dom",
             "productRating": 4.4
           }
@@ -10379,15 +10396,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-122112&sortField=created&sortOrder=desc&page=1&pageSize=130&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-122112&sortField=created&sortOrder=desc&page=1&pageSize=132&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-122112\",\"aggregatedRating\":4.4,\"reviewsCount\":130,\"recommendedPercentage\":89.23076923076924,\"reviews\":[{\"id\":\"681216f888aee4888cf9f126\",\"createdAt\":\"2023-11-17T17:36:49.000Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATBRA-122112\",\"aggregatedRating\":4.4,\"reviewsCount\":132,\"recommendedPercentage\":89.39393939393939,\"reviews\":[{\"id\":\"681216f888aee4888cf9f126\",\"createdAt\":\"2023-11-17T17:36:49.000Z\",\"rat"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:57:13.809Z",
+        "capturedAt": "2026-12-16T00:55:54.968Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -10476,6 +10493,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -10822,7 +10840,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:57:20.001Z",
+        "capturedAt": "2026-12-16T00:56:01.602Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -10856,6 +10874,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -11021,6 +11040,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -11047,9 +11067,9 @@
       "url": "https://www.natura.com.br/p/deo-colonia-kaiak-ultra-masculino-100ml/NATBRA-169786",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T21:58:03.346Z",
+      "timestamp": "2026-12-16T00:56:43.918Z",
       "success": true,
-      "loadTime": 32403,
+      "loadTime": 2540,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -11070,18 +11090,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 09/12/2026; tópicos: Aroma (positivo)): \"Os clientes elogiam a fragrância, descrita como muito cheirosa, refrescante e agradável, com notas aquáticas, cítricas, herbais e amadeiradas.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 15/12/2026; tópicos: Aroma (positivo)): \"Os clientes elogiam a fragrância, descrita como refrescante, agradável e com notas cítricas, aquáticas e amadeiradas. Também destacam a boa fixação e duração na pele e na roupa.\"",
           "details": {
             "apiUrl": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-169786",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-09T22:08:32.293Z",
-              "text": "Os clientes elogiam a fragrância, descrita como muito cheirosa, refrescante e agradável, com notas aquáticas, cítricas, herbais e amadeiradas.",
+              "processedDate": "2026-12-15T00:08:32.445Z",
+              "text": "Os clientes elogiam a fragrância, descrita como refrescante, agradável e com notas cítricas, aquáticas e amadeiradas. Também destacam a boa fixação e duração na pele e na roupa.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "Os clientes elogiam a fragrância, descrita como muito cheirosa, refrescante e agradável, com notas aquáticas, cítricas, herbais e amadeiradas."
+            "pageText": "Os clientes elogiam a fragrância, descrita como refrescante, agradável e com notas cítricas, aquáticas e amadeiradas. Também destacam a boa fixação e duração na pele e na roupa."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -11134,12 +11154,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 60,
+            "productCount": 59,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -11311,7 +11331,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:58:03.374Z",
+        "capturedAt": "2026-12-16T00:56:43.952Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -11400,6 +11420,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -11746,7 +11767,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:58:41.584Z",
+        "capturedAt": "2026-12-16T00:56:52.204Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -11780,6 +11801,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -11945,6 +11967,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -11971,19 +11994,19 @@
       "url": "https://www.natura.com.br/p/oleo-em-creme-ultranutritivo-restaurador-tododia-jambo-rosa-e-flor-de-caju-200-ml/NATBRA-172407",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T21:59:23.996Z",
+      "timestamp": "2026-12-16T00:57:34.456Z",
       "success": true,
-      "loadTime": 1422,
+      "loadTime": 1529,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 141 reviews",
+          "message": "Seção de avaliações presente com 142 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 141,
+            "reviewCount": 142,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -12114,7 +12137,7 @@
           "details": {
             "ratingValue": 4.9,
             "starCount": 0,
-            "ratingText": "4.9(141) avaliações",
+            "ratingText": "4.9(142) avaliações",
             "source": "dom",
             "productRating": 4.9
           }
@@ -12234,15 +12257,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-172407&sortField=created&sortOrder=desc&page=1&pageSize=141&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-172407&sortField=created&sortOrder=desc&page=1&pageSize=142&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-172407\",\"aggregatedRating\":4.9,\"reviewsCount\":141,\"recommendedPercentage\":100,\"reviews\":[{\"id\":\"6af73173ae4bf16f292d6e00\",\"createdAt\":\"2026-11-13T15:49:07.774Z\",\"rating\":5,\"helpfu"
+            "bodyPreview": "{\"productId\":\"NATBRA-172407\",\"aggregatedRating\":4.9,\"reviewsCount\":142,\"recommendedPercentage\":100,\"reviews\":[{\"id\":\"6af73173ae4bf16f292d6e00\",\"createdAt\":\"2026-11-13T15:49:07.774Z\",\"rating\":5,\"helpfu"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:59:24.077Z",
+        "capturedAt": "2026-12-16T00:57:34.507Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -12331,6 +12354,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -12677,7 +12701,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:59:30.880Z",
+        "capturedAt": "2026-12-16T00:57:41.365Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -12711,6 +12735,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -12876,6 +12901,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -12902,19 +12928,19 @@
       "url": "https://www.natura.com.br/p/sabonete-em-barra-puro-vegetal-tododia-algodao-5-un-de-90-g-cada/NATBRA-2830",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T22:00:13.029Z",
+      "timestamp": "2026-12-16T00:58:22.412Z",
       "success": true,
-      "loadTime": 970,
+      "loadTime": 827,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1382 reviews",
+          "message": "Seção de avaliações presente com 1393 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1382,
+            "reviewCount": 1393,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -12989,12 +13015,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 6 produto(s) (\"Queridinhos que são comprados juntos\") [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 58 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
           "details": {
-            "productCount": 6,
-            "title": "Queridinhos que são comprados juntos",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "productCount": 58,
+            "title": "",
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
+            "einsteinCampaignCount": 0
           }
         },
         {
@@ -13032,7 +13058,7 @@
           "details": {
             "ratingValue": 4.9,
             "starCount": 0,
-            "ratingText": "4.9(1382) avaliações",
+            "ratingText": "4.9(1393) avaliações",
             "source": "dom",
             "productRating": 4.9
           }
@@ -13158,15 +13184,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-2830&sortField=created&sortOrder=desc&page=1&pageSize=1382&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-2830&sortField=created&sortOrder=desc&page=1&pageSize=1393&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-2830\",\"aggregatedRating\":4.9,\"reviewsCount\":1382,\"recommendedPercentage\":99.49348769898697,\"reviews\":[{\"id\":\"6aa862ef6d6d4c7330851ca5\",\"createdAt\":\"2026-09-14T21:11:11.491Z\",\"rati"
+            "bodyPreview": "{\"productId\":\"NATBRA-2830\",\"aggregatedRating\":4.9,\"reviewsCount\":1393,\"recommendedPercentage\":99.49748743718592,\"reviews\":[{\"id\":\"6aa862ef6d6d4c7330851ca5\",\"createdAt\":\"2026-09-14T21:11:11.491Z\",\"rati"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T22:00:13.056Z",
+        "capturedAt": "2026-12-16T00:58:22.444Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -13255,6 +13281,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -13601,7 +13628,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T22:00:21.261Z",
+        "capturedAt": "2026-12-16T00:58:29.553Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -13635,6 +13662,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -13800,6 +13828,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -13826,9 +13855,9 @@
       "url": "https://www.natura.com.br/p/creme-hidratante-para-as-maos-ekos-castanha-75-g/NATBRA-70983",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T22:01:04.365Z",
+      "timestamp": "2026-12-16T00:59:12.595Z",
       "success": true,
-      "loadTime": 597,
+      "loadTime": 2376,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -14091,7 +14120,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T22:01:04.392Z",
+        "capturedAt": "2026-12-16T00:59:12.666Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -14180,6 +14209,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -14526,7 +14556,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T22:01:10.709Z",
+        "capturedAt": "2026-12-16T00:59:20.775Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -14560,6 +14590,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -14725,6 +14756,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -14751,19 +14783,19 @@
       "url": "https://www.natura.com.br/p/desodorante-perfume-essencial-masculino-100-ml/NATBRA-76420",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T22:01:53.565Z",
+      "timestamp": "2026-12-16T01:00:04.019Z",
       "success": true,
-      "loadTime": 418,
+      "loadTime": 945,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1072 reviews",
+          "message": "Seção de avaliações presente com 1073 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1072,
+            "reviewCount": 1073,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -14881,7 +14913,7 @@
           "details": {
             "ratingValue": 4,
             "starCount": 0,
-            "ratingText": "4.0(1072) avaliações",
+            "ratingText": "4.0(1073) avaliações",
             "source": "dom",
             "productRating": 4
           }
@@ -15007,15 +15039,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-76420&sortField=created&sortOrder=desc&page=1&pageSize=1072&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-76420&sortField=created&sortOrder=desc&page=1&pageSize=1073&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-76420\",\"aggregatedRating\":4,\"reviewsCount\":1072,\"recommendedPercentage\":75.93283582089553,\"reviews\":[{\"id\":\"6af66d10e040db0dfad9f5c2\",\"createdAt\":\"2026-11-13T01:51:12.328Z\",\"ratin"
+            "bodyPreview": "{\"productId\":\"NATBRA-76420\",\"aggregatedRating\":4,\"reviewsCount\":1073,\"recommendedPercentage\":75.95526561043803,\"reviews\":[{\"id\":\"6af66d10e040db0dfad9f5c2\",\"createdAt\":\"2026-11-13T01:51:12.328Z\",\"ratin"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T22:01:53.589Z",
+        "capturedAt": "2026-12-16T01:00:04.052Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -15104,6 +15136,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -15450,7 +15483,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T22:02:00.231Z",
+        "capturedAt": "2026-12-16T01:00:11.307Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -15484,6 +15517,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -15649,6 +15683,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -15675,19 +15710,19 @@
       "url": "https://www.natura.com.br/p/mamae-e-bebe-agua-de-colonia-100-ml/NATBRA-92786",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-14T22:02:41.936Z",
+      "timestamp": "2026-12-16T01:00:54.548Z",
       "success": true,
-      "loadTime": 747,
+      "loadTime": 1290,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1184 reviews",
+          "message": "Seção de avaliações presente com 1193 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1184,
+            "reviewCount": 1193,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -15762,12 +15797,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 58 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 59,
+            "productCount": 58,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 10
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -15775,12 +15810,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 30 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 30,
+            "productCount": 36,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 10
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -15805,7 +15840,7 @@
           "details": {
             "ratingValue": 4,
             "starCount": 0,
-            "ratingText": "4.0(1184) avaliações",
+            "ratingText": "4.0(1193) avaliações",
             "source": "dom",
             "productRating": 4
           }
@@ -15925,15 +15960,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-92786&sortField=created&sortOrder=desc&page=1&pageSize=1184&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-92786&sortField=created&sortOrder=desc&page=1&pageSize=1193&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-92786\",\"aggregatedRating\":4,\"reviewsCount\":1184,\"recommendedPercentage\":76.6891891891892,\"reviews\":[{\"id\":\"6af8fff61909647d7c524aab\",\"createdAt\":\"2026-11-15T00:42:30.485Z\",\"rating"
+            "bodyPreview": "{\"productId\":\"NATBRA-92786\",\"aggregatedRating\":4,\"reviewsCount\":1193,\"recommendedPercentage\":76.86504610226321,\"reviews\":[{\"id\":\"6af8fff61909647d7c524aab\",\"createdAt\":\"2026-11-15T00:42:30.485Z\",\"ratin"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T22:02:41.960Z",
+        "capturedAt": "2026-12-16T01:00:54.576Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -16022,6 +16057,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -16368,7 +16404,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T22:02:48.449Z",
+        "capturedAt": "2026-12-16T01:01:01.552Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -16402,6 +16438,7 @@
           "convertEmailToLowercase": true,
           "couponCenter": true,
           "creationDateInDays": true,
+          "creatorSaleEnabled": true,
           "crmCashback": true,
           "daysToReprocessAddressesLatLon": 90,
           "defaultSortingRule": "top-sellers",
@@ -16567,6 +16604,7 @@
           "tracksaleSendForm": true,
           "utmMediumTextRemoveConsulting": "afiliados",
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": false,
           "vseGetGPPPersonNumber": false,
           "vseShowOrdersMenu": false
@@ -16593,19 +16631,19 @@
       "url": "https://www.natura.cl/p/kaiak-urbe-eau-de-toilette-masculino-100-ml/NATCHL-111172",
       "vendor": "natura",
       "country": "CL",
-      "timestamp": "2026-12-14T21:57:42.292Z",
+      "timestamp": "2026-12-16T00:56:23.147Z",
       "success": false,
-      "loadTime": 2489,
+      "loadTime": 944,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 122 reviews",
+          "message": "Seção de avaliações presente com 123 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 122,
+            "reviewCount": 123,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -16724,7 +16762,7 @@
           "details": {
             "ratingValue": 4.8,
             "starCount": 0,
-            "ratingText": "4.8(122) opiniones",
+            "ratingText": "4.8(123) opiniones",
             "source": "dom",
             "productRating": 4.8
           }
@@ -16734,7 +16772,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 07/12, 13:38 (7 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 07/12, 13:38 (8 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 4.8,
             "productRatingSource": "ssr",
@@ -16743,7 +16781,7 @@
             "reviewsApiUrl": "https://www.natura.cl/bff-app-natura-chile/reviews/v2/details?productId=NATCHL-111172",
             "divergent": true,
             "divergentSince": "2026-12-07T16:38:50.290Z",
-            "divergentForMs": 623982007
+            "divergentForMs": 721101730
           },
           "newFailure": false,
           "failingSince": "2026-12-09T18:41:38.897Z"
@@ -16855,16 +16893,16 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.cl/bff-app-natura-chile/reviews/v2/details?productId=NATCHL-111172&sortField=created&sortOrder=desc&page=1&pageSize=122&filterMedia=pictures"
+                "url": "https://www.natura.cl/bff-app-natura-chile/reviews/v2/details?productId=NATCHL-111172&sortField=created&sortOrder=desc&page=1&pageSize=123&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATCHL-111172\",\"aggregatedRating\":4.9,\"reviewsCount\":122,\"recommendedPercentage\":98.36065573770492,\"reviews\":[{\"id\":\"6b1ac7f039f5b984683484da\",\"createdAt\":\"2026-12-09T12:10:49.733Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATCHL-111172\",\"aggregatedRating\":4.9,\"reviewsCount\":123,\"recommendedPercentage\":98.3739837398374,\"reviews\":[{\"id\":\"6b2197d07b7da72dd3d5f261\",\"createdAt\":\"2026-12-14T17:43:53.171Z\",\"rati"
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATCHL-111172_fullpage_1797285512298.png",
+      "pageScreenshot": "screenshots/NATCHL-111172_fullpage_1797382632021.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:57:42.428Z",
+        "capturedAt": "2026-12-16T00:56:23.316Z",
         "locale": "es-CL",
         "product_reviews": {
           "enabled": true,
@@ -16953,6 +16991,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -17299,7 +17338,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:57:51.522Z",
+        "capturedAt": "2026-12-16T00:56:30.460Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -17488,6 +17527,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": true,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -17513,9 +17553,9 @@
       "url": "https://www.natura.cl/p/homem-potence-edp-masculino-homem-100ml/NATCHL-81950",
       "vendor": "natura",
       "country": "CL",
-      "timestamp": "2026-12-14T21:58:35.443Z",
+      "timestamp": "2026-12-16T00:57:14.727Z",
       "success": true,
-      "loadTime": 898,
+      "loadTime": 1039,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -17771,7 +17811,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:58:35.681Z",
+        "capturedAt": "2026-12-16T00:57:14.895Z",
         "locale": "es-CL",
         "product_reviews": {
           "enabled": true,
@@ -17860,6 +17900,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -18206,7 +18247,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:58:42.271Z",
+        "capturedAt": "2026-12-16T00:57:21.654Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -18395,6 +18436,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": true,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -18420,9 +18462,9 @@
       "url": "https://www.natura.com.co/p/eau-de-toilette-kaiak-aero-masculino-100-ml/NATCOL-111174",
       "vendor": "natura",
       "country": "CO",
-      "timestamp": "2026-12-14T21:58:15.288Z",
+      "timestamp": "2026-12-16T00:56:58.966Z",
       "success": true,
-      "loadTime": 3006,
+      "loadTime": 957,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -18508,9 +18550,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 56 produto(s) [contentZone: CZ_CO_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 57 produto(s) [contentZone: CZ_CO_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 56,
+            "productCount": 57,
             "title": "",
             "einsteinContentZone": "CZ_CO_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -18641,7 +18683,8 @@
           "message": "Módulo de presente exibido com 1 opção(ões): \"você entrega\"",
           "details": {
             "cardMessage": false,
-            "searchBag": true
+            "searchBag": true,
+            "clickFallback": true
           },
           "flagKey": "gift_module_pdp.enabled",
           "flagValue": true
@@ -18679,7 +18722,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:58:15.482Z",
+        "capturedAt": "2026-12-16T00:56:59.175Z",
         "locale": "es-CO",
         "product_reviews": {
           "enabled": true,
@@ -18768,6 +18811,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -19114,7 +19158,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:58:24.597Z",
+        "capturedAt": "2026-12-16T00:57:05.812Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -19229,7 +19273,7 @@
           "internalShippingCalculation": true,
           "konfidencyProductReviewLink": true,
           "latLong": false,
-          "liveShopping": false,
+          "liveShopping": true,
           "location": false,
           "maxAllowedCoupons": 1,
           "messageLateDeliveryOrder": false,
@@ -19302,6 +19346,7 @@
           "tikTokScript": true,
           "tracksaleSendForm": true,
           "validateRefreshToken": true,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -19327,9 +19372,9 @@
       "url": "https://www.natura.com.co/p/eau-de-toilette-ekos-pitanga-femenino-150ml/NATCOL-73573",
       "vendor": "natura",
       "country": "CO",
-      "timestamp": "2026-12-14T21:59:06.360Z",
+      "timestamp": "2026-12-16T00:57:57.235Z",
       "success": false,
-      "loadTime": 2058,
+      "loadTime": 3331,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -19350,18 +19395,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 10/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma fresco, cítrico y dulce, que consideran rico y agradable para el día a día y los días cálidos. También valoran que la fragancia dure muchas horas.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 15/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma fresco, cítrico y frutal, y señalan que la fragancia dura varias horas en la piel.\"",
           "details": {
             "apiUrl": "https://www.natura.com.co/bff-app-natura-colombia/reviews/v2/details?productId=NATCOL-73573",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-10T00:48:31.410Z",
-              "text": "Los clientes destacan su aroma fresco, cítrico y dulce, que consideran rico y agradable para el día a día y los días cálidos. También valoran que la fragancia dure muchas horas.",
+              "processedDate": "2026-12-15T06:18:34.716Z",
+              "text": "Los clientes destacan su aroma fresco, cítrico y frutal, y señalan que la fragancia dura varias horas en la piel.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "Los clientes destacan su aroma fresco, cítrico y dulce, que consideran rico y agradable para el día a día y los días cálidos. También valoran que la fragancia dure muchas horas."
+            "pageText": "Los clientes destacan su aroma fresco, cítrico y frutal, y señalan que la fragancia dura varias horas en la piel."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -19468,7 +19513,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 29/11, 11:01 (15 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 29/11, 11:01 (16 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 4.8,
             "productRatingSource": "ssr",
@@ -19477,7 +19522,7 @@
             "reviewsApiUrl": "https://www.natura.com.co/bff-app-natura-colombia/reviews/v2/details?productId=NATCOL-73573",
             "divergent": true,
             "divergentSince": "2026-11-29T14:01:11.821Z",
-            "divergentForMs": 1324724318
+            "divergentForMs": 1421870000
           },
           "newFailure": false,
           "failingSince": "2026-11-30T16:32:36.803Z"
@@ -19566,7 +19611,8 @@
           "message": "Módulo de presente exibido com 1 opção(ões): \"você entrega\"",
           "details": {
             "cardMessage": false,
-            "searchBag": true
+            "searchBag": true,
+            "clickFallback": true
           },
           "flagKey": "gift_module_pdp.enabled",
           "flagValue": true
@@ -19603,9 +19649,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATCOL-73573_fullpage_1797285596143.png",
+      "pageScreenshot": "screenshots/NATCOL-73573_fullpage_1797382741821.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:59:06.499Z",
+        "capturedAt": "2026-12-16T00:57:57.415Z",
         "locale": "es-CO",
         "product_reviews": {
           "enabled": true,
@@ -19694,6 +19740,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -20040,7 +20087,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:59:14.614Z",
+        "capturedAt": "2026-12-16T00:58:08.023Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -20155,7 +20202,7 @@
           "internalShippingCalculation": true,
           "konfidencyProductReviewLink": true,
           "latLong": false,
-          "liveShopping": false,
+          "liveShopping": true,
           "location": false,
           "maxAllowedCoupons": 1,
           "messageLateDeliveryOrder": false,
@@ -20228,6 +20275,7 @@
           "tikTokScript": true,
           "tracksaleSendForm": true,
           "validateRefreshToken": true,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -20253,19 +20301,19 @@
       "url": "https://www.natura.com.mx/p/kaiak-urbe-eau-de-toilette-masculino/NATMEX-111172",
       "vendor": "natura",
       "country": "MX",
-      "timestamp": "2026-12-14T21:59:21.338Z",
+      "timestamp": "2026-12-16T00:58:01.482Z",
       "success": false,
-      "loadTime": 814,
+      "loadTime": 1760,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 117 reviews",
+          "message": "Seção de avaliações presente com 118 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 117,
+            "reviewCount": 118,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -20346,7 +20394,7 @@
             "productCount": 48,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -20354,12 +20402,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 34 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 32 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 34,
+            "productCount": 32,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -20384,7 +20432,7 @@
           "details": {
             "ratingValue": 5,
             "starCount": 0,
-            "ratingText": "5.0(117) reseñas",
+            "ratingText": "5.0(118) reseñas",
             "source": "dom",
             "productRating": 5
           }
@@ -20394,7 +20442,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.8. Divergente desde 14/11, 08:59 (30 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.8. Divergente desde 14/11, 08:59 (31 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 5,
             "productRatingSource": "ssr",
@@ -20403,10 +20451,10 @@
             "reviewsApiUrl": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-111172",
             "divergent": true,
             "divergentSince": "2026-11-14T11:59:31.882Z",
-            "divergentForMs": 2628037185
+            "divergentForMs": 2725158498
           },
           "newFailure": false,
-          "failingSince": "2026-11-28T13:53:02.975Z"
+          "failingSince": "2026-11-29T14:00:47.438Z"
         },
         {
           "feature": "Selo \"Melhor avaliado\"",
@@ -20522,16 +20570,16 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-111172&sortField=created&sortOrder=desc&page=1&pageSize=117&filterMedia=pictures"
+                "url": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-111172&sortField=created&sortOrder=desc&page=1&pageSize=118&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATMEX-111172\",\"aggregatedRating\":4.8,\"reviewsCount\":117,\"recommendedPercentage\":98.29059829059828,\"reviews\":[{\"id\":\"6b1ac7f039f5b984683484c9\",\"createdAt\":\"2026-12-09T12:10:49.733Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATMEX-111172\",\"aggregatedRating\":4.8,\"reviewsCount\":118,\"recommendedPercentage\":98.30508474576271,\"reviews\":[{\"id\":\"6b2197d07b7da72dd3d5f250\",\"createdAt\":\"2026-12-14T17:43:53.171Z\",\"rat"
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATMEX-111172_fullpage_1797285609068.png",
+      "pageScreenshot": "screenshots/NATMEX-111172_fullpage_1797382730380.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:59:21.564Z",
+        "capturedAt": "2026-12-16T00:58:01.755Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": true,
@@ -20620,6 +20668,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -20966,7 +21015,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T21:59:28.391Z",
+        "capturedAt": "2026-12-16T00:58:09.514Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -21155,6 +21204,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -21180,9 +21230,9 @@
       "url": "https://www.natura.com.mx/p/natura-homem-eau-de-parfum-masculino-potence/NATMEX-81950",
       "vendor": "natura",
       "country": "MX",
-      "timestamp": "2026-12-14T22:00:12.561Z",
+      "timestamp": "2026-12-16T00:58:53.791Z",
       "success": false,
-      "loadTime": 900,
+      "loadTime": 1328,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -21268,12 +21318,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 53 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 52 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 53,
+            "productCount": 52,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -21281,12 +21331,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 32 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 35 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 32,
+            "productCount": 35,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -21321,7 +21371,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.9. Divergente desde 05/11, 09:59 (39 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.9. Divergente desde 05/11, 09:59 (40 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 5,
             "productRatingSource": "ssr",
@@ -21330,10 +21380,10 @@
             "reviewsApiUrl": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-81950",
             "divergent": true,
             "divergentSince": "2026-11-05T12:59:06.052Z",
-            "divergentForMs": 3402112617
+            "divergentForMs": 3499233373
           },
           "newFailure": false,
-          "failingSince": "2026-11-28T13:53:57.931Z"
+          "failingSince": "2026-11-29T14:01:37.236Z"
         },
         {
           "feature": "Selo \"Melhor avaliado\"",
@@ -21450,9 +21500,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATMEX-81950_fullpage_1797285658670.png",
+      "pageScreenshot": "screenshots/NATMEX-81950_fullpage_1797382779425.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T22:00:12.680Z",
+        "capturedAt": "2026-12-16T00:58:53.964Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": true,
@@ -21541,6 +21591,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -21887,7 +21938,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T22:00:19.840Z",
+        "capturedAt": "2026-12-16T00:59:01.005Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -22076,6 +22127,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": false,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -22101,19 +22153,19 @@
       "url": "https://www.natura.com.pe/p/kaiak-eau-de-toilette-masculino-urbe-100-ml/NATPER-111172",
       "vendor": "natura",
       "country": "PE",
-      "timestamp": "2026-12-14T21:59:56.787Z",
+      "timestamp": "2026-12-16T00:59:02.610Z",
       "success": true,
-      "loadTime": 811,
+      "loadTime": 1482,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 117 reviews",
+          "message": "Seção de avaliações presente com 118 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 117,
+            "reviewCount": 118,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -22232,7 +22284,7 @@
           "details": {
             "ratingValue": 4.8,
             "starCount": 0,
-            "ratingText": "4.8(117) comentarios",
+            "ratingText": "4.8(118) comentarios",
             "source": "dom",
             "productRating": 4.8
           }
@@ -22303,11 +22355,11 @@
           "featureKey": "contentBanners",
           "passed": true,
           "status": "pass",
-          "message": "4 banner(s) de conteúdo carregado(s) corretamente (4 seção/seções)",
+          "message": "3 banner(s) de conteúdo carregado(s) corretamente (3 seção/seções)",
           "details": {
-            "sectionCount": 4,
-            "totalBanners": 4,
-            "loadedCount": 4,
+            "sectionCount": 3,
+            "totalBanners": 3,
+            "loadedCount": 3,
             "brokenCount": 0
           }
         },
@@ -22358,15 +22410,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.pe/bff-app-natura-peru/reviews/v2/details?productId=NATPER-111172&sortField=created&sortOrder=desc&page=1&pageSize=117&filterMedia=pictures"
+                "url": "https://www.natura.com.pe/bff-app-natura-peru/reviews/v2/details?productId=NATPER-111172&sortField=created&sortOrder=desc&page=1&pageSize=118&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATPER-111172\",\"aggregatedRating\":4.8,\"reviewsCount\":117,\"recommendedPercentage\":98.29059829059828,\"reviews\":[{\"id\":\"6b1ac7f039f5b984683484e2\",\"createdAt\":\"2026-12-09T12:10:49.733Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATPER-111172\",\"aggregatedRating\":4.8,\"reviewsCount\":118,\"recommendedPercentage\":98.30508474576271,\"reviews\":[{\"id\":\"6b2197d07b7da72dd3d5f269\",\"createdAt\":\"2026-12-14T17:43:53.171Z\",\"rat"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T21:59:56.975Z",
+        "capturedAt": "2026-12-16T00:59:02.884Z",
         "locale": "es-PE",
         "product_reviews": {
           "enabled": true,
@@ -22455,6 +22507,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -22801,7 +22854,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T22:00:03.577Z",
+        "capturedAt": "2026-12-16T00:59:10.303Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -22988,6 +23041,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": true,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
@@ -23013,9 +23067,9 @@
       "url": "https://www.natura.com.pe/p/humor-eau-de-toilette-femenina-meu-primeiro-humor-75-ml/NATPER-64746",
       "vendor": "natura",
       "country": "PE",
-      "timestamp": "2026-12-14T22:00:46.678Z",
+      "timestamp": "2026-12-16T00:59:52.493Z",
       "success": true,
-      "loadTime": 792,
+      "loadTime": 1247,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -23036,18 +23090,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 09/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma delicioso, dulce y frutal, que describen como delicado, fresco y agradable. También valoran que la fragancia dure varias horas o todo el día.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 14/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma delicioso, dulce y frutal, además de describirlo como delicado y fresco. También valoran que la fragancia perdure durante varias horas.\"",
           "details": {
             "apiUrl": "https://www.natura.com.pe/bff-app-natura-peru/reviews/v2/details?productId=NATPER-64746",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-09T20:03:28.463Z",
-              "text": "Los clientes destacan su aroma delicioso, dulce y frutal, que describen como delicado, fresco y agradable. También valoran que la fragancia dure varias horas o todo el día.",
+              "processedDate": "2026-12-14T23:53:37.484Z",
+              "text": "Los clientes destacan su aroma delicioso, dulce y frutal, además de describirlo como delicado y fresco. También valoran que la fragancia perdure durante varias horas.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "Los clientes destacan su aroma delicioso, dulce y frutal, que describen como delicado, fresco y agradable. También valoran que la fragancia dure varias horas o todo el día."
+            "pageText": "Los clientes destacan su aroma delicioso, dulce y frutal, además de describirlo como delicado y fresco. También valoran que la fragancia perdure durante varias horas."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -23285,7 +23339,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-14T22:00:46.819Z",
+        "capturedAt": "2026-12-16T00:59:52.640Z",
         "locale": "es-PE",
         "product_reviews": {
           "enabled": true,
@@ -23374,6 +23428,7 @@
           "config_recommender_similar_items": "{\"pt-BR\":{\"enabled\":true,\"name\":\"product-to-product\",\"description\":\"Recomendação de Itens Similares\",\"recommenderType\":\"product-to-product\"},\"es-AR\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CL\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-CO\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-PE\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"es-MX\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"},\"en-MY\":{\"enabled\":true,\"name\":\"similar-items\",\"description\":\"Recomendación de Productos Similares\",\"recommenderType\":\"product-to-product\"}}",
           "config_url_liveshopping": "{\"es-MX\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-AR\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CL\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-CO\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"es-PE\":\"https://link.gojiraf.ai/naturademo?medium=appview\",\"pt-BR\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\",\"pt-BR-ML\":\"https://sdk.mimo.com.br/embed/player.html?customerId=fdc51345-e512-4ed2-8f21-c8ebcd4c7a4b&liveUrl=https://www.natura.com.br/live\"}",
           "consultant_evaluation": "{\"en-MY\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
+          "creator_menu_link": "{\"es-MX\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-AR\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CL\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-CO\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"es-PE\":{\"enabled\":false,\"title\":\"\",\"link\":\"\",\"icon\":\"\"},\"pt-BR\":{\"enabled\":false,\"title\":\"Seja Creator NaturaON\",\"link\":\"https://creators.natura.com.br/\",\"icon\":\"outlined-content-report\"}}",
           "delivery_filter_in_products_search": "{ \t\"es-MX\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-AR\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CL\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-CO\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"es-PE\": { \t\t\"filterTagNew\": false, \t\t\"productTagDelivery\": false, \t\t\"labelPickup\": \"\", \t\t\"labelSuperExpress\": \"\" \t}, \t\"pt-BR\": { \t\t\"filterTagNew\": true, \t\t\"productTagDelivery\": true, \t\t\"labelPickup\": \"retire grátis\", \t\t\"labelSuperExpress\": \"super expressa\" \t} }",
           "delivery_filter_new_experience": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "disable_omni_pickup_tab_on_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":false,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":false}",
@@ -23406,7 +23461,7 @@
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":true,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":true,\"pt-BR-ML\":true}",
           "enable_creator_flow": "{\"es-MX\":{\"enabled\":false,\"expiration_days\":0},\n\"es-AR\":{\"enabled\":false,\"expiration_days\":0},\n\"es-CL\":{\"enabled\":false,\"expiration_days\":0},\n\"es-CO\":{\"enabled\":false,\"expiration_days\":0},\n\"es-PE\":{\"enabled\":false,\"expiration_days\":0},\n\"pt-BR\":{\"enabled\":true,\"expiration_days\":30}}",
-          "enable_crmbonus_cashback": "{\"pt-BR\":true,\"es-AR\":false,\"es-CO\":false,\"es-CL\":false,\"es-PE\":false,\"es-MX\":false}",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_descount_amount_tag_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false,\"pt-BR-ML\":false}",
@@ -23720,7 +23775,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-14T22:00:53.794Z",
+        "capturedAt": "2026-12-16T01:00:00.360Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -23907,6 +23962,7 @@
           "tikTokScript": false,
           "tracksaleSendForm": true,
           "validateRefreshToken": true,
+          "validateSubmittedAmount": "log",
           "vseGetCustomersPersonNumber": true,
           "vseGetGPPPersonNumber": true,
           "vseShowOrdersMenu": false
