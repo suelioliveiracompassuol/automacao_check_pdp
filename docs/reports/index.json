@@ -2,6 +2,22 @@
   "generatedAt": "2026-05-21T12:25:05Z",
   "reports": [
     {
+      "runId": "run_1797506641504",
+      "startTime": "2026-12-17T11:24:01.504Z",
+      "endTime": "2026-12-17T11:32:22.718Z",
+      "durationMs": 501214,
+      "summary": {
+        "total": 28,
+        "passed": 24,
+        "failed": 4,
+        "errors": 0,
+        "unavailable": 0,
+        "newFailures": 0
+      },
+      "skuSource": "firestore",
+      "jsonPath": "reports/run_1797506641504/report.json"
+    },
+    {
       "runId": "run_1797435913308",
       "startTime": "2026-12-16T15:45:13.308Z",
       "endTime": "2026-12-16T15:53:35.847Z",
@@ -1433,20 +1449,6 @@
       },
       "htmlPath": "reports/run_1788359683997/report.html",
       "jsonPath": "reports/run_1788359683997/report.json"
-    },
-    {
-      "runId": "run_1788352421257",
-      "startTime": "2026-09-02T12:33:41.257Z",
-      "endTime": "2026-09-02T12:37:37.632Z",
-      "durationMs": 236375,
-      "summary": {
-        "total": 27,
-        "passed": 21,
-        "failed": 6,
-        "errors": 0
-      },
-      "htmlPath": "reports/run_1788352421257/report.html",
-      "jsonPath": "reports/run_1788352421257/report.json"
     }
   ]
 }
