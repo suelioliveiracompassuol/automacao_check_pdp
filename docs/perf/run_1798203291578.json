@@ -1,0 +1,157 @@
+{
+  "runId": "run_1798203291578",
+  "timestamp": "2026-12-25T12:54:51.578Z",
+  "formFactor": "desktop",
+  "runsPerSku": 3,
+  "conditions": {
+    "connectivity": "4G",
+    "downKbps": 9000,
+    "upKbps": 9000,
+    "rttMs": 170,
+    "viewport": "1920x1200",
+    "consentCookie": false
+  },
+  "results": [
+    {
+      "sku": "NATBRA-108403",
+      "name": "Desodorante Colônia Kaiak Pulso Masculino 100 ml",
+      "pageType": "PDPFull",
+      "url": "https://www.natura.com.br/p/desodorante-colonia-kaiak-pulso-masculino-100-ml/NATBRA-108403",
+      "success": true,
+      "median": {
+        "performanceScore": 47,
+        "startRender": 2304,
+        "lcp": 1905,
+        "cls": 0.05,
+        "tbt": 1862,
+        "fcp": 1785,
+        "speedIndex": 3392,
+        "ttfb": 36,
+        "totalByteWeight": 5575164,
+        "requestCount": 564
+      },
+      "runs": [
+        {
+          "performanceScore": 20,
+          "startRender": 4582,
+          "lcp": 4232,
+          "cls": 0.186,
+          "tbt": 3877,
+          "fcp": 4020,
+          "speedIndex": 5667,
+          "ttfb": 2916,
+          "totalByteWeight": 5548571,
+          "requestCount": 562
+        },
+        {
+          "performanceScore": 83,
+          "startRender": 2450,
+          "lcp": 1695,
+          "cls": 0.002,
+          "tbt": 74,
+          "fcp": 1569,
+          "speedIndex": 2451,
+          "ttfb": 56,
+          "totalByteWeight": 813745,
+          "requestCount": 71
+        },
+        {
+          "performanceScore": 47,
+          "startRender": 2304,
+          "lcp": 1905,
+          "cls": 0.05,
+          "tbt": 1862,
+          "fcp": 1785,
+          "speedIndex": 3392,
+          "ttfb": 36,
+          "totalByteWeight": 5575164,
+          "requestCount": 564
+        }
+      ],
+      "lcpElement": {
+        "nodeLabel": "Deo Colônia Masculino Kaiak Pulso 100 ml",
+        "selector": "section.bg-white > div.relative > div.fixed > img.pointer-events-auto",
+        "snippet": "<img alt=\"Deo Colônia Masculino Kaiak Pulso 100 ml\" loading=\"eager\" fetchpriority=\"high\" decoding=\"sync\" class=\"pointer-events-auto object-cover size-full\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.stat…\">"
+      },
+      "opportunities": [],
+      "reportJsonPath": "run_1798203291578/NATBRA-108403.json",
+      "lighthouseVersion": "12.8.2"
+    },
+    {
+      "sku": "NATBRA-56948",
+      "name": "Refil Desodorante Corporal Kaiak Masculino 100 ml",
+      "pageType": "PDPLow",
+      "url": "https://www.natura.com.br/p/refil-desodorante-corporal-kaiak-masculino-100-ml/NATBRA-56948",
+      "success": true,
+      "median": {
+        "performanceScore": 46,
+        "startRender": 2124,
+        "lcp": 1659,
+        "cls": 0.116,
+        "tbt": 1980,
+        "fcp": 1599,
+        "speedIndex": 3996,
+        "ttfb": 120,
+        "totalByteWeight": 5582831,
+        "requestCount": 569
+      },
+      "runs": [
+        {
+          "performanceScore": 46,
+          "startRender": 2124,
+          "lcp": 1659,
+          "cls": 0.116,
+          "tbt": 1980,
+          "fcp": 1599,
+          "speedIndex": 3996,
+          "ttfb": 120,
+          "totalByteWeight": 5582831,
+          "requestCount": 569
+        },
+        {
+          "performanceScore": 46,
+          "startRender": 2134,
+          "lcp": 1652,
+          "cls": 0.116,
+          "tbt": 1812,
+          "fcp": 1589,
+          "speedIndex": 4009,
+          "ttfb": 59,
+          "totalByteWeight": 5585330,
+          "requestCount": 572
+        },
+        {
+          "performanceScore": 45,
+          "startRender": 2111,
+          "lcp": 1731,
+          "cls": 0.116,
+          "tbt": 1912,
+          "fcp": 1551,
+          "speedIndex": 3991,
+          "ttfb": 53,
+          "totalByteWeight": 5595976,
+          "requestCount": 576
+        }
+      ],
+      "lcpElement": {
+        "nodeLabel": "Refil Desodorante Corporal Masculino Kaiak 100 ml",
+        "selector": "section.bg-white > div.relative > div.fixed > img.pointer-events-auto",
+        "snippet": "<img alt=\"Refil Desodorante Corporal Masculino Kaiak 100 ml\" loading=\"eager\" fetchpriority=\"high\" decoding=\"sync\" class=\"pointer-events-auto object-cover size-full\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.stat…\">"
+      },
+      "opportunities": [
+        {
+          "id": "server-response-time",
+          "title": "O tempo de resposta inicial do servidor foi curto",
+          "savingsMs": 20
+        },
+        {
+          "id": "uses-responsive-images",
+          "title": "Defina um tamanho adequado para as imagens",
+          "savingsMs": 10
+        }
+      ],
+      "reportJsonPath": "run_1798203291578/NATBRA-56948.json",
+      "lighthouseVersion": "12.8.2"
+    }
+  ]
+}
