@@ -1,0 +1,44 @@
+{
+  "runId": "run_1798374475230",
+  "timestamp": "2026-12-27T12:27:55.230Z",
+  "formFactor": "desktop",
+  "runsPerSku": 3,
+  "conditions": {
+    "connectivity": "4G",
+    "downKbps": 9000,
+    "upKbps": 9000,
+    "rttMs": 170,
+    "viewport": "1920x1200",
+    "consentCookie": false
+  },
+  "results": [
+    {
+      "sku": "NATBRA-108403",
+      "name": "Desodorante Colônia Kaiak Pulso Masculino 100 ml",
+      "pageType": "PDPFull",
+      "url": "https://www.natura.com.br/p/desodorante-colonia-kaiak-pulso-masculino-100-ml/NATBRA-108403",
+      "success": false,
+      "error": "Execução 1: Erro de execução do Lighthouse: O Lighthouse não carregou de maneira confiável a página solicitada. Verifique se você está testando o URL correto e se o servidor está respondendo de forma adequada a todas as solicitações. Código de status: 403 | Execução 2: Erro de execução do Lighthouse: O Lighthouse não carregou de maneira confiável a página solicitada. Verifique se você está testando o URL correto e se o servidor está respondendo de forma adequada a todas as solicitações. Código de status: 403 | Execução 3: Erro de execução do Lighthouse: O Lighthouse não carregou de maneira confiável a página solicitada. Verifique se você está testando o URL correto e se o servidor está respondendo de forma adequada a todas as solicitações. Código de status: 403",
+      "median": null,
+      "runs": [],
+      "lcpElement": null,
+      "opportunities": [],
+      "reportJsonPath": null,
+      "lighthouseVersion": null
+    },
+    {
+      "sku": "NATBRA-56948",
+      "name": "Refil Desodorante Corporal Kaiak Masculino 100 ml",
+      "pageType": "PDPLow",
+      "url": "https://www.natura.com.br/p/refil-desodorante-corporal-kaiak-masculino-100-ml/NATBRA-56948",
+      "success": false,
+      "error": "Execução 1: Erro de execução do Lighthouse: O Lighthouse não carregou de maneira confiável a página solicitada. Verifique se você está testando o URL correto e se o servidor está respondendo de forma adequada a todas as solicitações. Código de status: 403 | Execução 2: Erro de execução do Lighthouse: O Lighthouse não carregou de maneira confiável a página solicitada. Verifique se você está testando o URL correto e se o servidor está respondendo de forma adequada a todas as solicitações. Código de status: 403 | Execução 3: Erro de execução do Lighthouse: O Lighthouse não carregou de maneira confiável a página solicitada. Verifique se você está testando o URL correto e se o servidor está respondendo de forma adequada a todas as solicitações. Código de status: 403",
+      "median": null,
+      "runs": [],
+      "lcpElement": null,
+      "opportunities": [],
+      "reportJsonPath": null,
+      "lighthouseVersion": null
+    }
+  ]
+}

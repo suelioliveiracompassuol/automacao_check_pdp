@@ -1,6 +1,26 @@
 {
   "runs": [
     {
+      "runId": "run_1798374475230",
+      "timestamp": "2026-12-27T12:27:55.230Z",
+      "skus": [
+        {
+          "sku": "NATBRA-108403",
+          "name": "Desodorante Colônia Kaiak Pulso Masculino 100 ml",
+          "pageType": "PDPFull",
+          "success": false,
+          "metrics": null
+        },
+        {
+          "sku": "NATBRA-56948",
+          "name": "Refil Desodorante Corporal Kaiak Masculino 100 ml",
+          "pageType": "PDPLow",
+          "success": false,
+          "metrics": null
+        }
+      ]
+    },
+    {
       "runId": "run_1798287208101",
       "timestamp": "2026-12-26T12:13:28.101Z",
       "skus": [
