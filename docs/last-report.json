@@ -1,8 +1,8 @@
 {
-  "runId": "run_1798721471978",
-  "startTime": "2026-12-31T12:51:11.978Z",
-  "endTime": "2026-12-31T12:59:12.551Z",
-  "durationMs": 480573,
+  "runId": "run_1798809717517",
+  "startTime": "2027-01-01T13:21:57.517Z",
+  "endTime": "2027-01-01T13:30:04.649Z",
+  "durationMs": 487132,
   "skuSource": "firestore",
   "summary": {
     "total": 28,
@@ -19,9 +19,9 @@
       "url": "https://www.avon.com.ar/p/eau-de-toilette-musk-instinct-masculino-75-ml/AVNARG-135885",
       "vendor": "avon",
       "country": "AR",
-      "timestamp": "2026-12-31T12:51:16.352Z",
+      "timestamp": "2027-01-01T13:22:01.986Z",
       "success": true,
-      "loadTime": 641,
+      "loadTime": 938,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -90,7 +90,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:51:16.419Z",
+        "capturedAt": "2027-01-01T13:22:02.056Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": false,
@@ -155,7 +155,7 @@
           "enable_consultant_portrait": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":false,\"es-AR\":false,\"pt-BR\":true}",
-          "enable_crmbonus_cashback": "{   \"pt-BR\": true,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_gift_pdp_new_experience": "{   \"es-AR\": false,   \"es-MX\": false,   \"pt-BR\": false }",
@@ -350,7 +350,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:51:22.256Z",
+        "capturedAt": "2027-01-01T13:22:08.153Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -562,9 +562,9 @@
       "url": "https://www.avon.com.ar/p/perfume-de-mujer-lov-u/AVNARG-207446",
       "vendor": "avon",
       "country": "AR",
-      "timestamp": "2026-12-31T12:51:54.928Z",
+      "timestamp": "2027-01-01T13:22:39.811Z",
       "success": true,
-      "loadTime": 561,
+      "loadTime": 785,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -633,7 +633,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:51:54.952Z",
+        "capturedAt": "2027-01-01T13:22:39.837Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": false,
@@ -893,7 +893,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:52:00.595Z",
+        "capturedAt": "2027-01-01T13:22:45.716Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -1105,9 +1105,9 @@
       "url": "https://www.avon.com.br/p/far-away-infinity-deo-parfum-50ml/AVNBRA-215542",
       "vendor": "avon",
       "country": "BR",
-      "timestamp": "2026-12-31T12:51:16.352Z",
+      "timestamp": "2027-01-01T13:22:01.986Z",
       "success": true,
-      "loadTime": 2444,
+      "loadTime": 1014,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -1327,7 +1327,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:51:16.430Z",
+        "capturedAt": "2027-01-01T13:22:02.059Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -1587,7 +1587,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:51:24.739Z",
+        "capturedAt": "2027-01-01T13:22:08.754Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -1801,9 +1801,9 @@
       "url": "https://www.avon.com.br/p/avon-supershock-volume-max-mascara-para-cilios-10-ml/AVNBRA-222050",
       "vendor": "avon",
       "country": "BR",
-      "timestamp": "2026-12-31T12:51:32.331Z",
+      "timestamp": "2027-01-01T13:22:15.343Z",
       "success": true,
-      "loadTime": 679,
+      "loadTime": 878,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -2019,7 +2019,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:51:32.353Z",
+        "capturedAt": "2027-01-01T13:22:15.367Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -2279,7 +2279,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:51:39.480Z",
+        "capturedAt": "2027-01-01T13:22:22.368Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -2494,9 +2494,9 @@
       "vendor": "avon",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-31T12:51:16.352Z",
+      "timestamp": "2027-01-01T13:22:01.987Z",
       "success": true,
-      "loadTime": 2051,
+      "loadTime": 3288,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -2748,7 +2748,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:51:16.429Z",
+        "capturedAt": "2027-01-01T13:22:02.072Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -3133,7 +3133,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:51:24.501Z",
+        "capturedAt": "2027-01-01T13:22:11.208Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -3351,9 +3351,9 @@
       "vendor": "avon",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-31T12:52:04.049Z",
+      "timestamp": "2027-01-01T13:22:51.230Z",
       "success": true,
-      "loadTime": 389,
+      "loadTime": 3557,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -3431,12 +3431,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 48 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
+          "message": "Vitrine presente com 49 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
           "details": {
-            "productCount": 48,
+            "productCount": 49,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA",
-            "einsteinCampaignCount": 9
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -3444,12 +3444,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 29 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
+          "message": "Vitrine de recomendações presente com 37 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA]",
           "details": {
-            "productCount": 29,
+            "productCount": 37,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_AVNBRA",
-            "einsteinCampaignCount": 9
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -3601,7 +3601,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:52:04.080Z",
+        "capturedAt": "2027-01-01T13:22:51.254Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -3986,7 +3986,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:52:10.155Z",
+        "capturedAt": "2027-01-01T13:23:00.334Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -4203,9 +4203,9 @@
       "url": "https://www.avon.mx/p/anew-serum-fac-power-renovador-30ml/AVNMEX-201619",
       "vendor": "avon",
       "country": "MX",
-      "timestamp": "2026-12-31T12:51:40.283Z",
+      "timestamp": "2027-01-01T13:22:23.315Z",
       "success": true,
-      "loadTime": 1706,
+      "loadTime": 1795,
       "features": [
         {
           "feature": "Vitrine \"Mais produtos da marca\"",
@@ -4274,7 +4274,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:51:40.321Z",
+        "capturedAt": "2027-01-01T13:22:23.346Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": false,
@@ -4339,7 +4339,7 @@
           "enable_consultant_portrait": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":false,\"es-AR\":false,\"pt-BR\":true}",
-          "enable_crmbonus_cashback": "{   \"pt-BR\": true,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_gift_pdp_new_experience": "{   \"es-AR\": false,   \"es-MX\": false,   \"pt-BR\": false }",
@@ -4534,7 +4534,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:51:47.078Z",
+        "capturedAt": "2027-01-01T13:22:30.245Z",
         "_raw": {
           "businessModelB2C": true,
           "businessModelB2B2C": false,
@@ -4741,9 +4741,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me/NATARG-00068",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-12-31T12:52:17.113Z",
+      "timestamp": "2027-01-01T13:23:00.281Z",
       "success": true,
-      "loadTime": 3247,
+      "loadTime": 1672,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -4764,19 +4764,19 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 26/12/2026; tópicos: Comodidad (positivo), Apariencia (positivo)): \"Destacan su textura ligera y suave, la sensación aterciopelada y no grasa, y el acabado natural que unifica el tono de la piel.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 01/01/2027; tópicos: Comodidad (positivo), Apariencia (positivo)): \"Las reseñas destacan que la base es ligera, suave y sedosa, y que deja una sensación aterciopelada y nada grasosa. También valoran su acabado natural y la cobertura que unifica el tono de la piel.\"",
           "details": {
             "apiUrl": "https://www.naturacosmeticos.com.ar/bff-app-natura-argentina/reviews/v2/details?productId=NATARG-00068",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-26T23:03:29.125Z",
-              "text": "Destacan su textura ligera y suave, la sensación aterciopelada y no grasa, y el acabado natural que unifica el tono de la piel.",
+              "processedDate": "2027-01-01T10:08:33.205Z",
+              "text": "Las reseñas destacan que la base es ligera, suave y sedosa, y que deja una sensación aterciopelada y nada grasosa. También valoran su acabado natural y la cobertura que unifica el tono de la piel.",
               "topics": {
                 "Comodidad": "positive",
                 "Apariencia": "positive"
               }
             },
-            "pageText": "Destacan su textura ligera y suave, la sensación aterciopelada y no grasa, y el acabado natural que unifica el tono de la piel."
+            "pageText": "Las reseñas destacan que la base es ligera, suave y sedosa, y que deja una sensación aterciopelada y nada grasosa. También valoran su acabado natural y la cobertura que unifica el tono de la piel."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -4843,9 +4843,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 42 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 43 produto(s) [contentZone: CZ_AR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 42,
+            "productCount": 43,
             "title": "",
             "einsteinContentZone": "CZ_AR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -5014,7 +5014,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:52:17.495Z",
+        "capturedAt": "2027-01-01T13:23:00.748Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -5063,7 +5063,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -5176,7 +5175,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -5451,7 +5449,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:52:26.579Z",
+        "capturedAt": "2027-01-01T13:23:08.061Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -5665,9 +5663,9 @@
       "url": "https://www.naturacosmeticos.com.ar/p/homem-potence-edp-100-ml/NATARG-81950",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-12-31T12:53:07.653Z",
+      "timestamp": "2027-01-01T13:23:50.097Z",
       "success": true,
-      "loadTime": 2464,
+      "loadTime": 1213,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -5930,7 +5928,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:53:07.796Z",
+        "capturedAt": "2027-01-01T13:23:50.256Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -5979,7 +5977,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -6092,7 +6089,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -6367,7 +6363,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:53:15.976Z",
+        "capturedAt": "2027-01-01T13:23:57.192Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -6581,19 +6577,19 @@
       "url": "https://www.naturacosmeticos.com.ar/p/kriska-shock-eau-de-toilette-femenino-100ml/NATARG-83323",
       "vendor": "natura",
       "country": "AR",
-      "timestamp": "2026-12-31T12:53:57.749Z",
+      "timestamp": "2027-01-01T13:24:37.473Z",
       "success": true,
-      "loadTime": 1122,
+      "loadTime": 1475,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 211 reviews",
+          "message": "Seção de avaliações presente com 213 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 211,
+            "reviewCount": 213,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -6713,7 +6709,7 @@
           "details": {
             "ratingValue": 4.7,
             "starCount": 0,
-            "ratingText": "4.7(211) opiniones",
+            "ratingText": "4.7(213) opiniones",
             "source": "dom",
             "productRating": 4.7
           }
@@ -6839,15 +6835,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.naturacosmeticos.com.ar/bff-app-natura-argentina/reviews/v2/details?productId=NATARG-83323&sortField=created&sortOrder=desc&page=1&pageSize=211&filterMedia=pictures"
+                "url": "https://www.naturacosmeticos.com.ar/bff-app-natura-argentina/reviews/v2/details?productId=NATARG-83323&sortField=created&sortOrder=desc&page=1&pageSize=213&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATARG-83323\",\"aggregatedRating\":4.7,\"reviewsCount\":211,\"recommendedPercentage\":96.6824644549763,\"reviews\":[{\"id\":\"6afe4301674c0163baf053b8\",\"createdAt\":\"2026-11-19T00:29:53.959Z\",\"ratin"
+            "bodyPreview": "{\"productId\":\"NATARG-83323\",\"aggregatedRating\":4.7,\"reviewsCount\":213,\"recommendedPercentage\":96.71361502347418,\"reviews\":[{\"id\":\"6b36e9e41da5ddbb7506b45d\",\"createdAt\":\"2026-12-31T23:48:52.132Z\",\"rati"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:53:57.898Z",
+        "capturedAt": "2027-01-01T13:24:37.648Z",
         "locale": "es-AR",
         "product_reviews": {
           "enabled": true,
@@ -6896,7 +6892,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -6970,7 +6965,7 @@
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":true,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":true,\"pt-BR-ML\":true}",
           "enable_creator_flow": "{\"es-MX\":{\"enabled\":false,\"expiration_days\":0},\"es-AR\":{\"enabled\":false,\"expiration_days\":0},\"es-CL\":{\"enabled\":false,\"expiration_days\":0},\"es-CO\":{\"enabled\":false,\"expiration_days\":0},\"es-PE\":{\"enabled\":false,\"expiration_days\":0},\"pt-BR\":{\"enabled\":true,\"expiration_days\":7}}",
-          "enable_crmbonus_cashback": "{\"pt-BR\":true,\"es-AR\":false,\"es-CO\":false,\"es-CL\":false,\"es-PE\":false,\"es-MX\":false}",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_descount_amount_tag_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false,\"pt-BR-ML\":false}",
@@ -7009,7 +7004,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -7284,7 +7278,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:54:04.766Z",
+        "capturedAt": "2027-01-01T13:24:46.030Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -7499,9 +7493,9 @@
       "vendor": "natura",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-31T12:52:30.627Z",
+      "timestamp": "2027-01-01T13:23:15.747Z",
       "success": true,
-      "loadTime": 7969,
+      "loadTime": 1360,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -7591,7 +7585,7 @@
             "productCount": 47,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_NATBRA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -7599,12 +7593,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_NATBRA]",
+          "message": "Vitrine de recomendações presente com 33 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA_NATBRA]",
           "details": {
-            "productCount": 36,
+            "productCount": 33,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA_NATBRA",
-            "einsteinCampaignCount": 12
+            "einsteinCampaignCount": 11
           }
         },
         {
@@ -7756,7 +7750,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:52:30.661Z",
+        "capturedAt": "2027-01-01T13:23:15.775Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -8141,7 +8135,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:52:44.751Z",
+        "capturedAt": "2027-01-01T13:23:23.252Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -8359,9 +8353,9 @@
       "vendor": "natura",
       "country": "BR",
       "channel": "socialcommerce",
-      "timestamp": "2026-12-31T12:53:25.880Z",
+      "timestamp": "2027-01-01T13:24:05.317Z",
       "success": true,
-      "loadTime": 2209,
+      "loadTime": 2939,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -8382,19 +8376,19 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 26/12/2026; tópicos: Aroma (positivo), Conforto (positivo)): \"Os clientes elogiam o aroma agradável e suave. Também destacam a sensação de pele macia e sedosa após o uso.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 01/01/2027; tópicos: Aroma (positivo), Conforto (positivo)): \"Os clientes elogiam o aroma agradável e suave e a sensação de pele macia, sedosa e com brilho após o uso.\"",
           "details": {
             "apiUrl": "https://www.minhaloja.natura.com/bff-app-socialcommerce/reviews/v2/details?productId=NATBRA-172407",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-26T20:03:30.607Z",
-              "text": "Os clientes elogiam o aroma agradável e suave. Também destacam a sensação de pele macia e sedosa após o uso.",
+              "processedDate": "2027-01-01T01:38:28.319Z",
+              "text": "Os clientes elogiam o aroma agradável e suave e a sensação de pele macia, sedosa e com brilho após o uso.",
               "topics": {
                 "Aroma": "positive",
                 "Conforto": "positive"
               }
             },
-            "pageText": "Os clientes elogiam o aroma agradável e suave. Também destacam a sensação de pele macia e sedosa após o uso."
+            "pageText": "Os clientes elogiam o aroma agradável e suave e a sensação de pele macia, sedosa e com brilho após o uso."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -8617,7 +8611,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:53:25.909Z",
+        "capturedAt": "2027-01-01T13:24:05.341Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -9002,7 +8996,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:53:33.835Z",
+        "capturedAt": "2027-01-01T13:24:13.979Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": true,
@@ -9219,9 +9213,9 @@
       "url": "https://www.natura.com.br/p/base-serum-nude-me-una-30-ml/NATBRA-110181",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:52:49.627Z",
+      "timestamp": "2027-01-01T13:23:39.804Z",
       "success": true,
-      "loadTime": 692,
+      "loadTime": 1200,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -9307,12 +9301,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
           "details": {
             "productCount": 59,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
+            "einsteinCampaignCount": 0
           }
         },
         {
@@ -9491,7 +9485,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:52:49.658Z",
+        "capturedAt": "2027-01-01T13:23:39.841Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -9540,7 +9534,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -9614,7 +9607,7 @@
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":true,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":true,\"pt-BR-ML\":true}",
           "enable_creator_flow": "{\"es-MX\":{\"enabled\":false,\"expiration_days\":0},\"es-AR\":{\"enabled\":false,\"expiration_days\":0},\"es-CL\":{\"enabled\":false,\"expiration_days\":0},\"es-CO\":{\"enabled\":false,\"expiration_days\":0},\"es-PE\":{\"enabled\":false,\"expiration_days\":0},\"pt-BR\":{\"enabled\":true,\"expiration_days\":7}}",
-          "enable_crmbonus_cashback": "{\"pt-BR\":true,\"es-AR\":false,\"es-CO\":false,\"es-CL\":false,\"es-PE\":false,\"es-MX\":false}",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_descount_amount_tag_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false,\"pt-BR-ML\":false}",
@@ -9653,7 +9646,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -9928,7 +9920,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:52:56.104Z",
+        "capturedAt": "2027-01-01T13:23:46.605Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -10155,9 +10147,9 @@
       "url": "https://www.natura.com.br/p/corretivo-cobertura-extrema-24h-una-8-ml/NATBRA-122112",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:53:38.439Z",
+      "timestamp": "2027-01-01T13:24:29.505Z",
       "success": false,
-      "loadTime": 693,
+      "loadTime": 3462,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -10255,9 +10247,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 41 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 44 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 41,
+            "productCount": 44,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -10420,9 +10412,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATBRA-122112_fullpage_1798721665494.png",
+      "pageScreenshot": "screenshots/NATBRA-122112_fullpage_1798809920040.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:53:38.468Z",
+        "capturedAt": "2027-01-01T13:24:29.531Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -10471,7 +10463,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -10584,7 +10575,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -10859,7 +10849,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:53:44.794Z",
+        "capturedAt": "2027-01-01T13:24:38.598Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -11086,19 +11076,19 @@
       "url": "https://www.natura.com.br/p/deo-colonia-kaiak-ultra-masculino-100ml/NATBRA-169786",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:54:27.798Z",
+      "timestamp": "2027-01-01T13:25:22.647Z",
       "success": true,
-      "loadTime": 2033,
+      "loadTime": 1856,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 715 reviews",
+          "message": "Seção de avaliações presente com 716 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 715,
+            "reviewCount": 716,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -11173,12 +11163,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
+          "message": "Vitrine presente com 60 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
             "productCount": 60,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
-            "einsteinCampaignCount": 0
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -11186,12 +11176,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 33 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 33,
+            "productCount": 36,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -11216,7 +11206,7 @@
           "details": {
             "ratingValue": 4.7,
             "starCount": 0,
-            "ratingText": "4.7(715) avaliações",
+            "ratingText": "4.7(716) avaliações",
             "source": "dom",
             "productRating": 4.7
           }
@@ -11342,15 +11332,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-169786&sortField=created&sortOrder=desc&page=1&pageSize=715&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-169786&sortField=created&sortOrder=desc&page=1&pageSize=716&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-169786\",\"aggregatedRating\":4.7,\"reviewsCount\":715,\"recommendedPercentage\":98.32167832167832,\"reviews\":[{\"id\":\"6b0591abff96904a6a8dd135\",\"createdAt\":\"2026-11-24T13:31:23.932Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATBRA-169786\",\"aggregatedRating\":4.7,\"reviewsCount\":716,\"recommendedPercentage\":98.32402234636871,\"reviews\":[{\"id\":\"6b0591abff96904a6a8dd135\",\"createdAt\":\"2026-11-24T13:31:23.932Z\",\"rat"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:54:27.824Z",
+        "capturedAt": "2027-01-01T13:25:22.671Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -11399,7 +11389,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -11512,7 +11501,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -11787,7 +11775,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:54:35.482Z",
+        "capturedAt": "2027-01-01T13:25:30.057Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -12014,9 +12002,9 @@
       "url": "https://www.natura.com.br/p/oleo-em-creme-ultranutritivo-restaurador-tododia-jambo-rosa-e-flor-de-caju-200-ml/NATBRA-172407",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:55:18.334Z",
+      "timestamp": "2027-01-01T13:26:12.593Z",
       "success": true,
-      "loadTime": 2399,
+      "loadTime": 2089,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -12037,19 +12025,19 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 26/12/2026; tópicos: Aroma (positivo), Conforto (positivo)): \"Os clientes elogiam o aroma agradável e suave. Também destacam a sensação de pele macia e sedosa após o uso.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 01/01/2027; tópicos: Aroma (positivo), Conforto (positivo)): \"Os clientes elogiam o aroma agradável e suave e a sensação de pele macia, sedosa e com brilho após o uso.\"",
           "details": {
             "apiUrl": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-172407",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-26T20:03:30.607Z",
-              "text": "Os clientes elogiam o aroma agradável e suave. Também destacam a sensação de pele macia e sedosa após o uso.",
+              "processedDate": "2027-01-01T01:38:28.319Z",
+              "text": "Os clientes elogiam o aroma agradável e suave e a sensação de pele macia, sedosa e com brilho após o uso.",
               "topics": {
                 "Aroma": "positive",
                 "Conforto": "positive"
               }
             },
-            "pageText": "Os clientes elogiam o aroma agradável e suave. Também destacam a sensação de pele macia e sedosa após o uso."
+            "pageText": "Os clientes elogiam o aroma agradável e suave e a sensação de pele macia, sedosa e com brilho após o uso."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -12102,12 +12090,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA]",
           "details": {
             "productCount": 59,
             "title": "",
-            "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 12
+            "einsteinContentZone": "CZ_BR_VITRINE_PDP_MAIS_PRODUTOS_DA_MARCA",
+            "einsteinCampaignCount": 0
           }
         },
         {
@@ -12285,7 +12273,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:55:18.357Z",
+        "capturedAt": "2027-01-01T13:26:12.624Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -12334,7 +12322,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -12447,7 +12434,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -12722,7 +12708,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:55:25.941Z",
+        "capturedAt": "2027-01-01T13:26:19.883Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -12949,9 +12935,9 @@
       "url": "https://www.natura.com.br/p/sabonete-em-barra-puro-vegetal-tododia-algodao-5-un-de-90-g-cada/NATBRA-2830",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:56:07.017Z",
+      "timestamp": "2027-01-01T13:27:00.311Z",
       "success": true,
-      "loadTime": 593,
+      "loadTime": 2110,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -13214,7 +13200,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:56:07.062Z",
+        "capturedAt": "2027-01-01T13:27:00.334Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -13263,7 +13249,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -13376,7 +13361,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -13651,7 +13635,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:56:13.716Z",
+        "capturedAt": "2027-01-01T13:27:08.819Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -13878,19 +13862,19 @@
       "url": "https://www.natura.com.br/p/creme-hidratante-para-as-maos-ekos-castanha-75-g/NATBRA-70983",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:56:47.863Z",
+      "timestamp": "2027-01-01T13:27:41.752Z",
       "success": true,
-      "loadTime": 637,
+      "loadTime": 561,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 491 reviews",
+          "message": "Seção de avaliações presente com 492 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 491,
+            "reviewCount": 492,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -13967,9 +13951,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 58 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 59 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 58,
+            "productCount": 59,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 11
@@ -14010,7 +13994,7 @@
           "details": {
             "ratingValue": 5,
             "starCount": 0,
-            "ratingText": "5.0(491) avaliações",
+            "ratingText": "5.0(492) avaliações",
             "source": "dom",
             "productRating": 5
           }
@@ -14136,15 +14120,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-70983&sortField=created&sortOrder=desc&page=1&pageSize=491&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-70983&sortField=created&sortOrder=desc&page=1&pageSize=492&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-70983\",\"aggregatedRating\":5,\"reviewsCount\":491,\"recommendedPercentage\":99.18533604887983,\"reviews\":[{\"id\":\"6aebc675f9e97453def0a020\",\"createdAt\":\"2026-11-04T23:57:41.763Z\",\"rating"
+            "bodyPreview": "{\"productId\":\"NATBRA-70983\",\"aggregatedRating\":5,\"reviewsCount\":492,\"recommendedPercentage\":99.1869918699187,\"reviews\":[{\"id\":\"6aebc675f9e97453def0a020\",\"createdAt\":\"2026-11-04T23:57:41.763Z\",\"rating\""
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:56:47.899Z",
+        "capturedAt": "2027-01-01T13:27:41.777Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -14193,7 +14177,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -14267,7 +14250,7 @@
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":true,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":true,\"pt-BR-ML\":true}",
           "enable_creator_flow": "{\"es-MX\":{\"enabled\":false,\"expiration_days\":0},\"es-AR\":{\"enabled\":false,\"expiration_days\":0},\"es-CL\":{\"enabled\":false,\"expiration_days\":0},\"es-CO\":{\"enabled\":false,\"expiration_days\":0},\"es-PE\":{\"enabled\":false,\"expiration_days\":0},\"pt-BR\":{\"enabled\":true,\"expiration_days\":7}}",
-          "enable_crmbonus_cashback": "{\"pt-BR\":true,\"es-AR\":false,\"es-CO\":false,\"es-CL\":false,\"es-PE\":false,\"es-MX\":false}",
+          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
           "enable_descount_amount_tag_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false,\"pt-BR-ML\":false}",
@@ -14306,7 +14289,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -14581,7 +14563,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:56:54.354Z",
+        "capturedAt": "2027-01-01T13:27:48.053Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -14808,9 +14790,9 @@
       "url": "https://www.natura.com.br/p/desodorante-perfume-essencial-masculino-100-ml/NATBRA-76420",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:57:36.656Z",
+      "timestamp": "2027-01-01T13:28:30.275Z",
       "success": true,
-      "loadTime": 658,
+      "loadTime": 574,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -14831,19 +14813,19 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 27/12/2026; tópicos: Aroma (positivo), Aparência (positivo)): \"A fragrância amadeirada e marcante agrada muitos clientes, que também elogiam sua boa fixação; alguns relatam que, em certas compras, o aroma ficou fraco e durou pouco. A embalagem também é descrita como bonita e charmosa.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 01/01/2027; tópicos: Aroma (positivo), Aparência (positivo)): \"Os clientes elogiam a fragrância amadeirada e marcante, considerada agradável e adequada para diferentes ocasiões. Também destacam a embalagem e o frasco como bonitos e charmosos.\"",
           "details": {
             "apiUrl": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-76420",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-27T11:58:31.180Z",
-              "text": "A fragrância amadeirada e marcante agrada muitos clientes, que também elogiam sua boa fixação; alguns relatam que, em certas compras, o aroma ficou fraco e durou pouco. A embalagem também é descrita como bonita e charmosa.",
+              "processedDate": "2027-01-01T13:18:33.284Z",
+              "text": "Os clientes elogiam a fragrância amadeirada e marcante, considerada agradável e adequada para diferentes ocasiões. Também destacam a embalagem e o frasco como bonitos e charmosos.",
               "topics": {
                 "Aroma": "positive",
                 "Aparência": "positive"
               }
             },
-            "pageText": "A fragrância amadeirada e marcante agrada muitos clientes, que também elogiam sua boa fixação; alguns relatam que, em certas compras, o aroma ficou fraco e durou pouco. A embalagem também é descrita como bonita e charmosa."
+            "pageText": "Os clientes elogiam a fragrância amadeirada e marcante, considerada agradável e adequada para diferentes ocasiões. Também destacam a embalagem e o frasco como bonitos e charmosos."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -15073,7 +15055,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:57:36.681Z",
+        "capturedAt": "2027-01-01T13:28:30.299Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -15122,7 +15104,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -15235,7 +15216,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -15510,7 +15490,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:57:43.583Z",
+        "capturedAt": "2027-01-01T13:28:36.970Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -15737,19 +15717,19 @@
       "url": "https://www.natura.com.br/p/mamae-e-bebe-agua-de-colonia-100-ml/NATBRA-92786",
       "vendor": "natura",
       "country": "BR",
-      "timestamp": "2026-12-31T12:58:26.931Z",
+      "timestamp": "2027-01-01T13:29:19.017Z",
       "success": true,
-      "loadTime": 642,
+      "loadTime": 651,
       "features": [
         {
           "feature": "Avaliações do produto",
           "featureKey": "reviews",
           "passed": true,
           "status": "pass",
-          "message": "Seção de avaliações presente com 1272 reviews",
+          "message": "Seção de avaliações presente com 1273 reviews",
           "details": {
             "hasRating": true,
-            "reviewCount": 1272,
+            "reviewCount": 1273,
             "gtmId": null
           },
           "flagKey": "product_reviews.enabled",
@@ -15829,7 +15809,7 @@
             "productCount": 58,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 10
+            "einsteinCampaignCount": 9
           }
         },
         {
@@ -15837,12 +15817,12 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 30 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 27 produto(s) [contentZone: CZ_BR_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 30,
+            "productCount": 27,
             "title": "",
             "einsteinContentZone": "CZ_BR_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 10
+            "einsteinCampaignCount": 9
           }
         },
         {
@@ -15867,7 +15847,7 @@
           "details": {
             "ratingValue": 4.1,
             "starCount": 0,
-            "ratingText": "4.1(1272) avaliações",
+            "ratingText": "4.1(1273) avaliações",
             "source": "dom",
             "productRating": 4.1
           }
@@ -15987,15 +15967,15 @@
               {
                 "method": "GET",
                 "status": 200,
-                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-92786&sortField=created&sortOrder=desc&page=1&pageSize=1272&filterMedia=pictures"
+                "url": "https://www.natura.com.br/bff-app-natura-brazil/reviews/v2/details?productId=NATBRA-92786&sortField=created&sortOrder=desc&page=1&pageSize=1273&filterMedia=pictures"
               }
             ],
-            "bodyPreview": "{\"productId\":\"NATBRA-92786\",\"aggregatedRating\":4.1,\"reviewsCount\":1272,\"recommendedPercentage\":78.22327044025157,\"reviews\":[{\"id\":\"6af8fff61909647d7c524aab\",\"createdAt\":\"2026-11-15T00:42:30.485Z\",\"rat"
+            "bodyPreview": "{\"productId\":\"NATBRA-92786\",\"aggregatedRating\":4.1,\"reviewsCount\":1273,\"recommendedPercentage\":78.24037706205813,\"reviews\":[{\"id\":\"6af8fff61909647d7c524aab\",\"createdAt\":\"2026-11-15T00:42:30.485Z\",\"rat"
           }
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:58:26.955Z",
+        "capturedAt": "2027-01-01T13:29:19.044Z",
         "locale": "pt-BR",
         "product_reviews": {
           "enabled": true,
@@ -16044,7 +16024,6 @@
         "enable_descount_amount_tag_pdp": true,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": true,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -16157,7 +16136,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -16432,7 +16410,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:58:33.170Z",
+        "capturedAt": "2027-01-01T13:29:25.310Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -16659,9 +16637,9 @@
       "url": "https://www.natura.cl/p/kaiak-urbe-eau-de-toilette-masculino-100-ml/NATCHL-111172",
       "vendor": "natura",
       "country": "CL",
-      "timestamp": "2026-12-31T12:54:13.582Z",
+      "timestamp": "2027-01-01T13:24:53.739Z",
       "success": false,
-      "loadTime": 845,
+      "loadTime": 1971,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -16747,9 +16725,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 56 produto(s) [contentZone: CZ_CL_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 57 produto(s) [contentZone: CZ_CL_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 56,
+            "productCount": 57,
             "title": "",
             "einsteinContentZone": "CZ_CL_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -16800,7 +16778,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 07/12, 13:38 (23 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 07/12, 13:38 (24 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 4.8,
             "productRatingSource": "ssr",
@@ -16809,10 +16787,10 @@
             "reviewsApiUrl": "https://www.natura.cl/bff-app-natura-chile/reviews/v2/details?productId=NATCHL-111172",
             "divergent": true,
             "divergentSince": "2026-12-07T16:38:50.290Z",
-            "divergentForMs": 2060171189
+            "divergentForMs": 2148411722
           },
           "newFailure": false,
-          "failingSince": "2026-12-16T15:48:09.669Z"
+          "failingSince": "2026-12-17T11:27:00.209Z"
         },
         {
           "feature": "Selo \"Melhor avaliado\"",
@@ -16935,9 +16913,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATCHL-111172_fullpage_1798721701480.png",
+      "pageScreenshot": "screenshots/NATCHL-111172_fullpage_1798809942013.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:54:13.743Z",
+        "capturedAt": "2027-01-01T13:24:53.871Z",
         "locale": "es-CL",
         "product_reviews": {
           "enabled": true,
@@ -16986,7 +16964,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -17099,7 +17076,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -17374,7 +17350,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:54:20.337Z",
+        "capturedAt": "2027-01-01T13:25:01.418Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -17589,9 +17565,9 @@
       "url": "https://www.natura.cl/p/homem-potence-edp-masculino-homem-100ml/NATCHL-81950",
       "vendor": "natura",
       "country": "CL",
-      "timestamp": "2026-12-31T12:55:03.806Z",
+      "timestamp": "2027-01-01T13:25:45.498Z",
       "success": true,
-      "loadTime": 711,
+      "loadTime": 841,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -17612,18 +17588,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 27/12/2026; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma agradable, dulce y amaderado, y valoran su buena duración y fijación en la piel.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 01/01/2027; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma agradable, dulce y amaderado, y varios mencionan que la fragancia dura muchas horas.\"",
           "details": {
             "apiUrl": "https://www.natura.cl/bff-app-natura-chile/reviews/v2/details?productId=NATCHL-81950",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-27T02:38:27.343Z",
-              "text": "Los clientes destacan su aroma agradable, dulce y amaderado, y valoran su buena duración y fijación en la piel.",
+              "processedDate": "2027-01-01T10:33:27.620Z",
+              "text": "Los clientes destacan su aroma agradable, dulce y amaderado, y varios mencionan que la fragancia dura muchas horas.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "Los clientes destacan su aroma agradable, dulce y amaderado, y valoran su buena duración y fijación en la piel."
+            "pageText": "Los clientes destacan su aroma agradable, dulce y amaderado, y varios mencionan que la fragancia dura muchas horas."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -17854,7 +17830,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:55:03.936Z",
+        "capturedAt": "2027-01-01T13:25:45.642Z",
         "locale": "es-CL",
         "product_reviews": {
           "enabled": true,
@@ -17903,7 +17879,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -18016,7 +17991,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -18291,7 +18265,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:55:10.377Z",
+        "capturedAt": "2027-01-01T13:25:52.044Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -18506,9 +18480,9 @@
       "url": "https://www.natura.com.co/p/eau-de-toilette-kaiak-aero-masculino-100-ml/NATCOL-111174",
       "vendor": "natura",
       "country": "CO",
-      "timestamp": "2026-12-31T12:54:45.030Z",
+      "timestamp": "2027-01-01T13:25:26.310Z",
       "success": true,
-      "loadTime": 744,
+      "loadTime": 2592,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -18607,9 +18581,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 34 produto(s) [contentZone: CZ_CO_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 32 produto(s) [contentZone: CZ_CO_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 34,
+            "productCount": 32,
             "title": "",
             "einsteinContentZone": "CZ_CO_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -18765,7 +18739,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:54:45.225Z",
+        "capturedAt": "2027-01-01T13:25:26.486Z",
         "locale": "es-CO",
         "product_reviews": {
           "enabled": true,
@@ -18814,7 +18788,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -18927,7 +18900,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -19202,7 +19174,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:54:51.636Z",
+        "capturedAt": "2027-01-01T13:25:34.795Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -19416,9 +19388,9 @@
       "url": "https://www.natura.com.co/p/eau-de-toilette-ekos-pitanga-femenino-150ml/NATCOL-73573",
       "vendor": "natura",
       "country": "CO",
-      "timestamp": "2026-12-31T12:55:32.593Z",
+      "timestamp": "2027-01-01T13:26:15.726Z",
       "success": false,
-      "loadTime": 1962,
+      "loadTime": 2523,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -19517,9 +19489,9 @@
           "featureKey": "recommendationShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine de recomendações presente com 35 produto(s) [contentZone: CZ_CO_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine de recomendações presente com 36 produto(s) [contentZone: CZ_CO_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 35,
+            "productCount": 36,
             "title": "",
             "einsteinContentZone": "CZ_CO_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -19557,7 +19529,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 29/11, 11:01 (31 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=4.8 (API do produto (SSR)) vs reviews=4.9. Divergente desde 29/11, 11:01 (32 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 4.8,
             "productRatingSource": "ssr",
@@ -19566,10 +19538,10 @@
             "reviewsApiUrl": "https://www.natura.com.co/bff-app-natura-colombia/reviews/v2/details?productId=NATCOL-73573",
             "divergent": true,
             "divergentSince": "2026-11-29T14:01:11.821Z",
-            "divergentForMs": 2760910530
+            "divergentForMs": 2849156058
           },
           "newFailure": false,
-          "failingSince": "2026-12-16T15:49:33.055Z"
+          "failingSince": "2026-12-17T11:28:23.434Z"
         },
         {
           "feature": "Selo \"Melhor avaliado\"",
@@ -19623,11 +19595,11 @@
           "featureKey": "contentBanners",
           "passed": true,
           "status": "pass",
-          "message": "4 banner(s) de conteúdo carregado(s) corretamente (4 seção/seções)",
+          "message": "3 banner(s) de conteúdo carregado(s) corretamente (3 seção/seções)",
           "details": {
-            "sectionCount": 4,
-            "totalBanners": 4,
-            "loadedCount": 4,
+            "sectionCount": 3,
+            "totalBanners": 3,
+            "loadedCount": 3,
             "brokenCount": 0
           }
         },
@@ -19685,9 +19657,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATCOL-73573_fullpage_1798721782351.png",
+      "pageScreenshot": "screenshots/NATCOL-73573_fullpage_1798810027882.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:55:32.734Z",
+        "capturedAt": "2027-01-01T13:26:15.883Z",
         "locale": "es-CO",
         "product_reviews": {
           "enabled": true,
@@ -19736,7 +19708,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -19810,7 +19781,7 @@
           "enable_coupon_compatible_current_cart": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "enable_coupons_pdp": "{\"es-MX\":true,\"es-AR\":true,\"es-CL\":true,\"es-CO\":true,\"es-PE\":true,\"pt-BR\":true,\"pt-BR-ML\":true}",
           "enable_creator_flow": "{\"es-MX\":{\"enabled\":false,\"expiration_days\":0},\"es-AR\":{\"enabled\":false,\"expiration_days\":0},\"es-CL\":{\"enabled\":false,\"expiration_days\":0},\"es-CO\":{\"enabled\":false,\"expiration_days\":0},\"es-PE\":{\"enabled\":false,\"expiration_days\":0},\"pt-BR\":{\"enabled\":true,\"expiration_days\":7}}",
-          "enable_crmbonus_cashback": "{   \"pt-BR\": false,   \"es-AR\": false,   \"es-CO\": false,   \"es-CL\": false,   \"es-PE\": false,   \"es-MX\": false }",
+          "enable_crmbonus_cashback": "{\"pt-BR\":true,\"es-AR\":false,\"es-CO\":false,\"es-CL\":false,\"es-PE\":false,\"es-MX\":false}",
           "enable_descount_amount_tag_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_fetch_pages_onserver": "{\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"es-MX\":false,\"pt-BR\":false}",
           "enable_floating_button_liveshopping": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false,\"pt-BR-ML\":false}",
@@ -19849,7 +19820,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -20124,7 +20094,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:55:40.854Z",
+        "capturedAt": "2027-01-01T13:26:26.031Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -20338,9 +20308,9 @@
       "url": "https://www.natura.com.mx/p/kaiak-urbe-eau-de-toilette-masculino/NATMEX-111172",
       "vendor": "natura",
       "country": "MX",
-      "timestamp": "2026-12-31T12:55:50.593Z",
+      "timestamp": "2027-01-01T13:26:30.731Z",
       "success": false,
-      "loadTime": 976,
+      "loadTime": 1082,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -20426,12 +20396,12 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 50 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 51 produto(s) [contentZone: CZ_MX_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 50,
+            "productCount": 51,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -20444,7 +20414,7 @@
             "productCount": 33,
             "title": "",
             "einsteinContentZone": "CZ_MX_VITRINE_PDP_EXPERIENCIA",
-            "einsteinCampaignCount": 11
+            "einsteinCampaignCount": 12
           }
         },
         {
@@ -20479,7 +20449,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.8. Divergente desde 14/11, 08:59 (47 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.8. Divergente desde 14/11, 08:59 (48 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 5,
             "productRatingSource": "ssr",
@@ -20488,10 +20458,10 @@
             "reviewsApiUrl": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-111172",
             "divergent": true,
             "divergentSince": "2026-11-14T11:59:31.882Z",
-            "divergentForMs": 4064227873
+            "divergentForMs": 4152466609
           },
           "newFailure": false,
-          "failingSince": "2026-12-16T15:49:46.647Z"
+          "failingSince": "2026-12-17T11:28:39.104Z"
         },
         {
           "feature": "Selo \"Melhor avaliado\"",
@@ -20614,9 +20584,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATMEX-111172_fullpage_1798721799756.png",
+      "pageScreenshot": "screenshots/NATMEX-111172_fullpage_1798810038492.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:55:50.759Z",
+        "capturedAt": "2027-01-01T13:26:30.968Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": true,
@@ -20665,7 +20635,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -20778,7 +20747,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -21053,7 +21021,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:55:57.720Z",
+        "capturedAt": "2027-01-01T13:26:37.878Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -21268,9 +21236,9 @@
       "url": "https://www.natura.com.mx/p/natura-homem-eau-de-parfum-masculino-potence/NATMEX-81950",
       "vendor": "natura",
       "country": "MX",
-      "timestamp": "2026-12-31T12:56:41.914Z",
+      "timestamp": "2027-01-01T13:27:20.424Z",
       "success": false,
-      "loadTime": 833,
+      "loadTime": 710,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -21291,18 +21259,18 @@
           "featureKey": "aiReviewSummary",
           "passed": true,
           "status": "pass",
-          "message": "Resumo por IA exibido igual ao da API (processado em 26/12/2026; tópicos: Aroma (positivo)): \"A los clientes les gusta su aroma dulce y amaderado, que describen como agradable y exquisito. Varias reseñas también destacan su buena duración y fijación.\"",
+          "message": "Resumo por IA exibido igual ao da API (processado em 01/01/2027; tópicos: Aroma (positivo)): \"Los clientes destacan su aroma agradable, dulce y amaderado; también mencionan que la fragancia perdura varias horas.\"",
           "details": {
             "apiUrl": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-81950",
             "apiStatus": 200,
             "aiSummary": {
-              "processedDate": "2026-12-26T11:33:30.651Z",
-              "text": "A los clientes les gusta su aroma dulce y amaderado, que describen como agradable y exquisito. Varias reseñas también destacan su buena duración y fijación.",
+              "processedDate": "2027-01-01T09:28:31.093Z",
+              "text": "Los clientes destacan su aroma agradable, dulce y amaderado; también mencionan que la fragancia perdura varias horas.",
               "topics": {
                 "Aroma": "positive"
               }
             },
-            "pageText": "A los clientes les gusta su aroma dulce y amaderado, que describen como agradable y exquisito. Varias reseñas también destacan su buena duración y fijación."
+            "pageText": "Los clientes destacan su aroma agradable, dulce y amaderado; también mencionan que la fragancia perdura varias horas."
           },
           "flagKey": "product_reviews.ai_summary",
           "flagValue": true
@@ -21409,7 +21377,7 @@
           "featureKey": "ratingConsistency",
           "passed": false,
           "status": "fail",
-          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.9. Divergente desde 05/11, 09:59 (55 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
+          "message": "Nota do produto (SFCC) diferente da Konfidency: produto=5 (API do produto (SSR)) vs reviews=4.9. Divergente desde 05/11, 09:59 (57 dias): a nota da Konfidency não chegou ao SFCC em 1 dia.",
           "details": {
             "productRating": 5,
             "productRatingSource": "ssr",
@@ -21418,10 +21386,10 @@
             "reviewsApiUrl": "https://www.natura.com.mx/bff-app-natura-mexico-v2/reviews/v2/details?productId=NATMEX-81950",
             "divergent": true,
             "divergentSince": "2026-11-05T12:59:06.052Z",
-            "divergentForMs": 4838305426
+            "divergentForMs": 4926539885
           },
           "newFailure": false,
-          "failingSince": "2026-12-16T15:50:37.287Z"
+          "failingSince": "2026-12-17T11:29:31.026Z"
         },
         {
           "feature": "Selo \"Melhor avaliado\"",
@@ -21538,9 +21506,9 @@
           }
         }
       ],
-      "pageScreenshot": "screenshots/NATMEX-81950_fullpage_1798721851479.png",
+      "pageScreenshot": "screenshots/NATMEX-81950_fullpage_1798810085938.png",
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:56:42.037Z",
+        "capturedAt": "2027-01-01T13:27:20.588Z",
         "locale": "es-MX",
         "product_reviews": {
           "enabled": true,
@@ -21589,7 +21557,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -21702,7 +21669,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -21977,7 +21943,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:56:51.207Z",
+        "capturedAt": "2027-01-01T13:27:27.016Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -22192,9 +22158,9 @@
       "url": "https://www.natura.com.pe/p/kaiak-eau-de-toilette-masculino-urbe-100-ml/NATPER-111172",
       "vendor": "natura",
       "country": "PE",
-      "timestamp": "2026-12-31T12:56:22.961Z",
+      "timestamp": "2027-01-01T13:27:08.621Z",
       "success": true,
-      "loadTime": 777,
+      "loadTime": 1093,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -22280,9 +22246,9 @@
           "featureKey": "brandShowcase",
           "passed": true,
           "status": "pass",
-          "message": "Vitrine presente com 56 produto(s) [contentZone: CZ_PE_VITRINE_PDP_EXPERIENCIA]",
+          "message": "Vitrine presente com 58 produto(s) [contentZone: CZ_PE_VITRINE_PDP_EXPERIENCIA]",
           "details": {
-            "productCount": 56,
+            "productCount": 58,
             "title": "",
             "einsteinContentZone": "CZ_PE_VITRINE_PDP_EXPERIENCIA",
             "einsteinCampaignCount": 12
@@ -22457,7 +22423,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:56:23.208Z",
+        "capturedAt": "2027-01-01T13:27:08.878Z",
         "locale": "es-PE",
         "product_reviews": {
           "enabled": true,
@@ -22506,7 +22472,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -22619,7 +22584,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -22894,7 +22858,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:56:29.584Z",
+        "capturedAt": "2027-01-01T13:27:16.006Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
@@ -23107,9 +23071,9 @@
       "url": "https://www.natura.com.pe/p/humor-eau-de-toilette-femenina-meu-primeiro-humor-75-ml/NATPER-64746",
       "vendor": "natura",
       "country": "PE",
-      "timestamp": "2026-12-31T12:57:12.664Z",
+      "timestamp": "2027-01-01T13:27:59.035Z",
       "success": true,
-      "loadTime": 683,
+      "loadTime": 15451,
       "features": [
         {
           "feature": "Avaliações do produto",
@@ -23379,7 +23343,7 @@
         }
       ],
       "remoteConfigFlags": {
-        "capturedAt": "2026-12-31T12:57:12.807Z",
+        "capturedAt": "2027-01-01T13:27:59.153Z",
         "locale": "es-PE",
         "product_reviews": {
           "enabled": true,
@@ -23428,7 +23392,6 @@
         "enable_descount_amount_tag_pdp": false,
         "enable_gift_pdp_new_experience": false,
         "enable_pdp_review": true,
-        "enable_vto_pdp": false,
         "enable_shoptheset_pdp": true,
         "enable_shoptheset_pdp_einstein": false,
         "wl_target_personalization_pdp_showcase": "null",
@@ -23541,7 +23504,6 @@
           "enable_special_gifts": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
           "enable_three_teen_abp": "{\"es-MX\":false,\n\"es-AR\":false,\n\"es-CL\":false,\n\"es-CO\":false,\n\"es-PE\":false,\n\"pt-BR\":false}",
           "enable_validate_document": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":true}",
-          "enable_vto_pdp": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR-ML\":true,\"pt-BR\":true}",
           "enable_zeroAuth": "{\"es-MX\":false,\"es-AR\":false,\"es-CL\":false,\"es-CO\":false,\"es-PE\":false,\"pt-BR\":false}",
           "exchange_voucher": "{\"es-MX\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-AR\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CL\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-CO\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"es-PE\":{\"enabled\":false,\"menu_button\":false,\"checkout_v2\":false,\"cn\":false},\"pt-BR\":{\"enabled\":true,\"menu_button\":true,\"checkout_v2\":true,\"cn\":true}}",
           "faq_pages_id": "{\n    \"en-MY\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-AR\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CL\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-CO\": {\n        \"pageNumber\": \"\"\n    },\n    \"es-PE\": {\n        \"pageNumber\": \"\"\n    },\n    \"pt-BR\": {\n        \"pageNumber\": \"46321\"\n    }\n}",
@@ -23816,7 +23778,7 @@
         }
       },
       "commerceFeatureFlags": {
-        "capturedAt": "2026-12-31T12:57:19.688Z",
+        "capturedAt": "2027-01-01T13:28:22.382Z",
         "_raw": {
           "businessModelB2C": false,
           "businessModelB2B2C": false,
